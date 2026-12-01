@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>QR – MCH Training Hub</title>
+<link rel="icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#33402a">
+<style>
+:root{--bg:#f4f7f6;--card:#fff;--tx:#14211f;--mut:#5b6b68;--pri:#3d5a2e;--bd:#dbe4e2;--warn:#b45309}
+@media(prefers-color-scheme:dark){:root{--bg:#10181a;--card:#182326;--tx:#e8f0ee;--mut:#9db0ac;--pri:#9ccf86;--bd:#2a3a3d;--warn:#fbbf24}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 "Noto Sans Oriya",Kalinga,system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+header{background:#33402a;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;display:flex;gap:12px;align-items:center}
+header img{width:36px;height:36px;border-radius:9px}
+header h1{font-size:1.05rem;margin:0}
+main{max-width:760px;margin:0 auto;padding:16px}
+.poster{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:22px 16px;text-align:center}
+.poster h2{margin:0;font-size:1.5rem;line-height:1.3;color:var(--pri)}
+.poster h3{margin:2px 0 14px;font-size:1rem;font-weight:600;color:var(--mut)}
+.qrbox{display:inline-block;background:#fff;padding:10px;border-radius:14px;border:1px solid var(--bd)}
+#qr{display:block;width:min(78vw,320px);height:auto;image-rendering:pixelated}
+.scan{margin:12px 0 2px;font-weight:800;font-size:1.15rem}
+.url{word-break:break-all;color:var(--mut);font:13px/1.3 ui-monospace,Menlo,Consolas,monospace}
+.steps{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-top:16px;text-align:left}
+.steps div{border:1px solid var(--bd);border-radius:12px;padding:10px 12px;font-size:.9rem}
+.steps b{display:block;margin-bottom:4px}
+.steps .od{color:var(--mut);margin-top:4px}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.tools{margin-top:16px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px}
+.tools label{display:block;font-weight:700;margin-bottom:6px;font-size:.9rem}
+.tools input{width:100%;padding:11px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:14px ui-monospace,Menlo,Consolas,monospace}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--pri);background:transparent;color:var(--pri);font:700 .95rem system-ui,sans-serif;cursor:pointer}
+button.pri{background:var(--pri);color:#fff}
+#warn{display:none;margin-top:10px;color:var(--warn);font-size:.88rem}
+.hint{color:var(--mut);font-size:.82rem;margin:10px 0 0}
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;color:#000}
+  header,.tools,.hint{display:none!important}
+  main{max-width:none;padding:0}
+  .poster{border:0;padding:0}
+  .poster h2{color:#000}
+  #qr{width:90mm}
+  .steps div{border-color:#999}
+}
+</style></head><body>
+<header><img src="icons/icon-192.png" alt=""><h1>MCH Training Hub – QR</h1></header>
+<main>
+  <section class="poster" id="poster">
+    <h2>MCH Training Hub</h2>
+    <h3>Maternal &amp; Child Health training</h3>
+    <div class="qrbox"><canvas id="qr" width="320" height="320" aria-label="QR code to install the app"></canvas></div>
+    <p class="scan">Scan to install the app<br>ଆପ୍ ଇନଷ୍ଟଲ୍ କରିବାକୁ ସ୍କାନ୍ କରନ୍ତୁ</p>
+    <div class="url" id="urlText"></div>
+    <div class="steps">
+      <div><b>Android (Chrome)</b>
+        Scan with the camera → open the link → browser menu (⋮) → <em>Install app</em>.
+        <div class="od">କ୍ୟାମେରାରେ ସ୍କାନ୍ କରନ୍ତୁ → ଲିଙ୍କ୍ ଖୋଲନ୍ତୁ → ବ୍ରାଉଜର୍ ମେନୁ (⋮) ରୁ “Install app” ଦବାନ୍ତୁ।</div></div>
+      <div><b>iPhone (Safari)</b>
+        Scan with the camera → open in Safari → Share → <em>Add to Home Screen</em>.
+        <div class="od">କ୍ୟାମେରାରେ ସ୍କାନ୍ କରନ୍ତୁ → Safari ରେ ଖୋଲନ୍ତୁ → ସେୟାର୍ ଟାପ୍ କରି “Add to Home Screen” ବାଛନ୍ତୁ।</div></div>
+    </div>
+  </section>
+
+  <section class="tools">
+    <label for="u">App address (the link inside the QR)</label>
+    <input id="u" type="url" inputmode="url" autocomplete="off" spellcheck="false">
+    <div id="warn"></div>
+    <div class="row">
+      <button class="pri" id="dl">Download PNG</button>
+      <button id="pr">Print poster</button>
+      <button id="cp">Copy link</button>
+    </div>
+    <p class="hint">Open this page from your published app (for example <code>https://&lt;username&gt;.github.io/&lt;repo&gt;/qr.html</code>) and the address fills in by itself. Or paste the link above.</p>
+  </section>
+</main>
+<script src="lib/qrcode.js"></script>
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)};
+  var cv=$('#qr'),inp=$('#u'),warn=$('#warn');
+  // Default = the folder this page lives in (the app's own address).
+  var def=location.href.split('#')[0].split('?')[0].replace(/qr\.html$/i,'');
+  var LIVE='https://nandiniprava1952-spec.github.io/High-Priority/';
+  inp.value=/^https:\/\//i.test(def)?def:LIVE; // opened from a file or localhost: use the live address
+
+  function build(text,px){
+    var q=new QRCodeLib(-1,3);            // auto size, error correction Q (~25%)
+    q.addData(text);q.make();
+    var n=q.getModuleCount(),quiet=2,total=n+quiet*2,s=Math.max(1,Math.floor(px/total)),size=s*total;
+    cv.width=cv.height=size;
+    var c=cv.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,size,size);c.fillStyle='#000';
+    for(var r=0;r<n;r++)for(var k=0;k<n;k++)if(q.isDark(r,k))c.fillRect((k+quiet)*s,(r+quiet)*s,s,s);
+  }
+  function clean(){var v=inp.value.trim();try{return encodeURI(decodeURI(v))}catch(e){return v}}
+  function check(v){
+    var msg='';
+    if(!v){msg='Enter the app address.'}
+    else if(/^file:/i.test(v)||/^https?:\/\/(localhost|127\.|192\.168\.|10\.|0\.0\.0\.0)/i.test(v)){
+      msg='This address only works on this computer or network. Publish the app first (e.g. GitHub Pages) and use that https link.'}
+    else if(!/^https:\/\//i.test(v)){msg='The app must be on an https:// address to be installable.'}
+    warn.textContent=msg;warn.style.display=msg?'block':'none';
+  }
+  function render(){
+    var v=clean();check(v);
+    if(!v){var c=cv.getContext('2d');c.clearRect(0,0,cv.width,cv.height);$('#urlText').textContent='';return}
+    try{build(v,640)}catch(e){warn.textContent='Link is too long for a QR code.';warn.style.display='block';return}
+    $('#urlText').textContent=v;
+  }
+  inp.addEventListener('input',render);
+
+  $('#dl').onclick=function(){
+    build(clean(),1024);
+    cv.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='mch-hub-qr.png';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);render()},'image/png');
+  };
+  $('#pr').onclick=function(){window.print()};
+  $('#cp').onclick=function(){
+    var v=clean(),b=$('#cp'),old=b.textContent;
+    var done=function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent=old},1500)};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(done,function(){inp.select()});else{inp.select();document.execCommand&&document.execCommand('copy');done()}
+  };
+  render();
+})();
+</script>
+</body></html>
