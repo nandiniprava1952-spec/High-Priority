@@ -36,7 +36,7 @@
   function css() {
     var st = document.createElement('style');
     st.textContent =
-      '.sqr-fab{position:fixed;' + (POS === 'top-right' ? 'right:12px;top:calc(12px + env(safe-area-inset-top,0px));' : 'left:12px;bottom:calc(' + BOT + ' + env(safe-area-inset-bottom,0px));') + 'z-index:25;width:46px;height:46px;border-radius:50%;border:0;background:' + ACC + ';color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.3);display:grid;place-items:center;padding:0;cursor:pointer}' +
+      '.sqr-fab{position:fixed;' + (POS === 'top-right' ? 'right:12px;top:calc(12px + env(safe-area-inset-top,0px));' : 'left:12px;bottom:calc(' + BOT + ' + env(safe-area-inset-bottom,0px));') + 'z-index:25;width:46px;height:46px;border-radius:50%;border:2px solid #16a34a;background:#fff;color:#16a34a;box-shadow:0 3px 10px rgba(0,0,0,.3);display:grid;place-items:center;padding:0;cursor:pointer}' +
       '.sqr-fab svg{width:24px;height:24px}' +
       '.sqr-ov{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px;font:16px/1.4 "Noto Sans Oriya",Kalinga,system-ui,sans-serif}' +
       '.sqr-ov.on{display:flex}' +
@@ -57,8 +57,8 @@
     if (ready) return; ready = true; css();
     fab = document.createElement('button');
     fab.className = 'sqr-fab'; fab.type = 'button';
-    fab.setAttribute('aria-label', 'Share app with QR code'); fab.title = 'Share app (QR)';
-    fab.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm9-2h2v2h-2v-2zm2 2h2v2h-2v-2zm2-2h2v2h-2v-2zm-4 4h2v2h-2v-2zm4 0h2v2h-2v-2zm-2 2h2v2h-2v-2z"/></svg>';
+    fab.setAttribute('aria-label', 'Share app with QR code'); fab.title = 'Share app';
+    fab.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
     fab.onclick = open;
 
     box = document.createElement('div');
