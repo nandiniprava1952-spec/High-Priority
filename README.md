@@ -33,3 +33,12 @@ That is the only thing phones look at. `update-kit.js` must stay listed in the f
 Every topic and video has a **⬇** button. Saved PPTX/PDF/MP4 files are
 stored on the phone (Cache API) and served by `sw.js`, so they open with no internet. The **⬇** button in the top bar (next to Home) saves everything at once; when everything is already saved it opens the Offline page, where saved items can be removed.
 Cache names: `mch-offline-v1` (your saved files – kept across updates), `mch-vN` (app shell, replaced on each update).
+
+## Notifications
+The strip above the search field (🔔 with View / Download latest icons) opens the Notifications list.
+- Files live in the `notifications/` folder and are listed in `notifications/index.json`.
+- **To publish a new notification for everyone:** just upload the file into the `notifications/` folder on GitHub. The app finds it automatically
+  (title from the file name; date from the name if it contains dd-mm-yyyy, else the upload date). Deleting the file removes it from the app.
+  Optional: add an entry in `notifications/index.json` for a nicer title, description and category.
+  Phones check the list when the app opens, when it is reopened, and every 5 minutes – no version bump is needed.
+- Anything not yet opened/downloaded on a phone is highlighted (glowing strip, red badge with the count, **NEW** tag). Opening or downloading a file marks it read; **Mark all read** clears the rest.

@@ -1,8 +1,8 @@
 // Bump VERSION whenever you change app files so installed copies update.
-const VERSION = 'mch-v17';
+const VERSION = 'mch-v20';
 const OFFLINE = 'mch-offline-v1';   // files the user saved for offline use (never auto-deleted)
 const SHELL = ['./', 'index.html', 'share-qr.js', 'lib/qrcode.js', 'styles.css', 'app.js', 'data.js', 'manifest.webmanifest',
-  'assets/cover.jpg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'update-kit.js'];
+  'assets/cover.jpg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'update-kit.js', 'notifications/index.json'];
 const IMG = 'mch-images-v1';
 
 // Install: download every app file and report the real progress to the page (drives the update ring).
@@ -25,7 +25,7 @@ self.addEventListener('install', (e) => {
 });
 self.addEventListener('message', (e) => { if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSION && k !== IMG && k !== OFFLINE).map((k) => caches.delete(k))))
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSION && k !== IMG && k !== OFFLINE && k !== 'mch-notif-uploads-v1').map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -53,6 +53,11 @@ self.addEventListener('fetch', (e) => {
   if (req.headers.has('range')) return;
   if (/\.(mp4|pdf|pptx)$/i.test(url.pathname)) return;            // big files: always straight to network
 
+  if (url.origin === location.origin && url.pathname.endsWith('/notifications/index.json')) {   // list of notifications: network first, saved copy offline
+    e.respondWith(fetch(req).then((r) => { if (r.ok) { const cp = r.clone(); caches.open(VERSION).then((c) => c.put('notifications/index.json', cp)); } return r; })
+      .catch(() => caches.match('notifications/index.json')));
+    return;
+  }
   if (req.mode === 'navigate') {                                   // pages: network first, cached shell offline
     e.respondWith(fetch(req).catch(() => caches.match('index.html')));
     return;

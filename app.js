@@ -145,6 +145,175 @@
     bulk = null; paintBulk(); afterChange();
   }
 
+
+  // =====================================================================
+  //  NOTIFICATIONS  (files listed in notifications/index.json + files added on this device)
+  // =====================================================================
+  const svg = (p, s = 20) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+  const IC = {
+    bell: svg('<path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>', 22),
+    eye: svg('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'),
+    down: svg('<path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/>'),
+    up: svg('<path d="M12 20V9"/><path d="M7 13l5-5 5 5"/><path d="M5 4h14"/>'),
+    trash: svg('<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/>', 18)
+  };
+  const FILE_ICON = { pdf: '📄', pptx: '📑', ppt: '📑', xlsx: '📊', xls: '📊', csv: '📊', docx: '📝', doc: '📝', png: '🖼', jpg: '🖼', jpeg: '🖼' };
+  const ext = (f) => (f.split('.').pop() || '').toLowerCase();
+  const fmtDate = (d) => { try { return new Date(d + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }); } catch { return d; } };
+
+  const N = {
+    SEEN: 'mch-notif-seen', MINE: 'mch-notif-mine', CACHE: 'mch-notif-uploads-v1',
+    remote: [], known: null,
+    get seen() { try { return new Set(JSON.parse(localStorage.getItem(this.SEEN) || '[]')); } catch { return new Set(); } },
+    markSeen(ids) { try { const s = this.seen; ids.forEach((i) => s.add(i)); localStorage.setItem(this.SEEN, JSON.stringify([...s])); } catch {} },
+    get mine() { try { return JSON.parse(localStorage.getItem(this.MINE) || '[]'); } catch { return []; } },
+    setMine(l) { try { localStorage.setItem(this.MINE, JSON.stringify(l)); } catch {} },
+    all() { return [...this.mine.map((m) => ({ ...m, mine: true })), ...this.remote].sort((x, y) => (y.date || '').localeCompare(x.date || '') || 0); },
+    unseen() { const s = this.seen; return this.remote.filter((n) => !s.has(n.id)); },
+    async load() {                                              // network first, so new uploads show up at once
+      let listed = [];
+      try {
+        const r = await fetch('notifications/index.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!r.ok) throw 0;
+        listed = (await r.json()).items || [];
+      } catch {}
+      let items = listed.map((n) => ({ ...n, url: 'notifications/' + encodeURIComponent(n.file) }));
+      // Auto-discover: any file dropped into the notifications/ folder on GitHub is listed, no index.json edit needed
+      try {
+        const m = /githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\//.exec(D.base);
+        if (m) {
+          const api = `https://api.github.com/repos/${m[1]}/${m[2]}`;
+          const r = await fetch(`${api}/contents/notifications?ref=${m[3]}&t=${Date.now()}`, { cache: 'no-store' });
+          if (r.ok) {
+            const files = (await r.json()).filter((f) => f.type === 'file' && /\.(pdf|docx?|xlsx?|csv|pptx?|png|jpe?g)$/i.test(f.name));
+            const have = new Set(files.map((f) => f.name));
+            items = items.filter((n) => have.has(n.file));       // deleted from GitHub -> removed from the app
+            const dates = (() => { try { return JSON.parse(localStorage.getItem('mch-notif-dates') || '{}'); } catch { return {}; } })();
+            for (const f of files) {
+              const hit = items.find((n) => n.file === f.name);
+              if (hit) { hit.size = hit.size || f.size; continue; }
+              const base = f.name.replace(/\.[^.]+$/, '');
+              let d = dates[f.sha];
+              if (!d) {
+                let x;
+                if ((x = /(\d{2})[-_.](\d{2})[-_.](20\d{2})/.exec(base))) d = `${x[3]}-${x[2]}-${x[1]}`;
+                else if ((x = /(20\d{2})[-_.](\d{2})[-_.](\d{2})/.exec(base))) d = `${x[1]}-${x[2]}-${x[3]}`;
+                else {
+                  try {                                          // upload date = date of the file's latest commit
+                    const c = await (await fetch(`${api}/commits?path=notifications/${encodeURIComponent(f.name)}&per_page=1&sha=${m[3]}`)).json();
+                    d = (c[0].commit.committer.date || '').slice(0, 10);
+                  } catch { d = new Date().toISOString().slice(0, 10); }
+                }
+                dates[f.sha] = d;
+              }
+              items.push({ id: 'f-' + f.sha.slice(0, 10), title: base.replace(/[_]+/g, ' '), desc: '', cat: 'Notification', date: d, file: f.name, size: f.size, url: 'notifications/' + encodeURIComponent(f.name) });
+            }
+            try { localStorage.setItem('mch-notif-dates', JSON.stringify(dates)); } catch {}
+          }
+        }
+      } catch {}
+      this.remote = items;
+      const ids = items.map((n) => n.id);
+      const fresh = this.known ? items.filter((n) => !this.known.has(n.id) && !this.seen.has(n.id)) : [];
+      this.known = new Set(ids);
+      return fresh;
+    },
+    viewUrl(n) {
+      const e = ext(n.file);
+      if (e === 'pdf' || /^(png|jpe?g)$/.test(e)) return n.url;
+      return 'https://docs.google.com/viewer?url=' + encodeURIComponent(new URL(n.url, document.baseURI).href) + '&embedded=true';
+    }
+  };
+
+  function stripHtml() {
+    const un = N.unseen(), all = N.all(), latest = all[0], n = un.length;
+    const sub = !all.length ? 'No notifications yet' : n ? `${n} new · ${esc(un[0].title)}` : `${all.length} file${all.length === 1 ? '' : 's'} · all read`;
+    return `<div id="nstrip" class="nstrip${n ? ' has-new' : ''}">
+      <button class="nmain" data-na="open" aria-label="Open notifications">
+        <span class="nbell">${IC.bell}${n ? `<b class="nbadge">${n}</b>` : ''}</span>
+        <span class="ntxt"><strong>Notifications</strong><small>${sub}</small></span>
+      </button>
+      <div class="nicons">
+        <button class="nic" data-na="open" aria-label="View all notifications" title="View">${IC.eye}</button>
+        <button class="nic" data-na="latest" aria-label="Download latest notification" title="Download latest"${latest ? '' : ' disabled'}>${IC.down}</button>
+      </div></div>`;
+  }
+  const paintStrip = () => { const el = $('#nstrip'); if (el) el.outerHTML = stripHtml(); };
+
+  function rowHtml(n, seen) {
+    const isNew = !n.mine && !seen.has(n.id), e = ext(n.file);
+    const meta = [n.mine ? 'Added by you' : n.cat, fmtDate(n.date), e.toUpperCase() + (n.size ? ' · ' + fmt(n.size) : '')].filter(Boolean).join(' · ');
+    const btns = n.mine
+      ? `<button class="nic sm" data-na="view" data-id="${esc(n.id)}" aria-label="View" title="View">${IC.eye}</button>
+         <button class="nic sm" data-na="dl" data-id="${esc(n.id)}" aria-label="Download" title="Download">${IC.down}</button>
+         <button class="nic sm del" data-na="del" data-id="${esc(n.id)}" aria-label="Remove" title="Remove">${IC.trash}</button>`
+      : `<a class="nic sm" data-online data-seen="${esc(n.id)}" target="_blank" rel="noopener" href="${esc(N.viewUrl(n))}" aria-label="View" title="View">${IC.eye}</a>
+         <a class="nic sm" data-online data-seen="${esc(n.id)}" href="${esc(n.url)}" download="${esc(n.file)}" aria-label="Download" title="Download">${IC.down}</a>`;
+    return `<div class="nrow${isNew ? ' new' : ''}">
+      <div class="nfi" aria-hidden="true">${FILE_ICON[e] || '📎'}</div>
+      <div class="nbody"><div class="nttl">${esc(n.title)}${isNew ? '<span class="newchip">NEW</span>' : ''}</div>
+        <div class="nmeta">${esc(meta)}</div>${n.desc ? `<div class="ndesc">${esc(n.desc)}</div>` : ''}</div>
+      <div class="nbtns">${btns}</div></div>`;
+  }
+
+  function notifView() {
+    setBar(true, 'Notifications', 'Letters, guidelines & training files');
+    const nav = $('#bnav'); nav.hidden = false;
+    nav.innerHTML = navTabs.map((t) => `<button role="tab" aria-selected="false" data-tab="${t.id}"><span class="ni">${DAY_ICON[t.id]}</span><span class="nt">${esc(DAY_SHORT[t.id])}</span><span class="ns">${DAY_SUB[t.id]}</span></button>`).join('');
+    $('#offBtn').classList.remove('active');
+    const seen = N.seen, all = N.all(), n = N.unseen().length;
+    main.innerHTML = `<div class="nhead"><div><b>${all.length} file${all.length === 1 ? '' : 's'}</b><small>${n ? n + ' new' : 'All caught up'}</small></div>
+        <div class="nhbtns">${n ? '<button class="rm wide" data-na="readall">Mark all read</button>' : ''}</div></div>
+      ${all.length ? `<div class="nlist">${all.map((x) => rowHtml(x, seen)).join('')}</div>` : '<div class="empty">No notifications yet.</div>'}`;
+    scrollTo(0, 0);
+  }
+
+  // ---- files added on this device ----
+  async function addLocal(files) {
+    if (!('caches' in window)) return toast('This browser cannot store uploaded files.');
+    const c = await caches.open(N.CACHE), mine = N.mine; let ok = 0;
+    for (const f of files) {
+      if (f.size > 50e6) { toast(f.name + ' is larger than 50 MB.'); continue; }
+      const id = 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      try {
+        await c.put('/notif-up/' + id, new Response(f, { headers: { 'Content-Type': f.type || 'application/octet-stream' } }));
+        mine.unshift({ id, title: f.name.replace(/\.[^.]+$/, '').replace(/[_]+/g, ' '), file: f.name, cat: 'Uploaded', date: new Date().toISOString().slice(0, 10), size: f.size, type: f.type });
+        ok++;
+      } catch (e) { toast(e && e.name === 'QuotaExceededError' ? 'Not enough storage on this device.' : 'Could not save ' + f.name); }
+    }
+    N.setMine(mine);
+    if (ok) { toast(ok + ' file' + (ok > 1 ? 's' : '') + ' added to Notifications'); if (location.hash === '#/n/all') notifView(); else location.hash = '#/n/all'; }
+  }
+  async function localBlobUrl(id) {
+    const c = await caches.open(N.CACHE), r = await c.match('/notif-up/' + id);
+    return r ? URL.createObjectURL(await r.blob()) : null;
+  }
+  async function localAct(act, id) {
+    const m = N.mine.find((x) => x.id === id); if (!m) return;
+    if (act === 'del') {
+      if (!confirm('Remove this file from Notifications?')) return;
+      (await caches.open(N.CACHE)).delete('/notif-up/' + id); N.setMine(N.mine.filter((x) => x.id !== id)); return notifView();
+    }
+    const u = await localBlobUrl(id); if (!u) return toast('File not found on this device.');
+    const a = document.createElement('a'); a.href = u;
+    if (act === 'dl') a.download = m.file; else a.target = '_blank';
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000);
+  }
+  function downloadLatest() {
+    const n = N.all()[0]; if (!n) return;
+    if (n.mine) return localAct('dl', n.id);
+    if (!navigator.onLine) return toast('You are offline. Connect to the internet to download.');
+    const a = document.createElement('a'); a.href = n.url; a.download = n.file; document.body.appendChild(a); a.click(); a.remove();
+    N.markSeen([n.id]); paintStrip(); toast('Downloading: ' + n.title);
+  }
+
+  // ---- background refresh: picks up new uploads while the app is open ----
+  async function refreshNotifs() {
+    const fresh = await N.load();
+    if (!$('#app').hidden) { if (location.hash === '#/n/all') notifView(); else paintStrip(); }
+    if (fresh.length) toast(fresh.length === 1 ? 'New notification: ' + fresh[0].title : fresh.length + ' new notifications');
+  }
+
   // ---------- Views ----------
   let query = '';
 
@@ -160,7 +329,7 @@
 
     if (tab.id === 'video_gallery' && !query) {
       const us = D.videos.map((_, i) => 'v:' + i);
-      main.innerHTML = `<div class="vgrid">${D.videos.map((v, i) => `
+      main.innerHTML = stripHtml() + `<div class="vgrid">${D.videos.map((v, i) => `
         <div class="vcard">
           <button class="poster" data-video="${i}" aria-label="Play ${esc(v.title)}"><img loading="lazy" src="${esc(U(v.cover))}" alt="" onerror="this.style.display='none'"><span class="play"></span></button>
           <div class="vfoot"><span class="vt">${esc(v.title)}</span>${OFF.ok ? unitBtn('v:' + i, true) : ''}</div>
@@ -174,7 +343,7 @@
     const mine = D.sections.filter((s) => s.day === tab.id);
     const done = mine.filter((s) => viewed.has(s.id)).length;
 
-    main.innerHTML =
+    main.innerHTML = stripHtml() +
       `<input id="q" class="search" type="search" placeholder="Search all topics…" value="${esc(query)}" autocomplete="off">` +
       (q ? `<div class="progress">${list.length} result${list.length === 1 ? '' : 's'}</div>` :
         `<div class="progress">${done} of ${mine.length} topics viewed<div class="bar"><i style="width:${mine.length ? done / mine.length * 100 : 0}%"></i></div></div>`) +
@@ -266,7 +435,7 @@
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
     const [kind, arg] = h.split('/');
-    if (kind === 's') detailView(arg); else homeView(kind === 't' ? arg : tabs[0].id);
+    if (kind === 's') detailView(arg); else if (kind === 'n') notifView(); else homeView(kind === 't' ? arg : tabs[0].id);
   }
   addEventListener('hashchange', () => { if (!$('#app').hidden) route(); });
   const goTab = (id) => { query = ''; const h = '#/t/' + id; if (location.hash === h) route(); else location.hash = h; scrollTo(0, 0); };
@@ -284,6 +453,21 @@
     }
     else if (d.remove) { if (confirm('Remove this from offline storage?')) removeUnit(d.remove); }
     else if (d.clearall) { if (confirm('Remove everything saved for offline use?')) caches.delete(OFF.name).then(() => { OFF.sizes.clear(); toast('Offline storage cleared'); afterChange(); }); }
+  });
+
+  // Notification strip / list actions
+  main.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-na]');
+    if (t) {
+      const act = t.dataset.na;
+      if (act === 'open') location.hash = '#/n/all';
+      else if (act === 'latest') downloadLatest();
+      else if (act === 'readall') { N.markSeen(N.remote.map((x) => x.id)); notifView(); }
+      else localAct(act, t.dataset.id);
+      return;
+    }
+    const a = e.target.closest('a[data-seen]');                       // opening or downloading a file marks it as read
+    if (a && navigator.onLine) { N.markSeen([a.dataset.seen]); setTimeout(() => { const y = scrollY; notifView(); scrollTo(0, y); }, 400); }
   });
   $('#bnav').addEventListener('click', (e) => { const t = e.target.closest('[data-tab]'); if (t) goTab(t.dataset.tab); });
   offBtn.addEventListener('click', saveEverything);
@@ -312,7 +496,7 @@
     if (location.hash === '#/' || location.hash === '') route(); else location.hash = '#/';
     scrollTo(0, 0);
   });
-  if (/^#\/(s|t)\//.test(location.hash)) enter();          // deep link skips the cover
+  if (/^#\/(s|t|n)\//.test(location.hash)) enter();          // deep link skips the cover
 
   // ---------- Video player ----------
   const player = $('#player'), video = $('#video'), perr = $('#playerErr');
@@ -336,7 +520,7 @@
   // ---------- Swipe between sections ----------
   let sx = 0, sy = 0, st = 0, tracking = false;
   document.addEventListener('touchstart', (e) => {
-    tracking = !$('#app').hidden && player.hidden && !location.hash.startsWith('#/s/') && e.touches.length === 1 && !(e.target.closest && e.target.closest('input,video'));
+    tracking = !$('#app').hidden && player.hidden && !/^#\/(s|n)\//.test(location.hash) && e.touches.length === 1 && !(e.target.closest && e.target.closest('input,video'));
     if (tracking) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; st = Date.now(); }
   }, { passive: true });
   document.addEventListener('touchend', (e) => {
@@ -380,6 +564,13 @@
       if (!hadController && !$('#app').hidden) afterChange();
     });
   }
+
+
+  // Notifications: load the list, then re-check when the app is reopened, comes back online, and every 5 minutes
+  N.load().then(() => { if (!$('#app').hidden) { if (location.hash === '#/n/all') notifView(); else paintStrip(); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshNotifs(); });
+  addEventListener('online', refreshNotifs);
+  setInterval(() => { if (!document.hidden) refreshNotifs(); }, 5 * 60 * 1000);
 
   // Updates (ring -> Update/Later -> installing -> "Updated") are started from index.html via update-kit.js
 })();
