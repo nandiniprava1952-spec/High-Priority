@@ -309,6 +309,7 @@
 
   // ---- background refresh: picks up new uploads while the app is open ----
   async function refreshNotifs() {
+    discoverVideos();
     const fresh = await N.load();
     if (!$('#app').hidden) { if (location.hash === '#/n/all') notifView(); else paintStrip(); }
     if (fresh.length) toast(fresh.length === 1 ? 'New notification: ' + fresh[0].title : fresh.length + ' new notifications');
@@ -331,7 +332,7 @@
       const us = D.videos.map((_, i) => 'v:' + i);
       main.innerHTML = stripHtml() + `<div class="vgrid">${D.videos.map((v, i) => `
         <div class="vcard">
-          <button class="poster" data-video="${i}" aria-label="Play ${esc(v.title)}"><img loading="lazy" src="${esc(U(v.cover))}" alt="" onerror="this.style.display='none'"><span class="play"></span></button>
+          <button class="poster" data-video="${i}" aria-label="Play ${esc(v.title)}">${v.cover ? `<img loading="lazy" src="${esc(U(v.cover))}" alt="" onerror="this.style.display='none'">` : ''}<span class="play"></span></button>
           <div class="vfoot"><span class="vt">${esc(v.title)}</span>${OFF.ok ? unitBtn('v:' + i, true) : ''}</div>
         </div>`).join('')}</div>`;
       return;
@@ -381,7 +382,7 @@
         <div class="row">${cardHtml(s, viewed)}<button class="rm" data-remove="s:${s.id}" aria-label="Remove">🗑</button></div>`).join('')}</div>` : '') +
       (vids.length ? `<h3 class="sub">Videos</h3><div class="vgrid">${vids.map(({ v, i }) => `
         <div class="vcard">
-          <button class="poster" data-video="${i}" aria-label="Play ${esc(v.title)}"><img loading="lazy" src="${esc(U(v.cover))}" alt="" onerror="this.style.display='none'"><span class="play"></span></button>
+          <button class="poster" data-video="${i}" aria-label="Play ${esc(v.title)}">${v.cover ? `<img loading="lazy" src="${esc(U(v.cover))}" alt="" onerror="this.style.display='none'">` : ''}<span class="play"></span></button>
           <div class="vfoot"><span class="vt">${esc(v.title)}<small> · ${fmt(OFF.sizes.get(v.file) || 0)}</small></span><button class="rm" data-remove="v:${i}" aria-label="Remove">🗑</button></div>
         </div>`).join('')}</div>` : '');
     navigator.storage?.estimate?.().then((e) => { const q = $('#quota'); if (q && e.quota) q.textContent = `${fmt(e.usage)} of ${fmt(e.quota)} storage used`; });
@@ -505,7 +506,7 @@
     perr.hidden = true;
     const direct = U(v.file), local = 'offline-file/' + v.file;
     perr.querySelector('a').href = direct;
-    video.poster = U(v.cover);
+    if (v.cover) video.poster = U(v.cover); else video.removeAttribute('poster');
     const srcs = (OFF.has(v.file) ? [local] : []).concat([direct, (D.cdn || D.base) + v.file]);
     video.innerHTML = srcs.map((s) => `<source src="${esc(s)}" type="video/mp4">`).join('');
     video.querySelectorAll('source').forEach((s) => s.addEventListener('error', () => { if (!s.nextElementSibling) perr.hidden = false; }));
@@ -571,6 +572,36 @@
   document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshNotifs(); });
   addEventListener('online', refreshNotifs);
   setInterval(() => { if (!document.hidden) refreshNotifs(); }, 5 * 60 * 1000);
+
+
+  // Videos: any .mp4/.webm dropped into the videos/ folder on GitHub is added to the gallery automatically.
+  // A picture with the same name (e.g. My_Video.mp4 + My_Video.png/.jpg) is used as its cover.
+  const VKEY = 'mch-vid-found', vBase = D.videos.length;
+  const vNames = new Set(D.videos.map((v) => base(v.file)));
+  function addFoundVideos(list) {
+    let n = 0;
+    for (const v of list) if (!vNames.has(base(v.file))) { vNames.add(base(v.file)); D.videos.push(v); n++; }
+    return n;
+  }
+  try { addFoundVideos(JSON.parse(localStorage.getItem(VKEY) || '[]')); } catch {}      // last known list (works offline)
+  async function discoverVideos() {
+    const m = /githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\//.exec(D.base);
+    if (!m) return;
+    try {
+      const r = await fetch(`https://api.github.com/repos/${m[1]}/${m[2]}/contents/videos?ref=${m[3]}&t=${Date.now()}`, { cache: 'no-store' });
+      if (!r.ok) return;
+      const files = (await r.json()).filter((f) => f.type === 'file');
+      const covers = new Map(files.filter((f) => /\.(png|jpe?g|webp)$/i.test(f.name)).map((f) => [f.name.replace(/\.[^.]+$/, '').toLowerCase(), 'videos/' + f.name]));
+      const found = files.filter((f) => /\.(mp4|webm)$/i.test(f.name)).map((f) => {
+        const b = f.name.replace(/\.[^.]+$/, '');
+        return { title: b.replace(/_+/g, ' '), cover: covers.get(b.toLowerCase()) || '', file: 'videos/' + f.name };
+      });
+      try { localStorage.setItem(VKEY, JSON.stringify(found)); } catch {}
+      const added = addFoundVideos(found);
+      if (added && !$('#app').hidden && !/^#\/(s|n)\//.test(location.hash) && document.activeElement?.id !== 'q') afterChange();
+    } catch {}
+  }
+  discoverVideos();
 
   // Updates (ring -> Update/Later -> installing -> "Updated") are started from index.html via update-kit.js
 })();

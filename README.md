@@ -42,3 +42,8 @@ The strip above the search field (🔔 with View / Download latest icons) opens 
   Optional: add an entry in `notifications/index.json` for a nicer title, description and category.
   Phones check the list when the app opens, when it is reopened, and every 5 minutes – no version bump is needed.
 - Anything not yet opened/downloaded on a phone is highlighted (glowing strip, red badge with the count, **NEW** tag). Opening or downloading a file marks it read; **Mark all read** clears the rest.
+
+## Adding videos
+Upload an `.mp4` (or `.webm`) into the `videos/` folder on GitHub. It joins the Video Gallery automatically (title from the file name).
+For a cover picture, upload a `.png`/`.jpg` with the **same name** (My_Video.mp4 + My_Video.png).
+GitHub's website accepts files up to 25 MB; for bigger videos (max 100 MB) use GitHub Desktop or git, or compress the video first.
