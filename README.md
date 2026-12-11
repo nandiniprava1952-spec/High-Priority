@@ -47,3 +47,7 @@ The strip above the search field (🔔 with View / Download latest icons) opens 
 Upload an `.mp4` (or `.webm`) into the `videos/` folder on GitHub. It joins the Video Gallery automatically (title from the file name).
 For a cover picture, upload a `.png`/`.jpg` with the **same name** (My_Video.mp4 + My_Video.png).
 GitHub's website accepts files up to 25 MB; for bigger videos (max 100 MB) use GitHub Desktop or git, or compress the video first.
+
+## Day 3 – Skill Station
+Folder `skillstation/` holds the Skills Lab evaluation forms (from the Daksh Skills Lab Facilitator manual, one PDF per skill) and the IEC job aids (one PDF of the related posters per skill, plus the complete 42-poster set).
+Topics are defined in `data.js` (day id `day3_skills`).
