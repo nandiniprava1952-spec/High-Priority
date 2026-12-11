@@ -487,19 +487,14 @@ window.MCH_DATA={
    "id": "33",
    "num": 33,
    "day": "day3_skills",
-   "title": "EDD, Weight & BP Measurement",
+   "group": "IEC Job Aids",
+   "title": "IEC Job Aids – Complete Set (42 posters)",
    "items": [
     {
-     "title": "Evaluation Form – EDD, Weight & BP Measurement",
-     "image": "skillstation/S01_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S01_EDD__Weight___BP_Measurement_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – EDD, Weight & BP Measurement",
-     "image": "skillstation/S01_iec.jpg",
-     "note": "Estimating the due date, measuring weight and blood pressure at ANC. 1 poster from the IEC set.",
-     "pdf": "skillstation/S01_EDD__Weight___BP_Measurement_IEC_Job_Aids.pdf"
+     "title": "IEC Job Aids – Complete Set (42 posters)",
+     "image": "skillstation/all_iec.jpg",
+     "note": "All 42 IEC posters / job aids (Dept. of H&FW, Govt. of Odisha; supported by Jhpiego • UNICEF • NIPI).",
+     "pdf": "skillstation/IEC_Job_Aids_High_Priority_Block_Training.pdf"
     }
    ]
   },
@@ -507,19 +502,14 @@ window.MCH_DATA={
    "id": "34",
    "num": 34,
    "day": "day3_skills",
-   "title": "Abdominal Examination",
+   "group": "IEC Job Aids",
+   "title": "IEC – EDD, Weight & BP Measurement",
    "items": [
     {
-     "title": "Evaluation Form – Abdominal Examination",
-     "image": "skillstation/S02_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S02_Abdominal_Examination_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Abdominal Examination",
-     "image": "skillstation/S02_iec.jpg",
-     "note": "Inspection, palpation (fundal height, lie, presentation) and fetal heart sounds. 1 poster from the IEC set.",
-     "pdf": "skillstation/S02_Abdominal_Examination_IEC_Job_Aids.pdf"
+     "title": "IEC – EDD, Weight & BP Measurement",
+     "image": "skillstation/S01_iec.jpg",
+     "note": "Estimating the due date, measuring weight and blood pressure at ANC. 1 poster from the IEC set.",
+     "pdf": "skillstation/S01_EDD__Weight___BP_Measurement_IEC_Job_Aids.pdf"
     }
    ]
   },
@@ -527,19 +517,14 @@ window.MCH_DATA={
    "id": "35",
    "num": 35,
    "day": "day3_skills",
-   "title": "Haemoglobin Estimation",
+   "group": "IEC Job Aids",
+   "title": "IEC – Abdominal Examination",
    "items": [
     {
-     "title": "Evaluation Form – Haemoglobin Estimation",
-     "image": "skillstation/S03_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S03_Haemoglobin_Estimation_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Haemoglobin Estimation",
-     "image": "skillstation/S03_iec.jpg",
-     "note": "Haemoglobin testing and anaemia management. 3 posters from the IEC set.",
-     "pdf": "skillstation/S03_Haemoglobin_Estimation_IEC_Job_Aids.pdf"
+     "title": "IEC – Abdominal Examination",
+     "image": "skillstation/S02_iec.jpg",
+     "note": "Inspection, palpation (fundal height, lie, presentation) and fetal heart sounds. 1 poster from the IEC set.",
+     "pdf": "skillstation/S02_Abdominal_Examination_IEC_Job_Aids.pdf"
     }
    ]
   },
@@ -547,13 +532,14 @@ window.MCH_DATA={
    "id": "36",
    "num": 36,
    "day": "day3_skills",
-   "title": "Pregnancy Detection Test",
+   "group": "IEC Job Aids",
+   "title": "IEC – Haemoglobin Estimation",
    "items": [
     {
-     "title": "Evaluation Form – Pregnancy Detection Test",
-     "image": "skillstation/S04_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S04_Pregnancy_Detection_Test_Evaluation_Form.pdf"
+     "title": "IEC – Haemoglobin Estimation",
+     "image": "skillstation/S03_iec.jpg",
+     "note": "Haemoglobin testing and anaemia management. 3 posters from the IEC set.",
+     "pdf": "skillstation/S03_Haemoglobin_Estimation_IEC_Job_Aids.pdf"
     }
    ]
   },
@@ -561,16 +547,11 @@ window.MCH_DATA={
    "id": "37",
    "num": 37,
    "day": "day3_skills",
-   "title": "Urine Test",
+   "group": "IEC Job Aids",
+   "title": "IEC – Urine Test",
    "items": [
     {
-     "title": "Evaluation Form – Urine Test",
-     "image": "skillstation/S05_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S05_Urine_Test_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Urine Test",
+     "title": "IEC – Urine Test",
      "image": "skillstation/S05_iec.jpg",
      "note": "Urine testing for albumin and sugar. 1 poster from the IEC set.",
      "pdf": "skillstation/S05_Urine_Test_IEC_Job_Aids.pdf"
@@ -581,30 +562,11 @@ window.MCH_DATA={
    "id": "38",
    "num": 38,
    "day": "day3_skills",
-   "title": "Hand Washing",
+   "group": "IEC Job Aids",
+   "title": "IEC – Preparation of 0.5% Chlorine Solution",
    "items": [
     {
-     "title": "Evaluation Form – Hand Washing",
-     "image": "skillstation/S06_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S06_Hand_Washing_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "39",
-   "num": 39,
-   "day": "day3_skills",
-   "title": "Preparation of 0.5% Chlorine Solution",
-   "items": [
-    {
-     "title": "Evaluation Form – Preparation of 0.5% Chlorine Solution",
-     "image": "skillstation/S07_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S07_Preparation_of_0_5__Chlorine_Solut_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Preparation of 0.5% Chlorine Solution",
+     "title": "IEC – Preparation of 0.5% Chlorine Solution",
      "image": "skillstation/S07_iec.jpg",
      "note": "Preparing chlorine solution for decontamination; cleaning and sterilization job aids. 2 posters from the IEC set.",
      "pdf": "skillstation/S07_Preparation_of_0_5__Chlorine_Solut_IEC_Job_Aids.pdf"
@@ -612,75 +574,14 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "40",
-   "num": 40,
+   "id": "39",
+   "num": 39,
    "day": "day3_skills",
-   "title": "Personal Protective Equipment (PPE)",
+   "group": "IEC Job Aids",
+   "title": "IEC – Active Management of Third Stage of Labour (AMTSL)",
    "items": [
     {
-     "title": "Evaluation Form – Personal Protective Equipment (PPE)",
-     "image": "skillstation/S08_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S08_Personal_Protective_Equipment__PPE_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "41",
-   "num": 41,
-   "day": "day3_skills",
-   "title": "Cervical Dilatation",
-   "items": [
-    {
-     "title": "Evaluation Form – Cervical Dilatation",
-     "image": "skillstation/S09_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S09_Cervical_Dilatation_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "42",
-   "num": 42,
-   "day": "day3_skills",
-   "title": "Normal Delivery",
-   "items": [
-    {
-     "title": "Evaluation Form – Normal Delivery",
-     "image": "skillstation/S10_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S10_Normal_Delivery_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "43",
-   "num": 43,
-   "day": "day3_skills",
-   "title": "Partograph",
-   "items": [
-    {
-     "title": "Evaluation Form – Partograph",
-     "image": "skillstation/S11_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist – Includes the partograph details sheet and the partograph evaluation form.",
-     "pdf": "skillstation/S11_Partograph_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "44",
-   "num": 44,
-   "day": "day3_skills",
-   "title": "Active Management of Third Stage of Labour (AMTSL)",
-   "items": [
-    {
-     "title": "Evaluation Form – Active Management of Third Stage of Labour (AMTSL)",
-     "image": "skillstation/S12_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S12_Active_Management_of_Third_Stage_o_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Active Management of Third Stage of Labour (AMTSL)",
+     "title": "IEC – Active Management of Third Stage of Labour (AMTSL)",
      "image": "skillstation/S12_iec.jpg",
      "note": "1 poster from the IEC set.",
      "pdf": "skillstation/S12_Active_Management_of_Third_Stage_o_IEC_Job_Aids.pdf"
@@ -688,19 +589,14 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "45",
-   "num": 45,
+   "id": "40",
+   "num": 40,
    "day": "day3_skills",
-   "title": "Postpartum Haemorrhage (PPH)",
+   "group": "IEC Job Aids",
+   "title": "IEC – Postpartum Haemorrhage (PPH)",
    "items": [
     {
-     "title": "Evaluation Form – Postpartum Haemorrhage (PPH)",
-     "image": "skillstation/S13_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S13_Postpartum_Haemorrhage__PPH_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Postpartum Haemorrhage (PPH)",
+     "title": "IEC – Postpartum Haemorrhage (PPH)",
      "image": "skillstation/S13_iec.jpg",
      "note": "Initial and atonic PPH management, pre-referral stabilisation, calibrated drape. 4 posters from the IEC set.",
      "pdf": "skillstation/S13_Postpartum_Haemorrhage__PPH_IEC_Job_Aids.pdf"
@@ -708,75 +604,14 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "46",
-   "num": 46,
+   "id": "41",
+   "num": 41,
    "day": "day3_skills",
-   "title": "Insertion of IV Line",
+   "group": "IEC Job Aids",
+   "title": "IEC – Eclampsia",
    "items": [
     {
-     "title": "Evaluation Form – Insertion of IV Line",
-     "image": "skillstation/S14_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S14_Insertion_of_IV_Line_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "47",
-   "num": 47,
-   "day": "day3_skills",
-   "title": "Catheterization",
-   "items": [
-    {
-     "title": "Evaluation Form – Catheterization",
-     "image": "skillstation/S15_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S15_Catheterization_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "48",
-   "num": 48,
-   "day": "day3_skills",
-   "title": "CAB Approach",
-   "items": [
-    {
-     "title": "Evaluation Form – CAB Approach",
-     "image": "skillstation/S16_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S16_CAB_Approach_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "49",
-   "num": 49,
-   "day": "day3_skills",
-   "title": "IUCD",
-   "items": [
-    {
-     "title": "Evaluation Form – IUCD",
-     "image": "skillstation/S17_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S17_IUCD_Evaluation_Form.pdf"
-    }
-   ]
-  },
-  {
-   "id": "50",
-   "num": 50,
-   "day": "day3_skills",
-   "title": "Eclampsia",
-   "items": [
-    {
-     "title": "Evaluation Form – Eclampsia",
-     "image": "skillstation/S18_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S18_Eclampsia_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Eclampsia",
+     "title": "IEC – Eclampsia",
      "image": "skillstation/S18_iec.jpg",
      "note": "Eclampsia protocol, severe pre-eclampsia management and pre-referral stabilisation. 4 posters from the IEC set.",
      "pdf": "skillstation/S18_Eclampsia_IEC_Job_Aids.pdf"
@@ -784,19 +619,14 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "51",
-   "num": 51,
+   "id": "42",
+   "num": 42,
    "day": "day3_skills",
-   "title": "Newborn Care Corner",
+   "group": "IEC Job Aids",
+   "title": "IEC – Newborn Care Corner",
    "items": [
     {
-     "title": "Evaluation Form – Newborn Care Corner",
-     "image": "skillstation/S19_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S19_Newborn_Care_Corner_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Newborn Care Corner",
+     "title": "IEC – Newborn Care Corner",
      "image": "skillstation/S19_iec.jpg",
      "note": "Admission criteria, newborn care and danger signs, neonatal transport. 4 posters from the IEC set.",
      "pdf": "skillstation/S19_Newborn_Care_Corner_IEC_Job_Aids.pdf"
@@ -804,19 +634,14 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "52",
-   "num": 52,
+   "id": "43",
+   "num": 43,
    "day": "day3_skills",
-   "title": "Essential Newborn Care (ENBC)",
+   "group": "IEC Job Aids",
+   "title": "IEC – Essential Newborn Care (ENBC)",
    "items": [
     {
-     "title": "Evaluation Form – Essential Newborn Care (ENBC)",
-     "image": "skillstation/S20_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S20_Essential_Newborn_Care__ENBC_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Essential Newborn Care (ENBC)",
+     "title": "IEC – Essential Newborn Care (ENBC)",
      "image": "skillstation/S20_iec.jpg",
      "note": "ENBC steps, Vitamin K, breastfeeding position and attachment. 4 posters from the IEC set.",
      "pdf": "skillstation/S20_Essential_Newborn_Care__ENBC_IEC_Job_Aids.pdf"
@@ -824,19 +649,14 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "53",
-   "num": 53,
+   "id": "44",
+   "num": 44,
    "day": "day3_skills",
-   "title": "Newborn Resuscitation",
+   "group": "IEC Job Aids",
+   "title": "IEC – Newborn Resuscitation",
    "items": [
     {
-     "title": "Evaluation Form – Newborn Resuscitation",
-     "image": "skillstation/S21_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S21_Newborn_Resuscitation_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Newborn Resuscitation",
+     "title": "IEC – Newborn Resuscitation",
      "image": "skillstation/S21_iec.jpg",
      "note": "1 poster from the IEC set.",
      "pdf": "skillstation/S21_Newborn_Resuscitation_IEC_Job_Aids.pdf"
@@ -844,19 +664,14 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "54",
-   "num": 54,
+   "id": "45",
+   "num": 45,
    "day": "day3_skills",
-   "title": "Inhaler and Nebulizer",
+   "group": "IEC Job Aids",
+   "title": "IEC – Inhaler and Nebulizer",
    "items": [
     {
-     "title": "Evaluation Form – Inhaler and Nebulizer",
-     "image": "skillstation/S22_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S22_Inhaler_and_Nebulizer_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Inhaler and Nebulizer",
+     "title": "IEC – Inhaler and Nebulizer",
      "image": "skillstation/S22_iec.jpg",
      "note": "1 poster from the IEC set.",
      "pdf": "skillstation/S22_Inhaler_and_Nebulizer_IEC_Job_Aids.pdf"
@@ -864,19 +679,14 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "55",
-   "num": 55,
+   "id": "46",
+   "num": 46,
    "day": "day3_skills",
-   "title": "Kangaroo Mother Care (KMC)",
+   "group": "IEC Job Aids",
+   "title": "IEC – Kangaroo Mother Care (KMC)",
    "items": [
     {
-     "title": "Evaluation Form – Kangaroo Mother Care (KMC)",
-     "image": "skillstation/S23_form.jpg",
-     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
-     "pdf": "skillstation/S23_Kangaroo_Mother_Care__KMC_Evaluation_Form.pdf"
-    },
-    {
-     "title": "IEC Job Aids – Kangaroo Mother Care (KMC)",
+     "title": "IEC – Kangaroo Mother Care (KMC)",
      "image": "skillstation/S23_iec.jpg",
      "note": "2 posters from the IEC set.",
      "pdf": "skillstation/S23_Kangaroo_Mother_Care__KMC_IEC_Job_Aids.pdf"
@@ -884,10 +694,11 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "56",
-   "num": 56,
+   "id": "47",
+   "num": 47,
    "day": "day3_skills",
-   "title": "All Evaluation Forms – Complete Set",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Forms – Complete Set (23 skills)",
    "items": [
     {
      "title": "All Evaluation Forms – Skills Lab (23 skills)",
@@ -898,16 +709,347 @@ window.MCH_DATA={
    ]
   },
   {
+   "id": "48",
+   "num": 48,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – EDD, Weight & BP Measurement",
+   "items": [
+    {
+     "title": "Evaluation Form – EDD, Weight & BP Measurement",
+     "image": "skillstation/S01_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S01_EDD__Weight___BP_Measurement_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "49",
+   "num": 49,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Abdominal Examination",
+   "items": [
+    {
+     "title": "Evaluation Form – Abdominal Examination",
+     "image": "skillstation/S02_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S02_Abdominal_Examination_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "num": 50,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Haemoglobin Estimation",
+   "items": [
+    {
+     "title": "Evaluation Form – Haemoglobin Estimation",
+     "image": "skillstation/S03_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S03_Haemoglobin_Estimation_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "num": 51,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Pregnancy Detection Test",
+   "items": [
+    {
+     "title": "Evaluation Form – Pregnancy Detection Test",
+     "image": "skillstation/S04_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S04_Pregnancy_Detection_Test_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "num": 52,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Urine Test",
+   "items": [
+    {
+     "title": "Evaluation Form – Urine Test",
+     "image": "skillstation/S05_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S05_Urine_Test_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "53",
+   "num": 53,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Hand Washing",
+   "items": [
+    {
+     "title": "Evaluation Form – Hand Washing",
+     "image": "skillstation/S06_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S06_Hand_Washing_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "54",
+   "num": 54,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Preparation of 0.5% Chlorine Solution",
+   "items": [
+    {
+     "title": "Evaluation Form – Preparation of 0.5% Chlorine Solution",
+     "image": "skillstation/S07_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S07_Preparation_of_0_5__Chlorine_Solut_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "55",
+   "num": 55,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Personal Protective Equipment (PPE)",
+   "items": [
+    {
+     "title": "Evaluation Form – Personal Protective Equipment (PPE)",
+     "image": "skillstation/S08_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S08_Personal_Protective_Equipment__PPE_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "56",
+   "num": 56,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Cervical Dilatation",
+   "items": [
+    {
+     "title": "Evaluation Form – Cervical Dilatation",
+     "image": "skillstation/S09_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S09_Cervical_Dilatation_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
    "id": "57",
    "num": 57,
    "day": "day3_skills",
-   "title": "IEC Job Aids – Complete Set (42 posters)",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Normal Delivery",
    "items": [
     {
-     "title": "IEC Job Aids – High Priority Block Training",
-     "image": "skillstation/all_iec.jpg",
-     "note": "All 42 IEC posters / job aids (Dept. of H&FW, Govt. of Odisha; supported by Jhpiego • UNICEF • NIPI).",
-     "pdf": "skillstation/IEC_Job_Aids_High_Priority_Block_Training.pdf"
+     "title": "Evaluation Form – Normal Delivery",
+     "image": "skillstation/S10_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S10_Normal_Delivery_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "58",
+   "num": 58,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Partograph",
+   "items": [
+    {
+     "title": "Evaluation Form – Partograph",
+     "image": "skillstation/S11_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist – Includes the partograph details sheet and the partograph evaluation form.",
+     "pdf": "skillstation/S11_Partograph_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "59",
+   "num": 59,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Active Management of Third Stage of Labour (AMTSL)",
+   "items": [
+    {
+     "title": "Evaluation Form – Active Management of Third Stage of Labour (AMTSL)",
+     "image": "skillstation/S12_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S12_Active_Management_of_Third_Stage_o_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "60",
+   "num": 60,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Postpartum Haemorrhage (PPH)",
+   "items": [
+    {
+     "title": "Evaluation Form – Postpartum Haemorrhage (PPH)",
+     "image": "skillstation/S13_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S13_Postpartum_Haemorrhage__PPH_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "61",
+   "num": 61,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Insertion of IV Line",
+   "items": [
+    {
+     "title": "Evaluation Form – Insertion of IV Line",
+     "image": "skillstation/S14_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S14_Insertion_of_IV_Line_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "62",
+   "num": 62,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Catheterization",
+   "items": [
+    {
+     "title": "Evaluation Form – Catheterization",
+     "image": "skillstation/S15_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S15_Catheterization_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "63",
+   "num": 63,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – CAB Approach",
+   "items": [
+    {
+     "title": "Evaluation Form – CAB Approach",
+     "image": "skillstation/S16_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S16_CAB_Approach_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "64",
+   "num": 64,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – IUCD",
+   "items": [
+    {
+     "title": "Evaluation Form – IUCD",
+     "image": "skillstation/S17_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S17_IUCD_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "65",
+   "num": 65,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Eclampsia",
+   "items": [
+    {
+     "title": "Evaluation Form – Eclampsia",
+     "image": "skillstation/S18_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S18_Eclampsia_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "66",
+   "num": 66,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Newborn Care Corner",
+   "items": [
+    {
+     "title": "Evaluation Form – Newborn Care Corner",
+     "image": "skillstation/S19_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S19_Newborn_Care_Corner_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "67",
+   "num": 67,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Essential Newborn Care (ENBC)",
+   "items": [
+    {
+     "title": "Evaluation Form – Essential Newborn Care (ENBC)",
+     "image": "skillstation/S20_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S20_Essential_Newborn_Care__ENBC_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "68",
+   "num": 68,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Newborn Resuscitation",
+   "items": [
+    {
+     "title": "Evaluation Form – Newborn Resuscitation",
+     "image": "skillstation/S21_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S21_Newborn_Resuscitation_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "69",
+   "num": 69,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Inhaler and Nebulizer",
+   "items": [
+    {
+     "title": "Evaluation Form – Inhaler and Nebulizer",
+     "image": "skillstation/S22_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S22_Inhaler_and_Nebulizer_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "70",
+   "num": 70,
+   "day": "day3_skills",
+   "group": "Evaluation Forms",
+   "title": "Evaluation Form – Kangaroo Mother Care (KMC)",
+   "items": [
+    {
+     "title": "Evaluation Form – Kangaroo Mother Care (KMC)",
+     "image": "skillstation/S23_form.jpg",
+     "note": "Skills Lab (Daksh) OSCE evaluation checklist",
+     "pdf": "skillstation/S23_Kangaroo_Mother_Care__KMC_Evaluation_Form.pdf"
     }
    ]
   }

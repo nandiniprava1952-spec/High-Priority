@@ -348,13 +348,22 @@
       `<input id="q" class="search" type="search" placeholder="Search all topics…" value="${esc(query)}" autocomplete="off">` +
       (q ? `<div class="progress">${list.length} result${list.length === 1 ? '' : 's'}</div>` :
         `<div class="progress">${done} of ${mine.length} topics viewed<div class="bar"><i style="width:${mine.length ? done / mine.length * 100 : 0}%"></i></div></div>`) +
-      (list.length ? `<div class="grid">${list.map((s) => cardHtml(s, viewed)).join('')}</div>` : `<div class="empty">No topics match “${esc(query)}”.</div>`);
+      (list.length ? groupedList(list, viewed, !q) : `<div class="empty">No topics match “${esc(query)}”.</div>`);
 
     const q$ = $('#q');
     if (q$) q$.addEventListener('input', (e) => {
       query = e.target.value; const pos = e.target.selectionStart; homeView(dayId);
       const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos);
     });
+  }
+
+  // topics may carry a `group` (e.g. Day 3: IEC Job Aids first, then Evaluation Forms) -> shown under headings
+  function groupedList(list, viewed, headings) {
+    if (!headings || !list.some((s) => s.group)) return `<div class="grid">${list.map((s) => cardHtml(s, viewed)).join('')}</div>`;
+    let out = '', cur = null, buf = [];
+    const flush = () => { if (buf.length) out += (cur ? `<h3 class="sub">${esc(cur)}</h3>` : '') + `<div class="grid">${buf.map((s) => cardHtml(s, viewed)).join('')}</div>`; buf = []; };
+    for (const s of list) { if ((s.group || '') !== cur) { flush(); cur = s.group || ''; } buf.push(s); }
+    flush(); return out;
   }
 
   function cardHtml(s, viewed) {
