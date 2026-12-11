@@ -50,4 +50,4 @@ GitHub's website accepts files up to 25 MB; for bigger videos (max 100 MB) use G
 
 ## Day 3 – Skill Station
 Folder `skillstation/` holds the Skills Lab evaluation forms (from the Daksh Skills Lab Facilitator manual, one PDF per skill) and the IEC job aids (one PDF of the related posters per skill, plus the complete 42-poster set).
-Topics are defined in `data.js` (day id `day3_skills`). The tab shows **IEC Job Aids** first, then **Evaluation Forms** (set by each topic's `group`).
+Topics are defined in `data.js` (day id `day3_skills`). Each topic shows its **IEC Job Aids** first, then its **Evaluation Form**; the last topic holds the complete sets.

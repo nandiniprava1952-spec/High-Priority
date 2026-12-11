@@ -487,234 +487,14 @@ window.MCH_DATA={
    "id": "33",
    "num": 33,
    "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC Job Aids – Complete Set (42 posters)",
+   "title": "EDD, Weight & BP Measurement",
    "items": [
     {
-     "title": "IEC Job Aids – Complete Set (42 posters)",
-     "image": "skillstation/all_iec.jpg",
-     "note": "All 42 IEC posters / job aids (Dept. of H&FW, Govt. of Odisha; supported by Jhpiego • UNICEF • NIPI).",
-     "pdf": "skillstation/IEC_Job_Aids_High_Priority_Block_Training.pdf"
-    }
-   ]
-  },
-  {
-   "id": "34",
-   "num": 34,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – EDD, Weight & BP Measurement",
-   "items": [
-    {
-     "title": "IEC – EDD, Weight & BP Measurement",
+     "title": "IEC Job Aids – EDD, Weight & BP Measurement",
      "image": "skillstation/S01_iec.jpg",
      "note": "Estimating the due date, measuring weight and blood pressure at ANC. 1 poster from the IEC set.",
      "pdf": "skillstation/S01_EDD__Weight___BP_Measurement_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "35",
-   "num": 35,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Abdominal Examination",
-   "items": [
-    {
-     "title": "IEC – Abdominal Examination",
-     "image": "skillstation/S02_iec.jpg",
-     "note": "Inspection, palpation (fundal height, lie, presentation) and fetal heart sounds. 1 poster from the IEC set.",
-     "pdf": "skillstation/S02_Abdominal_Examination_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "36",
-   "num": 36,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Haemoglobin Estimation",
-   "items": [
-    {
-     "title": "IEC – Haemoglobin Estimation",
-     "image": "skillstation/S03_iec.jpg",
-     "note": "Haemoglobin testing and anaemia management. 3 posters from the IEC set.",
-     "pdf": "skillstation/S03_Haemoglobin_Estimation_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "37",
-   "num": 37,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Urine Test",
-   "items": [
-    {
-     "title": "IEC – Urine Test",
-     "image": "skillstation/S05_iec.jpg",
-     "note": "Urine testing for albumin and sugar. 1 poster from the IEC set.",
-     "pdf": "skillstation/S05_Urine_Test_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "38",
-   "num": 38,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Preparation of 0.5% Chlorine Solution",
-   "items": [
-    {
-     "title": "IEC – Preparation of 0.5% Chlorine Solution",
-     "image": "skillstation/S07_iec.jpg",
-     "note": "Preparing chlorine solution for decontamination; cleaning and sterilization job aids. 2 posters from the IEC set.",
-     "pdf": "skillstation/S07_Preparation_of_0_5__Chlorine_Solut_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "39",
-   "num": 39,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Active Management of Third Stage of Labour (AMTSL)",
-   "items": [
-    {
-     "title": "IEC – Active Management of Third Stage of Labour (AMTSL)",
-     "image": "skillstation/S12_iec.jpg",
-     "note": "1 poster from the IEC set.",
-     "pdf": "skillstation/S12_Active_Management_of_Third_Stage_o_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "40",
-   "num": 40,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Postpartum Haemorrhage (PPH)",
-   "items": [
-    {
-     "title": "IEC – Postpartum Haemorrhage (PPH)",
-     "image": "skillstation/S13_iec.jpg",
-     "note": "Initial and atonic PPH management, pre-referral stabilisation, calibrated drape. 4 posters from the IEC set.",
-     "pdf": "skillstation/S13_Postpartum_Haemorrhage__PPH_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "41",
-   "num": 41,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Eclampsia",
-   "items": [
-    {
-     "title": "IEC – Eclampsia",
-     "image": "skillstation/S18_iec.jpg",
-     "note": "Eclampsia protocol, severe pre-eclampsia management and pre-referral stabilisation. 4 posters from the IEC set.",
-     "pdf": "skillstation/S18_Eclampsia_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "42",
-   "num": 42,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Newborn Care Corner",
-   "items": [
-    {
-     "title": "IEC – Newborn Care Corner",
-     "image": "skillstation/S19_iec.jpg",
-     "note": "Admission criteria, newborn care and danger signs, neonatal transport. 4 posters from the IEC set.",
-     "pdf": "skillstation/S19_Newborn_Care_Corner_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "43",
-   "num": 43,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Essential Newborn Care (ENBC)",
-   "items": [
-    {
-     "title": "IEC – Essential Newborn Care (ENBC)",
-     "image": "skillstation/S20_iec.jpg",
-     "note": "ENBC steps, Vitamin K, breastfeeding position and attachment. 4 posters from the IEC set.",
-     "pdf": "skillstation/S20_Essential_Newborn_Care__ENBC_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "44",
-   "num": 44,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Newborn Resuscitation",
-   "items": [
-    {
-     "title": "IEC – Newborn Resuscitation",
-     "image": "skillstation/S21_iec.jpg",
-     "note": "1 poster from the IEC set.",
-     "pdf": "skillstation/S21_Newborn_Resuscitation_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "45",
-   "num": 45,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Inhaler and Nebulizer",
-   "items": [
-    {
-     "title": "IEC – Inhaler and Nebulizer",
-     "image": "skillstation/S22_iec.jpg",
-     "note": "1 poster from the IEC set.",
-     "pdf": "skillstation/S22_Inhaler_and_Nebulizer_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "46",
-   "num": 46,
-   "day": "day3_skills",
-   "group": "IEC Job Aids",
-   "title": "IEC – Kangaroo Mother Care (KMC)",
-   "items": [
-    {
-     "title": "IEC – Kangaroo Mother Care (KMC)",
-     "image": "skillstation/S23_iec.jpg",
-     "note": "2 posters from the IEC set.",
-     "pdf": "skillstation/S23_Kangaroo_Mother_Care__KMC_IEC_Job_Aids.pdf"
-    }
-   ]
-  },
-  {
-   "id": "47",
-   "num": 47,
-   "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Forms – Complete Set (23 skills)",
-   "items": [
-    {
-     "title": "All Evaluation Forms – Skills Lab (23 skills)",
-     "image": "skillstation/all_forms.jpg",
-     "note": "Daksh Skills Lab RMNCH+A – Training Manual for Facilitators: all OSCE evaluation forms in one file.",
-     "pdf": "skillstation/All_Evaluation_Forms_Skills_Lab.pdf"
-    }
-   ]
-  },
-  {
-   "id": "48",
-   "num": 48,
-   "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – EDD, Weight & BP Measurement",
-   "items": [
+    },
     {
      "title": "Evaluation Form – EDD, Weight & BP Measurement",
      "image": "skillstation/S01_form.jpg",
@@ -724,12 +504,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "49",
-   "num": 49,
+   "id": "34",
+   "num": 34,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Abdominal Examination",
+   "title": "Abdominal Examination",
    "items": [
+    {
+     "title": "IEC Job Aids – Abdominal Examination",
+     "image": "skillstation/S02_iec.jpg",
+     "note": "Inspection, palpation (fundal height, lie, presentation) and fetal heart sounds. 1 poster from the IEC set.",
+     "pdf": "skillstation/S02_Abdominal_Examination_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Abdominal Examination",
      "image": "skillstation/S02_form.jpg",
@@ -739,12 +524,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "50",
-   "num": 50,
+   "id": "35",
+   "num": 35,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Haemoglobin Estimation",
+   "title": "Haemoglobin Estimation",
    "items": [
+    {
+     "title": "IEC Job Aids – Haemoglobin Estimation",
+     "image": "skillstation/S03_iec.jpg",
+     "note": "Haemoglobin testing and anaemia management. 3 posters from the IEC set.",
+     "pdf": "skillstation/S03_Haemoglobin_Estimation_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Haemoglobin Estimation",
      "image": "skillstation/S03_form.jpg",
@@ -754,11 +544,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "51",
-   "num": 51,
+   "id": "36",
+   "num": 36,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Pregnancy Detection Test",
+   "title": "Pregnancy Detection Test",
    "items": [
     {
      "title": "Evaluation Form – Pregnancy Detection Test",
@@ -769,12 +558,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "52",
-   "num": 52,
+   "id": "37",
+   "num": 37,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Urine Test",
+   "title": "Urine Test",
    "items": [
+    {
+     "title": "IEC Job Aids – Urine Test",
+     "image": "skillstation/S05_iec.jpg",
+     "note": "Urine testing for albumin and sugar. 1 poster from the IEC set.",
+     "pdf": "skillstation/S05_Urine_Test_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Urine Test",
      "image": "skillstation/S05_form.jpg",
@@ -784,11 +578,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "53",
-   "num": 53,
+   "id": "38",
+   "num": 38,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Hand Washing",
+   "title": "Hand Washing",
    "items": [
     {
      "title": "Evaluation Form – Hand Washing",
@@ -799,12 +592,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "54",
-   "num": 54,
+   "id": "39",
+   "num": 39,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Preparation of 0.5% Chlorine Solution",
+   "title": "Preparation of 0.5% Chlorine Solution",
    "items": [
+    {
+     "title": "IEC Job Aids – Preparation of 0.5% Chlorine Solution",
+     "image": "skillstation/S07_iec.jpg",
+     "note": "Preparing chlorine solution for decontamination; cleaning and sterilization job aids. 2 posters from the IEC set.",
+     "pdf": "skillstation/S07_Preparation_of_0_5__Chlorine_Solut_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Preparation of 0.5% Chlorine Solution",
      "image": "skillstation/S07_form.jpg",
@@ -814,11 +612,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "55",
-   "num": 55,
+   "id": "40",
+   "num": 40,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Personal Protective Equipment (PPE)",
+   "title": "Personal Protective Equipment (PPE)",
    "items": [
     {
      "title": "Evaluation Form – Personal Protective Equipment (PPE)",
@@ -829,11 +626,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "56",
-   "num": 56,
+   "id": "41",
+   "num": 41,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Cervical Dilatation",
+   "title": "Cervical Dilatation",
    "items": [
     {
      "title": "Evaluation Form – Cervical Dilatation",
@@ -844,11 +640,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "57",
-   "num": 57,
+   "id": "42",
+   "num": 42,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Normal Delivery",
+   "title": "Normal Delivery",
    "items": [
     {
      "title": "Evaluation Form – Normal Delivery",
@@ -859,11 +654,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "58",
-   "num": 58,
+   "id": "43",
+   "num": 43,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Partograph",
+   "title": "Partograph",
    "items": [
     {
      "title": "Evaluation Form – Partograph",
@@ -874,12 +668,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "59",
-   "num": 59,
+   "id": "44",
+   "num": 44,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Active Management of Third Stage of Labour (AMTSL)",
+   "title": "Active Management of Third Stage of Labour (AMTSL)",
    "items": [
+    {
+     "title": "IEC Job Aids – Active Management of Third Stage of Labour (AMTSL)",
+     "image": "skillstation/S12_iec.jpg",
+     "note": "1 poster from the IEC set.",
+     "pdf": "skillstation/S12_Active_Management_of_Third_Stage_o_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Active Management of Third Stage of Labour (AMTSL)",
      "image": "skillstation/S12_form.jpg",
@@ -889,12 +688,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "60",
-   "num": 60,
+   "id": "45",
+   "num": 45,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Postpartum Haemorrhage (PPH)",
+   "title": "Postpartum Haemorrhage (PPH)",
    "items": [
+    {
+     "title": "IEC Job Aids – Postpartum Haemorrhage (PPH)",
+     "image": "skillstation/S13_iec.jpg",
+     "note": "Initial and atonic PPH management, pre-referral stabilisation, calibrated drape. 4 posters from the IEC set.",
+     "pdf": "skillstation/S13_Postpartum_Haemorrhage__PPH_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Postpartum Haemorrhage (PPH)",
      "image": "skillstation/S13_form.jpg",
@@ -904,11 +708,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "61",
-   "num": 61,
+   "id": "46",
+   "num": 46,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Insertion of IV Line",
+   "title": "Insertion of IV Line",
    "items": [
     {
      "title": "Evaluation Form – Insertion of IV Line",
@@ -919,11 +722,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "62",
-   "num": 62,
+   "id": "47",
+   "num": 47,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Catheterization",
+   "title": "Catheterization",
    "items": [
     {
      "title": "Evaluation Form – Catheterization",
@@ -934,11 +736,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "63",
-   "num": 63,
+   "id": "48",
+   "num": 48,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – CAB Approach",
+   "title": "CAB Approach",
    "items": [
     {
      "title": "Evaluation Form – CAB Approach",
@@ -949,11 +750,10 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "64",
-   "num": 64,
+   "id": "49",
+   "num": 49,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – IUCD",
+   "title": "IUCD",
    "items": [
     {
      "title": "Evaluation Form – IUCD",
@@ -964,12 +764,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "65",
-   "num": 65,
+   "id": "50",
+   "num": 50,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Eclampsia",
+   "title": "Eclampsia",
    "items": [
+    {
+     "title": "IEC Job Aids – Eclampsia",
+     "image": "skillstation/S18_iec.jpg",
+     "note": "Eclampsia protocol, severe pre-eclampsia management and pre-referral stabilisation. 4 posters from the IEC set.",
+     "pdf": "skillstation/S18_Eclampsia_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Eclampsia",
      "image": "skillstation/S18_form.jpg",
@@ -979,12 +784,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "66",
-   "num": 66,
+   "id": "51",
+   "num": 51,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Newborn Care Corner",
+   "title": "Newborn Care Corner",
    "items": [
+    {
+     "title": "IEC Job Aids – Newborn Care Corner",
+     "image": "skillstation/S19_iec.jpg",
+     "note": "Admission criteria, newborn care and danger signs, neonatal transport. 4 posters from the IEC set.",
+     "pdf": "skillstation/S19_Newborn_Care_Corner_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Newborn Care Corner",
      "image": "skillstation/S19_form.jpg",
@@ -994,12 +804,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "67",
-   "num": 67,
+   "id": "52",
+   "num": 52,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Essential Newborn Care (ENBC)",
+   "title": "Essential Newborn Care (ENBC)",
    "items": [
+    {
+     "title": "IEC Job Aids – Essential Newborn Care (ENBC)",
+     "image": "skillstation/S20_iec.jpg",
+     "note": "ENBC steps, Vitamin K, breastfeeding position and attachment. 4 posters from the IEC set.",
+     "pdf": "skillstation/S20_Essential_Newborn_Care__ENBC_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Essential Newborn Care (ENBC)",
      "image": "skillstation/S20_form.jpg",
@@ -1009,12 +824,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "68",
-   "num": 68,
+   "id": "53",
+   "num": 53,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Newborn Resuscitation",
+   "title": "Newborn Resuscitation",
    "items": [
+    {
+     "title": "IEC Job Aids – Newborn Resuscitation",
+     "image": "skillstation/S21_iec.jpg",
+     "note": "1 poster from the IEC set.",
+     "pdf": "skillstation/S21_Newborn_Resuscitation_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Newborn Resuscitation",
      "image": "skillstation/S21_form.jpg",
@@ -1024,12 +844,17 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "69",
-   "num": 69,
+   "id": "54",
+   "num": 54,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Inhaler and Nebulizer",
+   "title": "Inhaler and Nebulizer",
    "items": [
+    {
+     "title": "IEC Job Aids – Inhaler and Nebulizer",
+     "image": "skillstation/S22_iec.jpg",
+     "note": "1 poster from the IEC set.",
+     "pdf": "skillstation/S22_Inhaler_and_Nebulizer_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Inhaler and Nebulizer",
      "image": "skillstation/S22_form.jpg",
@@ -1039,17 +864,42 @@ window.MCH_DATA={
    ]
   },
   {
-   "id": "70",
-   "num": 70,
+   "id": "55",
+   "num": 55,
    "day": "day3_skills",
-   "group": "Evaluation Forms",
-   "title": "Evaluation Form – Kangaroo Mother Care (KMC)",
+   "title": "Kangaroo Mother Care (KMC)",
    "items": [
+    {
+     "title": "IEC Job Aids – Kangaroo Mother Care (KMC)",
+     "image": "skillstation/S23_iec.jpg",
+     "note": "2 posters from the IEC set.",
+     "pdf": "skillstation/S23_Kangaroo_Mother_Care__KMC_IEC_Job_Aids.pdf"
+    },
     {
      "title": "Evaluation Form – Kangaroo Mother Care (KMC)",
      "image": "skillstation/S23_form.jpg",
      "note": "Skills Lab (Daksh) OSCE evaluation checklist",
      "pdf": "skillstation/S23_Kangaroo_Mother_Care__KMC_Evaluation_Form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "56",
+   "num": 56,
+   "day": "day3_skills",
+   "title": "Complete Sets – All IEC Job Aids & Evaluation Forms",
+   "items": [
+    {
+     "title": "IEC Job Aids – All 42 posters",
+     "image": "skillstation/all_iec.jpg",
+     "note": "All 42 IEC posters / job aids (Dept. of H&FW, Govt. of Odisha; supported by Jhpiego • UNICEF • NIPI).",
+     "pdf": "skillstation/IEC_Job_Aids_High_Priority_Block_Training.pdf"
+    },
+    {
+     "title": "Evaluation Forms – All 23 skills",
+     "image": "skillstation/all_forms.jpg",
+     "note": "Daksh Skills Lab RMNCH+A – Training Manual for Facilitators: all OSCE evaluation forms in one file.",
+     "pdf": "skillstation/All_Evaluation_Forms_Skills_Lab.pdf"
     }
    ]
   }
