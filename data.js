@@ -251,6 +251,18 @@ window.MCH_DATA={
      "image": "B6.png",
      "pptx": "B6.pptx",
      "pdf": "B6.pdf"
+    },
+    {
+     "title": "IMNCI Chart Booklet for Medical Officers (2023)",
+     "image": "B6_imnci_chart.png",
+     "pdf": "B6_imnci_chart.pdf",
+     "note": "Child Health Division, MoHFW, Govt. of India \u2013 assess, classify and treat charts (50 pages)."
+    },
+    {
+     "title": "IMNCI Participant Module for Medical Officers (2023)",
+     "image": "B6_imnci_module.png",
+     "pdf": "B6_imnci_module.pdf",
+     "note": "Child Health Division, MoHFW, Govt. of India \u2013 full participant training module (140 pages)."
     }
    ]
   },
