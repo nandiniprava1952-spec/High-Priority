@@ -45,6 +45,7 @@ The strip above the search field (🔔 with View / Download latest icons) opens 
 
 ## Adding videos
 Upload an `.mp4` (or `.webm`) into the `videos/` folder on GitHub. It joins the Video Gallery automatically (title from the file name).
+To show a video under a topic, start its file name with the topic number: `T7_My_Video.mp4` (Topic 7), or `T7-13_My_Video.mp4` (Topics 7 and 13). Without a prefix it appears under *Other videos*.
 For a cover picture, upload a `.png`/`.jpg` with the **same name** (My_Video.mp4 + My_Video.png).
 GitHub's website accepts files up to 25 MB; for bigger videos (max 100 MB) use GitHub Desktop or git, or compress the video first.
 

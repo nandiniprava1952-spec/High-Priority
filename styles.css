@@ -184,3 +184,22 @@ button{font:inherit;color:inherit;cursor:pointer}
 @keyframes npulse{0%,100%{opacity:1}50%{opacity:.55}}
 @media (max-width:420px){.nrow{flex-wrap:wrap}.nbtns{margin-left:52px}.nic{width:40px;height:40px}}
 @media (prefers-reduced-motion:reduce){.nstrip.has-new,.nstrip.has-new .nbell,.nrow.new,.newchip{animation:none}}
+
+/* ---------- Videos by topic ---------- */
+.vbadge{display:inline-flex;align-items:center;gap:5px;margin-top:6px;padding:5px 12px;border-radius:99px;background:rgba(70,85,58,.14);border:1.5px solid var(--olive);color:var(--olive-d);font:700 12.5px/1.2 system-ui,sans-serif}
+.vbadge:active{background:var(--olive);color:#fff}
+.vchips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;margin:0 -2px;scrollbar-width:none}
+.vchips::-webkit-scrollbar{display:none}
+.vchip{flex:none;min-height:40px;padding:0 12px;border-radius:99px;border:1.5px solid var(--olive);background:var(--card);color:var(--olive-d);font-weight:650;font-size:13px;white-space:nowrap}
+.vchip b{margin-left:4px;background:var(--olive);color:#fff;border-radius:99px;padding:1px 7px;font-size:11px}
+.vsub{display:flex;flex-direction:column;align-items:flex-start;gap:2px;color:var(--ink)}
+.vsub button{background:none;border:0;padding:4px 0;font:inherit;font-weight:700;text-align:left;color:var(--olive-d);text-decoration:underline;text-decoration-color:rgba(70,85,58,.35);text-underline-offset:4px}
+.vsub small{color:var(--muted);font-size:12px;font-weight:500}
+.vhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;margin-bottom:12px}
+.vhead small{display:block;color:var(--muted)}
+.vhbtns{display:flex;gap:8px}
+
+.vtag{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:99px;font:800 11px/18px system-ui,sans-serif;letter-spacing:.06em;vertical-align:2px;color:#fff}
+.vtag.new{background:#d9381e}.vtag.old{background:#7a7a72}
+.doc.isold .hero{filter:grayscale(.85);opacity:.7}
+.card .num .vtag{margin-left:6px;font-size:10px;line-height:16px}

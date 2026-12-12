@@ -315,8 +315,38 @@
     if (fresh.length) toast(fresh.length === 1 ? 'New notification: ' + fresh[0].title : fresh.length + ' new notifications');
   }
 
+  // neat tile shown if a cover picture is missing or fails to load (instead of a blank space)
+  const phSvg = (n) => 'data:image/svg+xml;utf8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180"><rect width="320" height="180" fill="#46553a"/><circle cx="270" cy="30" r="38" fill="none" stroke="#c98a2b" stroke-width="4"/><text x="24" y="92" font-family="sans-serif" font-size="22" font-weight="700" fill="#c98a2b">TOPIC</text><text x="24" y="150" font-family="sans-serif" font-size="58" font-weight="800" fill="#fff">${n}</text></svg>`);
+  window.__ph = (img, n) => { img.onerror = null; img.src = phSvg(n); img.style.visibility = 'visible'; };
+
   // ---------- Views ----------
   let query = '';
+
+
+  // ---------- Videos by topic ----------
+  let vFilter = null;                                              // section id when the gallery is filtered to one topic
+  const vidsOf = (sid) => D.videos.map((v, i) => ({ v, i })).filter((x) => (x.v.sections || []).includes(String(sid)));
+  const secById = (id) => D.sections.find((s) => String(s.id) === String(id));
+  function vcardHtml(v, i) {
+    return `<div class="vcard">
+          <button class="poster" data-video="${i}" aria-label="Play ${esc(v.title)}">${v.cover ? `<img loading="lazy" src="${esc(U(v.cover))}" alt="" onerror="this.style.display='none'">` : ''}<span class="play"></span></button>
+          <div class="vfoot"><span class="vt">${esc(v.title)}</span>${OFF.ok ? unitBtn('v:' + i, true) : ''}</div>
+        </div>`;
+  }
+  function galleryHtml() {
+    const withV = D.sections.map((s) => ({ s, vs: vidsOf(s.id) })).filter((x) => x.vs.length);
+    const other = D.videos.map((v, i) => ({ v, i })).filter((x) => !(x.v.sections || []).some(secById));
+    if (vFilter) {
+      const s = secById(vFilter), vs = s ? vidsOf(s.id) : [];
+      return `<div class="vhead"><div><b>🎬 ${esc(s ? s.title : 'Videos')}</b><small>${s ? 'Topic ' + s.num + ' · ' : ''}${vs.length} video${vs.length === 1 ? '' : 's'}</small></div>
+          <div class="vhbtns">${s ? `<button class="rm wide" data-sec="${s.id}">Open topic</button>` : ''}<button class="rm wide" data-vall>All videos</button></div></div>` +
+        (vs.length ? `<div class="vgrid">${vs.map((x) => vcardHtml(x.v, x.i)).join('')}</div>` : '<div class="empty">No videos for this topic yet.</div>');
+    }
+    const chips = withV.length ? `<div class="vchips" role="navigation" aria-label="Videos by topic">${withV.map((x) => `<button class="vchip" data-vtopic="${x.s.id}">${esc(x.s.title.replace(/\s*\(.*?\)\s*/g, ' ').trim().slice(0, 26))} <b>${x.vs.length}</b></button>`).join('')}</div>` : '';
+    const dayName = (id) => (tabs.find((t) => t.id === id) || {}).full || '';
+    return chips + withV.map((x) => `<h3 class="sub vsub"><button data-vtopic="${x.s.id}">Topic ${x.s.num} · ${esc(x.s.title)}</button><small>${esc(dayName(x.s.day))}</small></h3><div class="vgrid">${x.vs.map((y) => vcardHtml(y.v, y.i)).join('')}</div>`).join('') +
+      (other.length ? `<h3 class="sub vsub"><span>Other videos</span></h3><div class="vgrid">${other.map((y) => vcardHtml(y.v, y.i)).join('')}</div>` : '');
+  }
 
   function homeView(dayId) {
     const tab = tabs.find((t) => t.id === dayId) || tabs[0];
@@ -328,15 +358,7 @@
     $('#offBtn').classList.toggle('active', tab.id === 'offline');
     if (tab.id === 'offline') return offlineView();
 
-    if (tab.id === 'video_gallery' && !query) {
-      const us = D.videos.map((_, i) => 'v:' + i);
-      main.innerHTML = stripHtml() + `<div class="vgrid">${D.videos.map((v, i) => `
-        <div class="vcard">
-          <button class="poster" data-video="${i}" aria-label="Play ${esc(v.title)}">${v.cover ? `<img loading="lazy" src="${esc(U(v.cover))}" alt="" onerror="this.style.display='none'">` : ''}<span class="play"></span></button>
-          <div class="vfoot"><span class="vt">${esc(v.title)}</span>${OFF.ok ? unitBtn('v:' + i, true) : ''}</div>
-        </div>`).join('')}</div>`;
-      return;
-    }
+    if (tab.id === 'video_gallery' && !query) { main.innerHTML = stripHtml() + galleryHtml(); return; }
 
     const viewed = store.get();
     const q = query.trim().toLowerCase();
@@ -367,10 +389,10 @@
   }
 
   function cardHtml(s, viewed) {
-    const saved = unitState('s:' + s.id) === 'saved';
+    const saved = unitState('s:' + s.id) === 'saved', nv = vidsOf(s.id).length;
     return `<button class="card" data-sec="${s.id}">
-      <img class="thumb" loading="lazy" src="${esc(U(s.items[0].image))}" alt="" onerror="this.style.visibility='hidden'">
-      <div class="meta"><div class="num">TOPIC ${s.num}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div></div>
+      <img class="thumb" loading="lazy" src="${esc(U(s.items[0].image))}" alt="" onerror="__ph(this,'${s.num}')">
+      <div class="meta"><div class="num">TOPIC ${s.num}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
       <span class="tick ${viewed.has(s.id) ? 'on' : ''}">✓</span>
     </button>`;
   }
@@ -417,10 +439,10 @@
     main.innerHTML = `<div class="detail">
       ${OFF.ok ? unitBtn('s:' + s.id) : ''}
       ${s.items.map((it) => `
-      <article class="doc">
-        <img class="hero" src="${esc(U(it.image))}" alt="" onerror="this.style.display='none'">
+      <article class="doc${it.tag === 'old' ? ' isold' : ''}">
+        <img class="hero" src="${esc(U(it.image))}" alt="" onerror="__ph(this,'${s.num}')">
         <div class="body">
-          <h2>${esc(s.items.length > 1 ? it.title : s.title)}</h2>
+          <h2>${esc(s.items.length > 1 ? it.title : s.title)}${it.tag ? `<span class="vtag ${it.tag}">${it.tag === 'new' ? 'NEW' : 'OLD'}</span>` : ''}</h2>
           ${it.note ? `<p>${esc(it.note)}</p>` : ''}
           <div class="actions">
             ${it.pptx ? file(it.pptx, '📑 PRESENTATION (PPTX)') : ''}
@@ -445,16 +467,19 @@
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
     const [kind, arg] = h.split('/');
-    if (kind === 's') detailView(arg); else if (kind === 'n') notifView(); else homeView(kind === 't' ? arg : tabs[0].id);
+    vFilter = kind === 'v' ? arg : null;
+    if (kind === 's') detailView(arg); else if (kind === 'n') notifView(); else if (kind === 'v') homeView('video_gallery'); else homeView(kind === 't' ? arg : tabs[0].id);
   }
   addEventListener('hashchange', () => { if (!$('#app').hidden) route(); });
   const goTab = (id) => { query = ''; const h = '#/t/' + id; if (location.hash === h) route(); else location.hash = h; scrollTo(0, 0); };
 
   main.addEventListener('click', (e) => {
-    const t = e.target.closest('[data-sec],[data-video],[data-unit],[data-remove],[data-clearall]');
+    const t = e.target.closest('[data-vtopic],[data-vall],[data-sec],[data-video],[data-unit],[data-remove],[data-clearall]');
     if (!t) return;
     const d = t.dataset;
-    if (d.sec) location.hash = '#/s/' + d.sec;
+    if (d.vtopic) { e.stopPropagation(); location.hash = '#/v/' + d.vtopic; scrollTo(0, 0); }
+    else if (d.vall !== undefined) location.hash = '#/t/video_gallery';
+    else if (d.sec) location.hash = '#/s/' + d.sec;
     else if (d.video) openVideo(D.videos[+d.video], +d.video);
     else if (d.unit) {
       if (OFF.busy.has(d.unit)) return;
@@ -506,7 +531,7 @@
     if (location.hash === '#/' || location.hash === '') route(); else location.hash = '#/';
     scrollTo(0, 0);
   });
-  if (/^#\/(s|t|n)\//.test(location.hash)) enter();          // deep link skips the cover
+  if (/^#\/(s|t|n|v)\//.test(location.hash)) enter();          // deep link skips the cover
 
   // ---------- Video player ----------
   const player = $('#player'), video = $('#video'), perr = $('#playerErr');
@@ -603,7 +628,9 @@
       const covers = new Map(files.filter((f) => /\.(png|jpe?g|webp)$/i.test(f.name)).map((f) => [f.name.replace(/\.[^.]+$/, '').toLowerCase(), 'videos/' + f.name]));
       const found = files.filter((f) => /\.(mp4|webm)$/i.test(f.name)).map((f) => {
         const b = f.name.replace(/\.[^.]+$/, '');
-        return { title: b.replace(/_+/g, ' '), cover: covers.get(b.toLowerCase()) || '', file: 'videos/' + f.name };
+        const pre = /^T(\d+(?:-\d+)*)_/i.exec(b);                       // T7_Name.mp4 or T7-13_Name.mp4 -> shown under topic(s) 7 (and 13)
+        const secs = pre ? pre[1].split('-').map((n) => (D.sections.find((s) => String(s.num) === n) || {}).id).filter(Boolean).map(String) : [];
+        return { title: (pre ? b.slice(pre[0].length) : b).replace(/_+/g, ' '), cover: covers.get(b.toLowerCase()) || '', file: 'videos/' + f.name, sections: secs };
       });
       try { localStorage.setItem(VKEY, JSON.stringify(found)); } catch {}
       const added = addFoundVideos(found);

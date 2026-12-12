@@ -19,7 +19,7 @@ window.MCH_DATA={
   },
   {
    "id": "video_gallery",
-   "label": "Video Galary"
+   "label": "Video Gallery"
   }
  ],
  "sections": [
@@ -366,10 +366,19 @@ window.MCH_DATA={
    "title": "AMLAN (Anaemia Mukt Programme)",
    "items": [
     {
-     "title": "AMLAN (Anaemia Mukt Programme)",
+     "title": "AMLAN Training Presentation – Latest version",
+     "image": "C7_new.png",
+     "pptx": "C7_new.pptx",
+     "pdf": "C7_new.pdf",
+     "tag": "new",
+     "note": "New AMLAN training presentation (46 slides)."
+    },
+    {
+     "title": "AMLAN (Anaemia Mukt Programme) – Previous version",
      "image": "C7.png",
      "pptx": "C7.pptx",
-     "pdf": "C7.pdf"
+     "pdf": "C7.pdf",
+     "tag": "old"
     }
    ]
   },
@@ -436,10 +445,24 @@ window.MCH_DATA={
    "title": "Maternal Perinatal Child Death Surveillance & Response (MPCDSR)",
    "items": [
     {
-     "title": "Maternal Perinatal Child Death Surveillance & Response (MPCDSR)",
+     "title": "MPCDSR – Overview",
      "image": "C12.png",
      "pptx": "C12.pptx",
      "pdf": "C12.pdf"
+    },
+    {
+     "title": "MDSR Review Process",
+     "image": "C12_mdsr.png",
+     "pptx": "C12_mdsr.pptx",
+     "pdf": "C12_mdsr.pdf",
+     "note": "Maternal Death Surveillance & Response – review process (52 slides)."
+    },
+    {
+     "title": "CDR Process (Child Death Review)",
+     "image": "C12_cdr.png",
+     "pptx": "C12_cdr.pptx",
+     "pdf": "C12_cdr.pdf",
+     "note": "Child Death Review – process (9 slides)."
     }
    ]
   },
@@ -451,7 +474,7 @@ window.MCH_DATA={
    "items": [
     {
      "title": "SAMMPurNA Tracking Tool, Odisha (Guidance Note)",
-     "image": "C13.png",
+     "image": "C13_cover.png",
      "pptx": "C13.pptx",
      "pdf": "C13.pdf"
     }
@@ -928,47 +951,78 @@ window.MCH_DATA={
   {
    "title": "HBNC/HBYC Child Development - Part 1",
    "cover": "videos/HBNC_Part1.png",
-   "file": "videos/HBNC_HBYC_Child_Development_Part1.mp4"
+   "file": "videos/HBNC_HBYC_Child_Development_Part1.mp4",
+   "sections": [
+    "26"
+   ]
   },
   {
    "title": "HBNC/HBYC Child Development - Part 2",
    "cover": "videos/HBNC_Part2.png",
-   "file": "videos/HBNC_HBYC_Child_Development_Part2.mp4"
+   "file": "videos/HBNC_HBYC_Child_Development_Part2.mp4",
+   "sections": [
+    "26"
+   ]
   },
   {
    "title": "HBNC/HBYC Child Development - Part 3",
    "cover": "videos/HBNC_Part3.png",
-   "file": "videos/HBNC_HBYC_Child_Development_Part3.mp4"
+   "file": "videos/HBNC_HBYC_Child_Development_Part3.mp4",
+   "sections": [
+    "26"
+   ]
   },
   {
    "title": "HBNC/HBYC Child Development - Part 4",
    "cover": "videos/HBNC_Part4.png",
-   "file": "videos/HBNC_HBYC_Child_Development_Part4.mp4"
+   "file": "videos/HBNC_HBYC_Child_Development_Part4.mp4",
+   "sections": [
+    "26"
+   ]
   },
   {
    "title": "HBNC/HBYC Child Development - Part 5",
    "cover": "videos/HBNC_Part5.png",
-   "file": "videos/HBNC_HBYC_Child_Development_Part5.mp4"
+   "file": "videos/HBNC_HBYC_Child_Development_Part5.mp4",
+   "sections": [
+    "26"
+   ]
   },
   {
    "title": "HBNC/HBYC Child Development - Part 6",
    "cover": "videos/HBNC_Part6.png",
-   "file": "videos/HBNC_HBYC_Child_Development_Part6.mp4"
+   "file": "videos/HBNC_HBYC_Child_Development_Part6.mp4",
+   "sections": [
+    "26"
+   ]
   },
   {
    "title": "KMC Home",
    "cover": "videos/KMC_Home.png",
-   "file": "videos/KMC_Home.mp4"
+   "file": "videos/KMC_Home.mp4",
+   "sections": [
+    "13",
+    "55"
+   ]
   },
   {
    "title": "IPC Labour Room",
    "cover": "videos/Ipc_Labour_Room_cover.jpg",
-   "file": "videos/Ipc_Labour_Room.mp4"
+   "file": "videos/Ipc_Labour_Room.mp4",
+   "sections": [
+    "28",
+    "39"
+   ]
   },
   {
    "title": "NASG (Non-Pneumatic Anti-Shock Garment)",
    "cover": "videos/NASG_cover.jpg",
-   "file": "videos/NASG_compressed.mp4"
+   "file": "videos/NASG_compressed.mp4",
+   "sections": [
+    "10",
+    "7",
+    "45"
+   ]
   }
  ],
  "cdn": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/High-Priority@main/"
