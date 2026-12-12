@@ -90,6 +90,13 @@ window.MCH_DATA={
      "image": "A5.png",
      "pptx": "A5.pptx",
      "pdf": "A5.pdf"
+    },
+    {
+     "title": "Protocol for Management of Pregnancy with SCD (Odisha)",
+     "image": "A5_protocol.png",
+     "pdf": "A5_protocol.pdf",
+     "tag": "new",
+     "note": "Government of Odisha / NHM state protocol, Oct 2026 (72 pages) \u2013 preconception, antenatal, intrapartum and postpartum care, crisis management and critical-care escalation."
     }
    ]
   },
