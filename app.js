@@ -379,6 +379,7 @@
 
     main.innerHTML = stripHtml() + otherStripHtml(tab.id === 'other_trainings') +
       `<input id="q" class="search" type="search" placeholder="Search all topics…" value="${esc(query)}" autocomplete="off">` +
+      (q ? '' : `<div class="offhint"><span aria-hidden="true">📶</span> Tap “↓” once to save everything for use without internet. / ଇଣ୍ଟରନେଟ୍ ବିନା ବ୍ୟବହାର ପାଇଁ ଥରେ “↓” ଦବାନ୍ତୁ।</div>`) +
       (q ? `<div class="progress">${list.length} result${list.length === 1 ? '' : 's'}</div>` :
         `<div class="progress">${done} of ${mine.length} topics viewed<div class="bar"><i style="width:${mine.length ? done / mine.length * 100 : 0}%"></i></div></div>`) +
       (list.length ? groupedList(list, viewed, !q) : `<div class="empty">No topics match “${esc(query)}”.</div>`);
