@@ -1000,7 +1000,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/BLS/O2_THERAPY.pptx",
      "note": "49 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t58.jpg"
   },
   {
    "id": "60",
@@ -1043,7 +1044,8 @@ window.MCH_DATA={
      "pdf": "othertrainings/BMW/AutoclavingProcedures_4_18_08.pdf",
      "note": "PDF · 9 pages"
     }
-   ]
+   ],
+   "cover": "assets/covers/t59.jpg"
   },
   {
    "id": "61",
@@ -1122,7 +1124,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/Dakshata/PPT_1_6_Concept_components_of_SCC.pptx",
      "note": "16 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t60.jpg"
   },
   {
    "id": "62",
@@ -1187,7 +1190,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/Dakshata/PPT_3_9_LR_organization.pptx",
      "note": "11 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t61.jpg"
   },
   {
    "id": "63",
@@ -1245,7 +1249,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/ENT/Presentation_Dr_Monalisa_Patsani.pptx",
      "note": "19 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t62.jpg"
   },
   {
    "id": "64",
@@ -1261,7 +1266,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/Mental_Disorder/Mental_Disorder.pptx",
      "note": "76 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t63.jpg"
   },
   {
    "id": "65",
@@ -1277,7 +1283,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/NLEP_training_PPT/NLEP_training_PPT.pptx",
      "note": "64 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t64.jpg"
   },
   {
    "id": "66",
@@ -1292,7 +1299,8 @@ window.MCH_DATA={
      "pdf": "othertrainings/NP_NCD_Operational_Guidelines_0/NP_NCD_Operational_Guidelines_0.pdf",
      "note": "PDF · 176 pages"
     }
-   ]
+   ],
+   "cover": "assets/covers/t65.jpg"
   },
   {
    "id": "67",
@@ -1342,7 +1350,8 @@ window.MCH_DATA={
      "pdf": "othertrainings/NRCP_PPT_Final/rabies_clinicians_faqs_20sep2018.pdf",
      "note": "PDF · 20 pages"
     }
-   ]
+   ],
+   "cover": "assets/covers/t66.jpg"
   },
   {
    "id": "68",
@@ -1363,7 +1372,8 @@ window.MCH_DATA={
      "pdf": "othertrainings/NSSK/Strenghtening_Facility_Based_Paediatric_Care_Operational_Gui.pdf",
      "note": "PDF · 96 pages"
     }
-   ]
+   ],
+   "cover": "assets/covers/t67.jpg"
   },
   {
    "id": "69",
@@ -1456,7 +1466,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/NVBDCP/Management_of_Leptospirosis_and_Scrub_typhus.pptx",
      "note": "36 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t68.jpg"
   },
   {
    "id": "70",
@@ -1507,7 +1518,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/Palliative_Care_and_Geriatric_c/Module_6_Ethics_in_Palliative_Care_and_Geriatric_care.pptx",
      "note": "50 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t69.jpg"
   },
   {
    "id": "71",
@@ -1584,7 +1596,8 @@ window.MCH_DATA={
      "pdf": "othertrainings/RTI_STI/STI_Operational_Guidelines.pdf",
      "note": "PDF · 152 pages"
     }
-   ]
+   ],
+   "cover": "assets/covers/t70.jpg"
   },
   {
    "id": "72",
@@ -1642,7 +1655,8 @@ window.MCH_DATA={
      "pptx": "othertrainings/Snake_bite_Indian/Snake_bite_Chapter_3.pptx",
      "note": "15 slides"
     }
-   ]
+   ],
+   "cover": "assets/covers/t71.jpg"
   }
  ],
  "videos": [
