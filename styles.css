@@ -107,7 +107,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.cover-img{animation:none}}
 
 /* ---------- Bottom navigation ---------- */
-.bnav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(6,1fr);background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.12);padding-bottom:var(--sab)}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.12);padding-bottom:var(--sab)}
 .bnav button{background:none;border:0;padding:8px 2px 7px;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:var(--muted);position:relative}
 .bnav .ni{font-size:21px;line-height:1}
 .bnav .nt{font-size:12px;font-weight:700}
@@ -205,4 +205,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .doc.isold .hero{filter:grayscale(.85);opacity:.7}
 .card .num .vtag{margin-left:6px;font-size:10px;line-height:16px}
 
-.subno{display:inline-block;margin-right:8px;padding:1px 9px;border-radius:8px;background:var(--olive);color:#fff;font:800 13px/22px system-ui,sans-serif;vertical-align:2px}
+/* Other Trainings entry bar (below the Notifications bar) */
+.ostrip{width:100%;text-align:left;color:var(--ink);font:inherit;cursor:pointer;gap:10px;padding:6px 12px 6px 8px}
+.ostrip .obook{font-size:22px;background:rgba(201,138,43,.18)}
+.ostrip .ntxt{flex:1}
+.ostrip .ochev{flex:none;font-size:26px;line-height:1;color:var(--olive-d);padding:0 2px}
+.ostrip.on{border-color:var(--olive);box-shadow:inset 0 0 0 1.5px var(--olive),var(--shadow)}

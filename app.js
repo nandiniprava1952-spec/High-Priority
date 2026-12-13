@@ -14,7 +14,7 @@
   const DAY_ICON = { day1_maternal: '🤱', day1_newborn: '👶', day2_programs: '📋', day3_skills: '🩺', video_gallery: '🎬', other_trainings: '📚', offline: '📥' };
   const DAY_SUB = { day1_maternal: 'Day 1', day1_newborn: 'Day 1', day2_programs: 'Day 2', day3_skills: 'Day 3', video_gallery: 'Gallery', other_trainings: 'Trainings', offline: 'Saved' };
   const tabs = D.days.map((d) => ({ id: d.id, label: DAY_SHORT[d.id], full: d.label }));
-  const navTabs = tabs.slice();                                   // the bottom-bar tabs (swipe order)
+  const navTabs = tabs.filter((t) => t.id !== 'other_trainings');                                   // the bottom-bar tabs (swipe order)
   tabs.push({ id: 'offline', label: 'Offline', full: 'Saved on this device' });   // opened from the top bar
 
   // ---- viewed topics (stored on this device only) ----
@@ -240,6 +240,16 @@
   }
   const paintStrip = () => { const el = $('#nstrip'); if (el) el.outerHTML = stripHtml(); };
 
+  // "Other Trainings" entry bar, shown just below the Notifications bar on the home screens
+  function otherStripHtml(active) {
+    const n = D.sections.filter((x) => x.day === 'other_trainings').length;
+    return `<button class="nstrip ostrip${active ? ' on' : ''}" data-gotab="other_trainings" aria-label="Open Other Trainings">
+      <span class="nbell obook">${DAY_ICON.other_trainings}</span>
+      <span class="ntxt"><strong>Other Trainings</strong><small>${n} topics · IMNCI, BLS, Dakshata, NVBDCP &amp; more</small></span>
+      <span class="ochev" aria-hidden="true">›</span>
+    </button>`;
+  }
+
   function rowHtml(n, seen) {
     const isNew = !n.mine && !seen.has(n.id), e = ext(n.file);
     const meta = [n.mine ? 'Added by you' : n.cat, fmtDate(n.date), e.toUpperCase() + (n.size ? ' · ' + fmt(n.size) : '')].filter(Boolean).join(' · ');
@@ -359,7 +369,7 @@
     $('#offBtn').classList.toggle('active', tab.id === 'offline');
     if (tab.id === 'offline') return offlineView();
 
-    if (tab.id === 'video_gallery' && !query) { main.innerHTML = stripHtml() + galleryHtml(); return; }
+    if (tab.id === 'video_gallery' && !query) { main.innerHTML = stripHtml() + otherStripHtml(false) + galleryHtml(); return; }
 
     const viewed = store.get();
     const q = query.trim().toLowerCase();
@@ -367,7 +377,7 @@
     const mine = D.sections.filter((s) => s.day === tab.id);
     const done = mine.filter((s) => viewed.has(s.id)).length;
 
-    main.innerHTML = stripHtml() +
+    main.innerHTML = stripHtml() + otherStripHtml(tab.id === 'other_trainings') +
       `<input id="q" class="search" type="search" placeholder="Search all topics…" value="${esc(query)}" autocomplete="off">` +
       (q ? `<div class="progress">${list.length} result${list.length === 1 ? '' : 's'}</div>` :
         `<div class="progress">${done} of ${mine.length} topics viewed<div class="bar"><i style="width:${mine.length ? done / mine.length * 100 : 0}%"></i></div></div>`) +
@@ -506,6 +516,7 @@
     if (a && navigator.onLine) { N.markSeen([a.dataset.seen]); setTimeout(() => { const y = scrollY; notifView(); scrollTo(0, y); }, 400); }
   });
   $('#bnav').addEventListener('click', (e) => { const t = e.target.closest('[data-tab]'); if (t) goTab(t.dataset.tab); });
+  main.addEventListener('click', (e) => { const t = e.target.closest('[data-gotab]'); if (t) goTab(t.dataset.gotab); });
   offBtn.addEventListener('click', saveEverything);
   $('#back').addEventListener('click', () => (history.length > 1 ? history.back() : (location.hash = '#/')));
 
