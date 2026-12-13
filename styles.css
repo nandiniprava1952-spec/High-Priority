@@ -216,3 +216,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* offline hint under the search field */
 .offhint{margin:-2px 0 12px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);border-left:4px solid #5b8fd6;background:var(--card);color:var(--ink);font-size:15px;line-height:1.5}
+
+/* Cover page only: share button at the top-right, theme button mirrored at the top-left (they sit above the cover) */
+body.on-cover .sqr-fab{left:auto;right:12px;bottom:auto;top:calc(12px + env(safe-area-inset-top,0px));z-index:60}
+body.on-cover .theme-fab{right:auto;left:12px;bottom:auto;top:calc(12px + env(safe-area-inset-top,0px));z-index:60}

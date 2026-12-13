@@ -539,6 +539,10 @@
   }
   $('#enter').addEventListener('click', enter);
   $('#logoBtn').addEventListener('click', showCover);            // header logo -> cover image page
+  // While the cover page is showing, a class on <body> moves the floating buttons to its top corners (see styles.css)
+  const syncCover = () => document.body.classList.toggle('on-cover', !$('#cover').hidden);
+  new MutationObserver(syncCover).observe($('#cover'), { attributes: true, attributeFilter: ['hidden'] });
+  syncCover();
   $('#home').addEventListener('click', () => {                   // header home -> menu list page
     query = '';
     if (location.hash === '#/' || location.hash === '') route(); else location.hash = '#/';
