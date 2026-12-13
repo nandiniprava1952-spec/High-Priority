@@ -255,6 +255,20 @@ window.MCH_DATA={
      "image": "B6.png",
      "pptx": "B6.pptx",
      "pdf": "B6.pdf"
+    },
+    {
+     "title": "Childhood Pneumonia Management",
+     "image": "Pneumonia_Management_12_11_26.jpg",
+     "pdf": "Pneumonia_Management_12_11_26.pdf",
+     "pptx": "Pneumonia_Management_12_11_26.pptx",
+     "note": "18 slides · Identification, classification & community-based management"
+    },
+    {
+     "title": "SAANS Campaign 2026-27",
+     "image": "SAANS_Campaign_NNW.jpg",
+     "pdf": "SAANS_Campaign_NNW.pdf",
+     "pptx": "SAANS_Campaign_NNW.pptx",
+     "note": "22 slides · Social Awareness & Action to Neutralize Pneumonia Successfully"
     }
    ]
   },
