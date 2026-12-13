@@ -392,7 +392,7 @@
     const saved = unitState('s:' + s.id) === 'saved', nv = vidsOf(s.id).length;
     return `<button class="card" data-sec="${s.id}">
       <img class="thumb" loading="lazy" src="${esc(U(s.items[0].image))}" alt="" onerror="__ph(this,'${s.num}')">
-      <div class="meta"><div class="num">${esc(s.label ? s.num + ' · ' + s.label : 'TOPIC ' + s.num)}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
+      <div class="meta"><div class="num">${esc(s.label || 'TOPIC ' + s.num)}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
       <span class="tick ${viewed.has(s.id) ? 'on' : ''}">✓</span>
     </button>`;
   }
@@ -438,11 +438,11 @@
     };
     main.innerHTML = `<div class="detail">
       ${OFF.ok ? unitBtn('s:' + s.id) : ''}
-      ${s.items.map((it, ix) => `
+      ${s.items.map((it) => `
       <article class="doc${it.tag === 'old' ? ' isold' : ''}">
         <img class="hero" src="${esc(U(it.image))}" alt="" onerror="__ph(this,'${s.num}')">
         <div class="body">
-          <h2>${s.label && s.items.length > 1 ? `<span class="subno">${s.num}.${ix + 1}</span>` : ''}${esc(s.items.length > 1 ? it.title : s.title)}${it.tag ? `<span class="vtag ${it.tag}">${it.tag === 'new' ? 'NEW' : 'OLD'}</span>` : ''}</h2>
+          <h2>${esc(s.items.length > 1 ? it.title : s.title)}${it.tag ? `<span class="vtag ${it.tag}">${it.tag === 'new' ? 'NEW' : 'OLD'}</span>` : ''}</h2>
           ${it.note ? `<p>${esc(it.note)}</p>` : ''}
           <div class="actions">
             ${it.pptx ? file(it.pptx, '📑 PRESENTATION (PPTX)') : ''}

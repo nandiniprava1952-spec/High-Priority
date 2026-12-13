@@ -204,5 +204,3 @@ button{font:inherit;color:inherit;cursor:pointer}
 .vtag.new{background:#d9381e}.vtag.old{background:#7a7a72}
 .doc.isold .hero{filter:grayscale(.85);opacity:.7}
 .card .num .vtag{margin-left:6px;font-size:10px;line-height:16px}
-
-.subno{display:inline-block;margin-right:8px;padding:1px 9px;border-radius:8px;background:var(--olive);color:#fff;font:800 13px/22px system-ui,sans-serif;vertical-align:2px}
