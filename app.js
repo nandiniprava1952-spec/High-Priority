@@ -124,7 +124,7 @@
 
   // Header ⬇ : save every topic and video in one go (opens the Offline view when all is already saved)
   let bulk = null;
-  const allUnits = () => [...D.sections.map((x) => 's:' + x.id), ...D.videos.map((_, i) => 'v:' + i)];
+  const allUnits = () => [...D.sections.filter((x) => x.day !== 'other_trainings').map((x) => 's:' + x.id), ...D.videos.map((_, i) => 'v:' + i)];   // "save everything" skips the big Other Trainings library (each topic can still be saved on its own)
   const offBtn = $('#offBtn');
   function paintBulk() {
     if (bulk) { offBtn.textContent = `${bulk.i}/${bulk.n}`; offBtn.classList.add('busy'); }

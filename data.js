@@ -100,7 +100,7 @@ window.MCH_DATA={
      "image": "A5_protocol.png",
      "pdf": "A5_protocol.pdf",
      "tag": "new",
-     "note": "Government of Odisha / NHM state protocol, Oct 2026 (72 pages) \u2013 preconception, antenatal, intrapartum and postpartum care, crisis management and critical-care escalation."
+     "note": "Government of Odisha / NHM state protocol, Oct 2026 (72 pages) – preconception, antenatal, intrapartum and postpartum care, crisis management and critical-care escalation."
     }
    ]
   },
@@ -948,7 +948,7 @@ window.MCH_DATA={
      "title": "IMNCI Chart Booklet for Medical Officers (2023)",
      "image": "B6_imnci_chart.png",
      "pdf": "B6_imnci_chart.pdf",
-     "note": "Child Health Division, MoHFW, Govt. of India \u2013 assess, classify and treat charts (50 pages)."
+     "note": "Child Health Division, MoHFW, Govt. of India – assess, classify and treat charts (50 pages)."
     }
    ]
   },
@@ -963,7 +963,686 @@ window.MCH_DATA={
      "title": "IMNCI Participant Module for Medical Officers (2023)",
      "image": "B6_imnci_module.png",
      "pdf": "B6_imnci_module.pdf",
-     "note": "Child Health Division, MoHFW, Govt. of India \u2013 full participant training module (140 pages)."
+     "note": "Child Health Division, MoHFW, Govt. of India – full participant training module (140 pages)."
+    }
+   ]
+  },
+  {
+   "id": "59",
+   "num": 59,
+   "label": "BLS",
+   "day": "other_trainings",
+   "title": "Basic Life Support (BLS), Airway & Trauma Life Support",
+   "items": [
+    {
+     "title": "BLS & CPR",
+     "image": "othertrainings/BLS/BLS_CPR_ppt2.jpg",
+     "pdf": "othertrainings/BLS/BLS_CPR_ppt2.pdf",
+     "pptx": "othertrainings/BLS/BLS_CPR_ppt2.pptx",
+     "note": "38 slides"
+    },
+    {
+     "title": "BLS & BTLS (updated)",
+     "image": "othertrainings/BLS/bls_btls_new.jpg",
+     "pdf": "othertrainings/BLS/bls_btls_new.pdf",
+     "pptx": "othertrainings/BLS/bls_btls_new.pptx",
+     "note": "77 slides"
+    },
+    {
+     "title": "BTLS – Basic Trauma Life Support",
+     "image": "othertrainings/BLS/Dr_Sambit_BTLS.jpg",
+     "pdf": "othertrainings/BLS/Dr_Sambit_BTLS.pdf",
+     "pptx": "othertrainings/BLS/Dr_Sambit_BTLS.pptx",
+     "note": "59 slides"
+    },
+    {
+     "title": "Airway and Breathing (NELS)",
+     "image": "othertrainings/BLS/1_4_Airway_and_Breathing_NELS_dr_ramkrishna.jpg",
+     "pdf": "othertrainings/BLS/1_4_Airway_and_Breathing_NELS_dr_ramkrishna.pdf",
+     "pptx": "othertrainings/BLS/1_4_Airway_and_Breathing_NELS_dr_ramkrishna.pptx",
+     "note": "36 slides"
+    },
+    {
+     "title": "Oxygen Therapy",
+     "image": "othertrainings/BLS/O2_THERAPY.jpg",
+     "pdf": "othertrainings/BLS/O2_THERAPY.pdf",
+     "pptx": "othertrainings/BLS/O2_THERAPY.pptx",
+     "note": "49 slides"
+    }
+   ]
+  },
+  {
+   "id": "60",
+   "num": 60,
+   "label": "BMW",
+   "day": "other_trainings",
+   "title": "Bio-Medical Waste Management & Infection Control",
+   "items": [
+    {
+     "title": "Infection Control",
+     "image": "othertrainings/BMW/Infection_Control_Final.jpg",
+     "pdf": "othertrainings/BMW/Infection_Control_Final.pdf",
+     "pptx": "othertrainings/BMW/Infection_Control_Final.pptx",
+     "note": "49 slides"
+    },
+    {
+     "title": "Sanitation & Hygiene",
+     "image": "othertrainings/BMW/Sanitation_Hygiene_Final.jpg",
+     "pdf": "othertrainings/BMW/Sanitation_Hygiene_Final.pdf",
+     "pptx": "othertrainings/BMW/Sanitation_Hygiene_Final.pptx",
+     "note": "26 slides"
+    },
+    {
+     "title": "Autoclave Training (2017)",
+     "image": "othertrainings/BMW/Autoclave_Training_Final_2017.jpg",
+     "pdf": "othertrainings/BMW/Autoclave_Training_Final_2017.pdf",
+     "pptx": "othertrainings/BMW/Autoclave_Training_Final_2017.pptx",
+     "note": "36 slides"
+    },
+    {
+     "title": "BMW Equipment – Autoclave",
+     "image": "othertrainings/BMW/BMW_Equipments_AUTOCLAVE.jpg",
+     "pdf": "othertrainings/BMW/BMW_Equipments_AUTOCLAVE.pdf",
+     "pptx": "othertrainings/BMW/BMW_Equipments_AUTOCLAVE.pptx",
+     "note": "20 slides"
+    },
+    {
+     "title": "Autoclaving Procedures",
+     "image": "othertrainings/BMW/AutoclavingProcedures_4_18_08.jpg",
+     "pdf": "othertrainings/BMW/AutoclavingProcedures_4_18_08.pdf",
+     "note": "PDF · 9 pages"
+    }
+   ]
+  },
+  {
+   "id": "61",
+   "num": 61,
+   "label": "DAKSHATA",
+   "day": "other_trainings",
+   "title": "Dakshata Training – Day 1 Presentations",
+   "items": [
+    {
+     "title": "1.7.1 Triaging",
+     "image": "othertrainings/Dakshata/PPT_1_7_1_Triaging.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_7_1_Triaging.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_7_1_Triaging.pptx",
+     "note": "5 slides"
+    },
+    {
+     "title": "1.7.2 Importance of Monitoring Vitals",
+     "image": "othertrainings/Dakshata/PPT_1_7_2_Importance_of_Monitoring_Vitals.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_7_2_Importance_of_Monitoring_Vitals.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_7_2_Importance_of_Monitoring_Vitals.pptx",
+     "note": "5 slides"
+    },
+    {
+     "title": "1.8.1 Antibiotcs & ART for mother",
+     "image": "othertrainings/Dakshata/PPT_1_8_1_Antibiotcs_ART_for_mother.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_8_1_Antibiotcs_ART_for_mother.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_8_1_Antibiotcs_ART_for_mother.pptx",
+     "note": "10 slides"
+    },
+    {
+     "title": "1.8.2 Management of Threatened PTB",
+     "image": "othertrainings/Dakshata/PPT_1_8_2_Management_of_Threatened_PTB.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_8_2_Management_of_Threatened_PTB.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_8_2_Management_of_Threatened_PTB.pptx",
+     "note": "12 slides"
+    },
+    {
+     "title": "1.9 Prevention Identification and Management of PE_Eclampsia",
+     "image": "othertrainings/Dakshata/PPT_1_9_Prevention_Identification_and_Management_of_PE_Eclam.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_9_Prevention_Identification_and_Management_of_PE_Eclam.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_9_Prevention_Identification_and_Management_of_PE_Eclam.pptx",
+     "note": "15 slides"
+    },
+    {
+     "title": "1.10 Empowering birth companion",
+     "image": "othertrainings/Dakshata/PPT_1_10_Empowering_birth_companion.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_10_Empowering_birth_companion.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_10_Empowering_birth_companion.pptx",
+     "note": "6 slides"
+    },
+    {
+     "title": "1.1 Goal and Objectives of Dakshata Training",
+     "image": "othertrainings/Dakshata/PPT_1_1_Goal_and_Objectives_of_Dakshata_Training.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_1_Goal_and_Objectives_of_Dakshata_Training.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_1_Goal_and_Objectives_of_Dakshata_Training.pptx",
+     "note": "3 slides"
+    },
+    {
+     "title": "1.3. Importance of ensuring quality of care in labour room",
+     "image": "othertrainings/Dakshata/PPt_1_3_Importance_of_ensuring_quality_of_care_in_labour_roo.jpg",
+     "pdf": "othertrainings/Dakshata/PPt_1_3_Importance_of_ensuring_quality_of_care_in_labour_roo.pdf",
+     "pptx": "othertrainings/Dakshata/PPt_1_3_Importance_of_ensuring_quality_of_care_in_labour_roo.pptx",
+     "note": "18 slides"
+    },
+    {
+     "title": "1.5 Stages of labour",
+     "image": "othertrainings/Dakshata/PPT_1_5_Stages_of_labour.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_5_Stages_of_labour.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_5_Stages_of_labour.pptx",
+     "note": "7 slides"
+    },
+    {
+     "title": "1.6 Concept & components of SCC",
+     "image": "othertrainings/Dakshata/PPT_1_6_Concept_components_of_SCC.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_1_6_Concept_components_of_SCC.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_1_6_Concept_components_of_SCC.pptx",
+     "note": "16 slides"
+    }
+   ]
+  },
+  {
+   "id": "62",
+   "num": 62,
+   "label": "DAKSHATA",
+   "day": "other_trainings",
+   "title": "Dakshata Training – Day 3 Presentations",
+   "items": [
+    {
+     "title": "3.2.1 Managing postpartum complications-Sepsis",
+     "image": "othertrainings/Dakshata/PPT_3_2_1_Managing_postpartum_complications_Sepsis.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_3_2_1_Managing_postpartum_complications_Sepsis.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_3_2_1_Managing_postpartum_complications_Sepsis.pptx",
+     "note": "9 slides"
+    },
+    {
+     "title": "3.2.2 Managing postpartum complications-PPH",
+     "image": "othertrainings/Dakshata/PPT_3_2_2_Managing_postpartum_complications_PPH.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_3_2_2_Managing_postpartum_complications_PPH.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_3_2_2_Managing_postpartum_complications_PPH.pptx",
+     "note": "5 slides"
+    },
+    {
+     "title": "3.3 Special care for Newborns with small size at birth",
+     "image": "othertrainings/Dakshata/PPT_3_3_Special_care_for_Newborns_with_small_size_at_birth.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_3_3_Special_care_for_Newborns_with_small_size_at_birth.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_3_3_Special_care_for_Newborns_with_small_size_at_birth.pptx",
+     "note": "24 slides"
+    },
+    {
+     "title": "3.4 PPFP Counselling",
+     "image": "othertrainings/Dakshata/PPT_3_4_PPFP_Counselling.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_3_4_PPFP_Counselling.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_3_4_PPFP_Counselling.pptx",
+     "note": "26 slides"
+    },
+    {
+     "title": "3.6 Respectful Maternity care",
+     "image": "othertrainings/Dakshata/PPT_3_6_Respectful_Maternity_care.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_3_6_Respectful_Maternity_care.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_3_6_Respectful_Maternity_care.pptx",
+     "note": "3 slides"
+    },
+    {
+     "title": "3.8 Infection Prevention",
+     "image": "othertrainings/Dakshata/PPT_3_8_Infection_Prevention.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_3_8_Infection_Prevention.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_3_8_Infection_Prevention.pptx",
+     "note": "20 slides"
+    },
+    {
+     "title": "Labour room organization-stickers",
+     "image": "othertrainings/Dakshata/Labour_room_organization_stickers.jpg",
+     "pdf": "othertrainings/Dakshata/Labour_room_organization_stickers.pdf",
+     "pptx": "othertrainings/Dakshata/Labour_room_organization_stickers.pptx",
+     "note": "3 slides"
+    },
+    {
+     "title": "3.9 LR organization",
+     "image": "othertrainings/Dakshata/PPT_3_9_LR_organization.jpg",
+     "pdf": "othertrainings/Dakshata/PPT_3_9_LR_organization.pdf",
+     "pptx": "othertrainings/Dakshata/PPT_3_9_LR_organization.pptx",
+     "note": "11 slides"
+    }
+   ]
+  },
+  {
+   "id": "63",
+   "num": 63,
+   "label": "ENT · NPPCD",
+   "day": "other_trainings",
+   "title": "ENT & Hearing Care (NPPCD)",
+   "items": [
+    {
+     "title": "Prevalence & Causes of Hearing Loss",
+     "image": "othertrainings/ENT/prevalence_causes_of_hearing_loss.jpg",
+     "pdf": "othertrainings/ENT/prevalence_causes_of_hearing_loss.pdf",
+     "pptx": "othertrainings/ENT/prevalence_causes_of_hearing_loss.pptx",
+     "note": "30 slides"
+    },
+    {
+     "title": "Deafness in India",
+     "image": "othertrainings/ENT/Deafness_in_India_Dr_Vaijesh.jpg",
+     "pdf": "othertrainings/ENT/Deafness_in_India_Dr_Vaijesh.pdf",
+     "pptx": "othertrainings/ENT/Deafness_in_India_Dr_Vaijesh.pptx",
+     "note": "9 slides"
+    },
+    {
+     "title": "Detection of Ear Diseases & Hearing Loss",
+     "image": "othertrainings/ENT/3_Detection_of_Ear_diseases_Hearing_loss_1.jpg",
+     "pdf": "othertrainings/ENT/3_Detection_of_Ear_diseases_Hearing_loss_1.pdf",
+     "pptx": "othertrainings/ENT/3_Detection_of_Ear_diseases_Hearing_loss_1.pptx",
+     "note": "17 slides"
+    },
+    {
+     "title": "Hearing Screening (NPPCD)",
+     "image": "othertrainings/ENT/Hearing_screening_NPPCD_1.jpg",
+     "pdf": "othertrainings/ENT/Hearing_screening_NPPCD_1.pdf",
+     "pptx": "othertrainings/ENT/Hearing_screening_NPPCD_1.pptx",
+     "note": "28 slides"
+    },
+    {
+     "title": "Hearing Aid (NCD Programme)",
+     "image": "othertrainings/ENT/Hearing_aid_ppt_for_NCD_PROG.jpg",
+     "pdf": "othertrainings/ENT/Hearing_aid_ppt_for_NCD_PROG.pdf",
+     "pptx": "othertrainings/ENT/Hearing_aid_ppt_for_NCD_PROG.pptx",
+     "note": "35 slides"
+    },
+    {
+     "title": "MO on ENT – Meeting Presentation",
+     "image": "othertrainings/ENT/MO_on_ENT_Meeting_Presentation.jpg",
+     "pdf": "othertrainings/ENT/MO_on_ENT_Meeting_Presentation.pdf",
+     "pptx": "othertrainings/ENT/MO_on_ENT_Meeting_Presentation.pptx",
+     "note": "14 slides"
+    },
+    {
+     "title": "Presentation – Dr Monalisa Patsani",
+     "image": "othertrainings/ENT/Presentation_Dr_Monalisa_Patsani.jpg",
+     "pdf": "othertrainings/ENT/Presentation_Dr_Monalisa_Patsani.pdf",
+     "pptx": "othertrainings/ENT/Presentation_Dr_Monalisa_Patsani.pptx",
+     "note": "19 slides"
+    }
+   ]
+  },
+  {
+   "id": "64",
+   "num": 64,
+   "label": "MENTAL HEALTH",
+   "day": "other_trainings",
+   "title": "Mental Disorders",
+   "items": [
+    {
+     "title": "Mental Disorders",
+     "image": "othertrainings/Mental_Disorder/Mental_Disorder.jpg",
+     "pdf": "othertrainings/Mental_Disorder/Mental_Disorder.pdf",
+     "pptx": "othertrainings/Mental_Disorder/Mental_Disorder.pptx",
+     "note": "76 slides"
+    }
+   ]
+  },
+  {
+   "id": "65",
+   "num": 65,
+   "label": "NLEP",
+   "day": "other_trainings",
+   "title": "National Leprosy Eradication Programme (NLEP) – Training",
+   "items": [
+    {
+     "title": "NLEP Training",
+     "image": "othertrainings/NLEP_training_PPT/NLEP_training_PPT.jpg",
+     "pdf": "othertrainings/NLEP_training_PPT/NLEP_training_PPT.pdf",
+     "pptx": "othertrainings/NLEP_training_PPT/NLEP_training_PPT.pptx",
+     "note": "64 slides"
+    }
+   ]
+  },
+  {
+   "id": "66",
+   "num": 66,
+   "label": "NP-NCD",
+   "day": "other_trainings",
+   "title": "NP-NCD Operational Guidelines",
+   "items": [
+    {
+     "title": "NP-NCD Operational Guidelines",
+     "image": "othertrainings/NP_NCD_Operational_Guidelines_0/NP_NCD_Operational_Guidelines_0.jpg",
+     "pdf": "othertrainings/NP_NCD_Operational_Guidelines_0/NP_NCD_Operational_Guidelines_0.pdf",
+     "note": "PDF · 176 pages"
+    }
+   ]
+  },
+  {
+   "id": "67",
+   "num": 67,
+   "label": "NRCP",
+   "day": "other_trainings",
+   "title": "National Rabies Control Programme (NRCP) & Rabies",
+   "items": [
+    {
+     "title": "NRCP – Programme Presentation",
+     "image": "othertrainings/NRCP_PPT_Final/NRCP_PPT_Final.jpg",
+     "pdf": "othertrainings/NRCP_PPT_Final/NRCP_PPT_Final.pdf",
+     "pptx": "othertrainings/NRCP_PPT_Final/NRCP_PPT_Final.pptx",
+     "note": "52 slides"
+    },
+    {
+     "title": "NRCP & One Health",
+     "image": "othertrainings/NRCP_PPT_Final/NRCP_One_Health.jpg",
+     "pdf": "othertrainings/NRCP_PPT_Final/NRCP_One_Health.pdf",
+     "pptx": "othertrainings/NRCP_PPT_Final/NRCP_One_Health.pptx",
+     "note": "23 slides"
+    },
+    {
+     "title": "Rabies",
+     "image": "othertrainings/NRCP_PPT_Final/RABIES_ppt.jpg",
+     "pdf": "othertrainings/NRCP_PPT_Final/RABIES_ppt.pdf",
+     "pptx": "othertrainings/NRCP_PPT_Final/RABIES_ppt.pptx",
+     "note": "34 slides"
+    },
+    {
+     "title": "Rabies for NRCP",
+     "image": "othertrainings/NRCP_PPT_Final/Rabies_for_NRCP.jpg",
+     "pdf": "othertrainings/NRCP_PPT_Final/Rabies_for_NRCP.pdf",
+     "pptx": "othertrainings/NRCP_PPT_Final/Rabies_for_NRCP.pptx",
+     "note": "36 slides"
+    },
+    {
+     "title": "Rabies – DPH 2024",
+     "image": "othertrainings/NRCP_PPT_Final/DPH_Rabies_2024.jpg",
+     "pdf": "othertrainings/NRCP_PPT_Final/DPH_Rabies_2024.pdf",
+     "pptx": "othertrainings/NRCP_PPT_Final/DPH_Rabies_2024.pptx",
+     "note": "14 slides"
+    },
+    {
+     "title": "Rabies – Clinicians FAQs (2018)",
+     "image": "othertrainings/NRCP_PPT_Final/rabies_clinicians_faqs_20sep2018.jpg",
+     "pdf": "othertrainings/NRCP_PPT_Final/rabies_clinicians_faqs_20sep2018.pdf",
+     "note": "PDF · 20 pages"
+    }
+   ]
+  },
+  {
+   "id": "68",
+   "num": 68,
+   "label": "NSSK",
+   "day": "other_trainings",
+   "title": "NSSK & Facility-Based Paediatric Care",
+   "items": [
+    {
+     "title": "NSSK Resource Manual",
+     "image": "othertrainings/NSSK/NSSK_Resource_Manual.jpg",
+     "pdf": "othertrainings/NSSK/NSSK_Resource_Manual.pdf",
+     "note": "PDF · 77 pages"
+    },
+    {
+     "title": "Strengthening Facility-Based Paediatric Care – Operational Guidelines",
+     "image": "othertrainings/NSSK/Strenghtening_Facility_Based_Paediatric_Care_Operational_Gui.jpg",
+     "pdf": "othertrainings/NSSK/Strenghtening_Facility_Based_Paediatric_Care_Operational_Gui.pdf",
+     "note": "PDF · 96 pages"
+    }
+   ]
+  },
+  {
+   "id": "69",
+   "num": 69,
+   "label": "NVBDCP",
+   "day": "other_trainings",
+   "title": "Vector-Borne Diseases (NCVBDC)",
+   "items": [
+    {
+     "title": "Malaria",
+     "image": "othertrainings/NVBDCP/Malaria.jpg",
+     "pdf": "othertrainings/NVBDCP/Malaria.pdf",
+     "pptx": "othertrainings/NVBDCP/Malaria.pptx",
+     "note": "36 slides"
+    },
+    {
+     "title": "Treatment of Malaria",
+     "image": "othertrainings/NVBDCP/TREATMENT_OF_MALARIA.jpg",
+     "pdf": "othertrainings/NVBDCP/TREATMENT_OF_MALARIA.pdf",
+     "pptx": "othertrainings/NVBDCP/TREATMENT_OF_MALARIA.pptx",
+     "note": "21 slides"
+    },
+    {
+     "title": "Treatment Guidelines of Malaria",
+     "image": "othertrainings/NVBDCP/Treatment_Guidelines_of_Malaria.jpg",
+     "pdf": "othertrainings/NVBDCP/Treatment_Guidelines_of_Malaria.pdf",
+     "pptx": "othertrainings/NVBDCP/Treatment_Guidelines_of_Malaria.pptx",
+     "note": "22 slides"
+    },
+    {
+     "title": "Treatment Guidelines of Malaria (Mar 2024)",
+     "image": "othertrainings/NVBDCP/Treatment_Guidelines_of_Malaria_19032024.jpg",
+     "pdf": "othertrainings/NVBDCP/Treatment_Guidelines_of_Malaria_19032024.pdf",
+     "pptx": "othertrainings/NVBDCP/Treatment_Guidelines_of_Malaria_19032024.pptx",
+     "note": "14 slides"
+    },
+    {
+     "title": "Treatment of Severe Malaria",
+     "image": "othertrainings/NVBDCP/Treatment_of_severe_malaria.jpg",
+     "pdf": "othertrainings/NVBDCP/Treatment_of_severe_malaria.pdf",
+     "pptx": "othertrainings/NVBDCP/Treatment_of_severe_malaria.pptx",
+     "note": "23 slides"
+    },
+    {
+     "title": "Dengue",
+     "image": "othertrainings/NVBDCP/Dengue.jpg",
+     "pdf": "othertrainings/NVBDCP/Dengue.pdf",
+     "pptx": "othertrainings/NVBDCP/Dengue.pptx",
+     "note": "41 slides"
+    },
+    {
+     "title": "Japanese Encephalitis",
+     "image": "othertrainings/NVBDCP/JAPANESE_ENCEPHALITIS.jpg",
+     "pdf": "othertrainings/NVBDCP/JAPANESE_ENCEPHALITIS.pdf",
+     "pptx": "othertrainings/NVBDCP/JAPANESE_ENCEPHALITIS.pptx",
+     "note": "15 slides"
+    },
+    {
+     "title": "Kala-azar (KA) – Orientation",
+     "image": "othertrainings/NVBDCP/KA_orientation_slides.jpg",
+     "pdf": "othertrainings/NVBDCP/KA_orientation_slides.pdf",
+     "pptx": "othertrainings/NVBDCP/KA_orientation_slides.pptx",
+     "note": "16 slides"
+    },
+    {
+     "title": "Lymphatic Filariasis (LF) – Overview",
+     "image": "othertrainings/NVBDCP/LF_overview_NCVBDC_18324.jpg",
+     "pdf": "othertrainings/NVBDCP/LF_overview_NCVBDC_18324.pdf",
+     "pptx": "othertrainings/NVBDCP/LF_overview_NCVBDC_18324.pptx",
+     "note": "21 slides"
+    },
+    {
+     "title": "MMDP Training",
+     "image": "othertrainings/NVBDCP/MMDP_Training.jpg",
+     "pdf": "othertrainings/NVBDCP/MMDP_Training.pdf",
+     "pptx": "othertrainings/NVBDCP/MMDP_Training.pptx",
+     "note": "105 slides"
+    },
+    {
+     "title": "Scrub Typhus",
+     "image": "othertrainings/NVBDCP/Scrub_Typhus_ppt.jpg",
+     "pdf": "othertrainings/NVBDCP/Scrub_Typhus_ppt.pdf",
+     "pptx": "othertrainings/NVBDCP/Scrub_Typhus_ppt.pptx",
+     "note": "27 slides"
+    }
+   ]
+  },
+  {
+   "id": "70",
+   "num": 70,
+   "label": "PALLIATIVE CARE",
+   "day": "other_trainings",
+   "title": "Palliative Care & Geriatric Care",
+   "items": [
+    {
+     "title": "Module 1 – Introduction to NPPC & Other Symptoms",
+     "image": "othertrainings/Palliative_Care_and_Geriatric_c/Module_1_Introduction_to_NPPC_other_symptoms_for_PC.jpg",
+     "pdf": "othertrainings/Palliative_Care_and_Geriatric_c/Module_1_Introduction_to_NPPC_other_symptoms_for_PC.pdf",
+     "pptx": "othertrainings/Palliative_Care_and_Geriatric_c/Module_1_Introduction_to_NPPC_other_symptoms_for_PC.pptx",
+     "note": "65 slides"
+    },
+    {
+     "title": "Module 2 – Bed Sores, Wounds & Ostomies",
+     "image": "othertrainings/Palliative_Care_and_Geriatric_c/Module_2_Palliative_care_mgt_of_bed_sores_wounds_ostomies.jpg",
+     "pdf": "othertrainings/Palliative_Care_and_Geriatric_c/Module_2_Palliative_care_mgt_of_bed_sores_wounds_ostomies.pdf",
+     "pptx": "othertrainings/Palliative_Care_and_Geriatric_c/Module_2_Palliative_care_mgt_of_bed_sores_wounds_ostomies.pptx",
+     "note": "39 slides"
+    },
+    {
+     "title": "Module 3 – Drugs in Elderly & Palliative Care",
+     "image": "othertrainings/Palliative_Care_and_Geriatric_c/Module_3_Drugs_in_Elderly_Palliative_Care.jpg",
+     "pdf": "othertrainings/Palliative_Care_and_Geriatric_c/Module_3_Drugs_in_Elderly_Palliative_Care.pdf",
+     "pptx": "othertrainings/Palliative_Care_and_Geriatric_c/Module_3_Drugs_in_Elderly_Palliative_Care.pptx",
+     "note": "20 slides"
+    },
+    {
+     "title": "Module 4 – Home & Facility Based Palliative Care",
+     "image": "othertrainings/Palliative_Care_and_Geriatric_c/Module_4_Home_Based_and_Facility_Based_Palliative_Care.jpg",
+     "pdf": "othertrainings/Palliative_Care_and_Geriatric_c/Module_4_Home_Based_and_Facility_Based_Palliative_Care.pdf",
+     "pptx": "othertrainings/Palliative_Care_and_Geriatric_c/Module_4_Home_Based_and_Facility_Based_Palliative_Care.pptx",
+     "note": "21 slides"
+    },
+    {
+     "title": "Module 5 – Psychological Aspects",
+     "image": "othertrainings/Palliative_Care_and_Geriatric_c/Module_5_Psychological_aspects_of_Palliative_and_Geriartic_C.jpg",
+     "pdf": "othertrainings/Palliative_Care_and_Geriatric_c/Module_5_Psychological_aspects_of_Palliative_and_Geriartic_C.pdf",
+     "pptx": "othertrainings/Palliative_Care_and_Geriatric_c/Module_5_Psychological_aspects_of_Palliative_and_Geriartic_C.pptx",
+     "note": "33 slides"
+    },
+    {
+     "title": "Module 6 – Ethics in Palliative & Geriatric Care",
+     "image": "othertrainings/Palliative_Care_and_Geriatric_c/Module_6_Ethics_in_Palliative_Care_and_Geriatric_care.jpg",
+     "pdf": "othertrainings/Palliative_Care_and_Geriatric_c/Module_6_Ethics_in_Palliative_Care_and_Geriatric_care.pdf",
+     "pptx": "othertrainings/Palliative_Care_and_Geriatric_c/Module_6_Ethics_in_Palliative_Care_and_Geriatric_care.pptx",
+     "note": "50 slides"
+    }
+   ]
+  },
+  {
+   "id": "71",
+   "num": 71,
+   "label": "RTI / STI",
+   "day": "other_trainings",
+   "title": "RTI / STI Training",
+   "items": [
+    {
+     "title": "Module 1",
+     "image": "othertrainings/RTI_STI/Module_1.jpg",
+     "pdf": "othertrainings/RTI_STI/Module_1.pdf",
+     "pptx": "othertrainings/RTI_STI/Module_1.pptx",
+     "note": "7 slides"
+    },
+    {
+     "title": "Module 2",
+     "image": "othertrainings/RTI_STI/Module_2.jpg",
+     "pdf": "othertrainings/RTI_STI/Module_2.pdf",
+     "pptx": "othertrainings/RTI_STI/Module_2.pptx",
+     "note": "24 slides"
+    },
+    {
+     "title": "Module 3",
+     "image": "othertrainings/RTI_STI/Module_3.jpg",
+     "pdf": "othertrainings/RTI_STI/Module_3.pdf",
+     "pptx": "othertrainings/RTI_STI/Module_3.pptx",
+     "note": "7 slides"
+    },
+    {
+     "title": "Module 4",
+     "image": "othertrainings/RTI_STI/Module_4.jpg",
+     "pdf": "othertrainings/RTI_STI/Module_4.pdf",
+     "pptx": "othertrainings/RTI_STI/Module_4.pptx",
+     "note": "27 slides"
+    },
+    {
+     "title": "Module 5",
+     "image": "othertrainings/RTI_STI/Module_5.jpg",
+     "pdf": "othertrainings/RTI_STI/Module_5.pdf",
+     "pptx": "othertrainings/RTI_STI/Module_5.pptx",
+     "note": "19 slides"
+    },
+    {
+     "title": "Module 6",
+     "image": "othertrainings/RTI_STI/Module_6.jpg",
+     "pdf": "othertrainings/RTI_STI/Module_6.pdf",
+     "pptx": "othertrainings/RTI_STI/Module_6.pptx",
+     "note": "21 slides"
+    },
+    {
+     "title": "Module 7",
+     "image": "othertrainings/RTI_STI/Module_7.jpg",
+     "pdf": "othertrainings/RTI_STI/Module_7.pdf",
+     "pptx": "othertrainings/RTI_STI/Module_7.pptx",
+     "note": "8 slides"
+    },
+    {
+     "title": "Module 8",
+     "image": "othertrainings/RTI_STI/Module_8.jpg",
+     "pdf": "othertrainings/RTI_STI/Module_8.pdf",
+     "pptx": "othertrainings/RTI_STI/Module_8.pptx",
+     "note": "15 slides"
+    },
+    {
+     "title": "Handouts on STI",
+     "image": "othertrainings/RTI_STI/Hand_outs_on_STI.jpg",
+     "pdf": "othertrainings/RTI_STI/Hand_outs_on_STI.pdf",
+     "note": "PDF · 19 pages"
+    },
+    {
+     "title": "STI Operational Guidelines",
+     "image": "othertrainings/RTI_STI/STI_Operational_Guidelines.jpg",
+     "pdf": "othertrainings/RTI_STI/STI_Operational_Guidelines.pdf",
+     "note": "PDF · 152 pages"
+    }
+   ]
+  },
+  {
+   "id": "72",
+   "num": 72,
+   "label": "SNAKE BITE",
+   "day": "other_trainings",
+   "title": "Snakebite Management",
+   "items": [
+    {
+     "title": "Session 1 – Snake Bite",
+     "image": "othertrainings/Snake_bite_Indian/Session_1snake_bite_PPT.jpg",
+     "pdf": "othertrainings/Snake_bite_Indian/Session_1snake_bite_PPT.pdf",
+     "pptx": "othertrainings/Snake_bite_Indian/Session_1snake_bite_PPT.pptx",
+     "note": "13 slides"
+    },
+    {
+     "title": "Session 2 – Indian Snakes (important)",
+     "image": "othertrainings/Snake_bite_Indian/Session_2_Snake_bite_Indian_important.jpg",
+     "pdf": "othertrainings/Snake_bite_Indian/Session_2_Snake_bite_Indian_important.pdf",
+     "pptx": "othertrainings/Snake_bite_Indian/Session_2_Snake_bite_Indian_important.pptx",
+     "note": "152 slides"
+    },
+    {
+     "title": "Session 3 – Airway Management in Snake Bite",
+     "image": "othertrainings/Snake_bite_Indian/Session_3_Airway_Snake.jpg",
+     "pdf": "othertrainings/Snake_bite_Indian/Session_3_Airway_Snake.pdf",
+     "pptx": "othertrainings/Snake_bite_Indian/Session_3_Airway_Snake.pptx",
+     "note": "114 slides"
+    },
+    {
+     "title": "Session 4 – Surgical Management of Snake Bite Wound",
+     "image": "othertrainings/Snake_bite_Indian/Session_4_SURGICAL_MANAGEMENT_OF_SNAKE_BITE_WOUND.jpg",
+     "pdf": "othertrainings/Snake_bite_Indian/Session_4_SURGICAL_MANAGEMENT_OF_SNAKE_BITE_WOUND.pdf",
+     "pptx": "othertrainings/Snake_bite_Indian/Session_4_SURGICAL_MANAGEMENT_OF_SNAKE_BITE_WOUND.pptx",
+     "note": "36 slides"
+    },
+    {
+     "title": "Session 5 – Post-Mortem Findings of Snake Bite",
+     "image": "othertrainings/Snake_bite_Indian/Session_5_PM_findings_of_Snake_Bite.jpg",
+     "pdf": "othertrainings/Snake_bite_Indian/Session_5_PM_findings_of_Snake_Bite.pdf",
+     "pptx": "othertrainings/Snake_bite_Indian/Session_5_PM_findings_of_Snake_Bite.pptx",
+     "note": "23 slides"
+    },
+    {
+     "title": "Snake Bite – Chapter 2",
+     "image": "othertrainings/Snake_bite_Indian/Snake_bite_Chapter_2_1.jpg",
+     "pdf": "othertrainings/Snake_bite_Indian/Snake_bite_Chapter_2_1.pdf",
+     "pptx": "othertrainings/Snake_bite_Indian/Snake_bite_Chapter_2_1.pptx",
+     "note": "31 slides"
+    },
+    {
+     "title": "Snake Bite – Chapter 3",
+     "image": "othertrainings/Snake_bite_Indian/Snake_bite_Chapter_3.jpg",
+     "pdf": "othertrainings/Snake_bite_Indian/Snake_bite_Chapter_3.pdf",
+     "pptx": "othertrainings/Snake_bite_Indian/Snake_bite_Chapter_3.pptx",
+     "note": "15 slides"
     }
    ]
   }
