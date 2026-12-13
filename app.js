@@ -317,7 +317,8 @@
 
   // neat tile shown if a cover picture is missing or fails to load (instead of a blank space)
   const phSvg = (n) => 'data:image/svg+xml;utf8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180"><rect width="320" height="180" fill="#46553a"/><circle cx="270" cy="30" r="38" fill="none" stroke="#c98a2b" stroke-width="4"/><text x="24" y="92" font-family="sans-serif" font-size="22" font-weight="700" fill="#c98a2b">TOPIC</text><text x="24" y="150" font-family="sans-serif" font-size="58" font-weight="800" fill="#fff">${n}</text></svg>`);
-  window.__ph = (img, n) => { img.onerror = null; img.src = phSvg(n); img.style.visibility = 'visible'; };
+  // n = topic number; later = true for the 2nd+ item inside a topic page, which just hides a missing cover so the TOPIC tile shows only once
+  window.__ph = (img, n, later) => { img.onerror = null; if (later) { img.style.display = 'none'; return; } img.src = phSvg(n); img.style.visibility = 'visible'; };
 
   // ---------- Views ----------
   let query = '';
@@ -392,7 +393,7 @@
     const saved = unitState('s:' + s.id) === 'saved', nv = vidsOf(s.id).length;
     return `<button class="card" data-sec="${s.id}">
       <img class="thumb" loading="lazy" src="${esc(U(s.items[0].image))}" alt="" onerror="__ph(this,'${s.num}')">
-      <div class="meta"><div class="num">${esc(s.label ? s.num + ' · ' + s.label : 'TOPIC ' + s.num)}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
+      <div class="meta"><div class="num">${esc(s.label || 'TOPIC ' + s.num)}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
       <span class="tick ${viewed.has(s.id) ? 'on' : ''}">✓</span>
     </button>`;
   }
@@ -438,11 +439,11 @@
     };
     main.innerHTML = `<div class="detail">
       ${OFF.ok ? unitBtn('s:' + s.id) : ''}
-      ${s.items.map((it, ix) => `
+      ${s.items.map((it) => `
       <article class="doc${it.tag === 'old' ? ' isold' : ''}">
-        <img class="hero" src="${esc(U(it.image))}" alt="" onerror="__ph(this,'${s.num}')">
+        <img class="hero" src="${esc(U(it.image))}" alt="" onerror="__ph(this,'${s.num}',${ix > 0})">
         <div class="body">
-          <h2>${s.label && s.items.length > 1 ? `<span class="subno">${s.num}.${ix + 1}</span>` : ''}${esc(s.items.length > 1 ? it.title : s.title)}${it.tag ? `<span class="vtag ${it.tag}">${it.tag === 'new' ? 'NEW' : 'OLD'}</span>` : ''}</h2>
+          <h2>${esc(s.items.length > 1 ? it.title : s.title)}${it.tag ? `<span class="vtag ${it.tag}">${it.tag === 'new' ? 'NEW' : 'OLD'}</span>` : ''}</h2>
           ${it.note ? `<p>${esc(it.note)}</p>` : ''}
           <div class="actions">
             ${it.pptx ? file(it.pptx, '📑 PRESENTATION (PPTX)') : ''}

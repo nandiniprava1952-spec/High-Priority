@@ -942,23 +942,14 @@ window.MCH_DATA={
    "num": 57,
    "label": "IMNCI",
    "day": "other_trainings",
-   "title": "IMNCI Chart Booklet for Medical Officers (2023)",
+   "title": "IMNCI – Chart Booklet & Participant Module for Medical Officers (2023)",
    "items": [
     {
      "title": "IMNCI Chart Booklet for Medical Officers (2023)",
      "image": "B6_imnci_chart.png",
      "pdf": "B6_imnci_chart.pdf",
      "note": "Child Health Division, MoHFW, Govt. of India – assess, classify and treat charts (50 pages)."
-    }
-   ]
-  },
-  {
-   "id": "58",
-   "num": 58,
-   "label": "IMNCI",
-   "day": "other_trainings",
-   "title": "IMNCI Participant Module for Medical Officers (2023)",
-   "items": [
+    },
     {
      "title": "IMNCI Participant Module for Medical Officers (2023)",
      "image": "B6_imnci_module.png",
@@ -969,7 +960,7 @@ window.MCH_DATA={
   },
   {
    "id": "59",
-   "num": 59,
+   "num": 58,
    "label": "BLS",
    "day": "other_trainings",
    "title": "Basic Life Support (BLS), Airway & Trauma Life Support",
@@ -1013,7 +1004,7 @@ window.MCH_DATA={
   },
   {
    "id": "60",
-   "num": 60,
+   "num": 59,
    "label": "BMW",
    "day": "other_trainings",
    "title": "Bio-Medical Waste Management & Infection Control",
@@ -1056,7 +1047,7 @@ window.MCH_DATA={
   },
   {
    "id": "61",
-   "num": 61,
+   "num": 60,
    "label": "DAKSHATA",
    "day": "other_trainings",
    "title": "Dakshata Training – Day 1 Presentations",
@@ -1135,7 +1126,7 @@ window.MCH_DATA={
   },
   {
    "id": "62",
-   "num": 62,
+   "num": 61,
    "label": "DAKSHATA",
    "day": "other_trainings",
    "title": "Dakshata Training – Day 3 Presentations",
@@ -1200,7 +1191,7 @@ window.MCH_DATA={
   },
   {
    "id": "63",
-   "num": 63,
+   "num": 62,
    "label": "ENT · NPPCD",
    "day": "other_trainings",
    "title": "ENT & Hearing Care (NPPCD)",
@@ -1258,7 +1249,7 @@ window.MCH_DATA={
   },
   {
    "id": "64",
-   "num": 64,
+   "num": 63,
    "label": "MENTAL HEALTH",
    "day": "other_trainings",
    "title": "Mental Disorders",
@@ -1274,7 +1265,7 @@ window.MCH_DATA={
   },
   {
    "id": "65",
-   "num": 65,
+   "num": 64,
    "label": "NLEP",
    "day": "other_trainings",
    "title": "National Leprosy Eradication Programme (NLEP) – Training",
@@ -1290,7 +1281,7 @@ window.MCH_DATA={
   },
   {
    "id": "66",
-   "num": 66,
+   "num": 65,
    "label": "NP-NCD",
    "day": "other_trainings",
    "title": "NP-NCD Operational Guidelines",
@@ -1305,7 +1296,7 @@ window.MCH_DATA={
   },
   {
    "id": "67",
-   "num": 67,
+   "num": 66,
    "label": "NRCP",
    "day": "other_trainings",
    "title": "National Rabies Control Programme (NRCP) & Rabies",
@@ -1355,7 +1346,7 @@ window.MCH_DATA={
   },
   {
    "id": "68",
-   "num": 68,
+   "num": 67,
    "label": "NSSK",
    "day": "other_trainings",
    "title": "NSSK & Facility-Based Paediatric Care",
@@ -1376,7 +1367,7 @@ window.MCH_DATA={
   },
   {
    "id": "69",
-   "num": 69,
+   "num": 68,
    "label": "NVBDCP",
    "day": "other_trainings",
    "title": "Vector-Borne Diseases (NCVBDC)",
@@ -1469,7 +1460,7 @@ window.MCH_DATA={
   },
   {
    "id": "70",
-   "num": 70,
+   "num": 69,
    "label": "PALLIATIVE CARE",
    "day": "other_trainings",
    "title": "Palliative Care & Geriatric Care",
@@ -1520,7 +1511,7 @@ window.MCH_DATA={
   },
   {
    "id": "71",
-   "num": 71,
+   "num": 70,
    "label": "RTI / STI",
    "day": "other_trainings",
    "title": "RTI / STI Training",
@@ -1597,7 +1588,7 @@ window.MCH_DATA={
   },
   {
    "id": "72",
-   "num": 72,
+   "num": 71,
    "label": "SNAKE BITE",
    "day": "other_trainings",
    "title": "Snakebite Management",
