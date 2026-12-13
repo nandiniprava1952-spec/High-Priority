@@ -10,9 +10,9 @@
   const mime = (f) => MIME[f.split('.').pop().toLowerCase()] || 'application/octet-stream';
   const fmt = (b) => b >= 1e9 ? (b / 1e9).toFixed(1) + ' GB' : b >= 1e6 ? (b / 1e6).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1e3)) + ' KB';
 
-  const DAY_SHORT = { day1_maternal: 'Maternal', day1_newborn: 'Newborn', day2_programs: 'Programs', day3_skills: 'Skills', video_gallery: 'Videos', offline: 'Offline' };
-  const DAY_ICON = { day1_maternal: '🤱', day1_newborn: '👶', day2_programs: '📋', day3_skills: '🩺', video_gallery: '🎬', offline: '📥' };
-  const DAY_SUB = { day1_maternal: 'Day 1', day1_newborn: 'Day 1', day2_programs: 'Day 2', day3_skills: 'Day 3', video_gallery: 'Gallery', offline: 'Saved' };
+  const DAY_SHORT = { day1_maternal: 'Maternal', day1_newborn: 'Newborn', day2_programs: 'Programs', day3_skills: 'Skills', video_gallery: 'Videos', other_trainings: 'Other', offline: 'Offline' };
+  const DAY_ICON = { day1_maternal: '🤱', day1_newborn: '👶', day2_programs: '📋', day3_skills: '🩺', video_gallery: '🎬', other_trainings: '📚', offline: '📥' };
+  const DAY_SUB = { day1_maternal: 'Day 1', day1_newborn: 'Day 1', day2_programs: 'Day 2', day3_skills: 'Day 3', video_gallery: 'Gallery', other_trainings: 'Trainings', offline: 'Saved' };
   const tabs = D.days.map((d) => ({ id: d.id, label: DAY_SHORT[d.id], full: d.label }));
   const navTabs = tabs.slice();                                   // the bottom-bar tabs (swipe order)
   tabs.push({ id: 'offline', label: 'Offline', full: 'Saved on this device' });   // opened from the top bar
@@ -392,7 +392,7 @@
     const saved = unitState('s:' + s.id) === 'saved', nv = vidsOf(s.id).length;
     return `<button class="card" data-sec="${s.id}">
       <img class="thumb" loading="lazy" src="${esc(U(s.items[0].image))}" alt="" onerror="__ph(this,'${s.num}')">
-      <div class="meta"><div class="num">TOPIC ${s.num}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
+      <div class="meta"><div class="num">${esc(s.label || 'TOPIC ' + s.num)}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
       <span class="tick ${viewed.has(s.id) ? 'on' : ''}">✓</span>
     </button>`;
   }
@@ -425,7 +425,7 @@
     if (!s) return (location.hash = '#/');
     $('#bnav').hidden = true;
     store.add(s.id);
-    setBar(true, `Topic ${s.num}`, tabs.find((t) => t.id === s.day)?.full || '');
+    setBar(true, s.label || `Topic ${s.num}`, tabs.find((t) => t.id === s.day)?.full || '');
     const prev = D.sections[i - 1], next = D.sections[i + 1];
     const file = (f, label, view) => {
       const saved = OFF.has(f), local = 'offline-file/' + f;

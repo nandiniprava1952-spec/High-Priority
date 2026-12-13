@@ -107,13 +107,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.cover-img{animation:none}}
 
 /* ---------- Bottom navigation ---------- */
-.bnav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.12);padding-bottom:var(--sab)}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(6,1fr);background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.12);padding-bottom:var(--sab)}
 .bnav button{background:none;border:0;padding:8px 2px 7px;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:var(--muted);position:relative}
 .bnav .ni{font-size:21px;line-height:1}
 .bnav .nt{font-size:12px;font-weight:700}
 .bnav .ns{font-size:10px;opacity:.8}
 .bnav button[aria-selected=true]{color:var(--olive-d)}
 .bnav button[aria-selected=true]::before{content:"";position:absolute;top:0;left:22%;right:22%;height:3px;border-radius:0 0 4px 4px;background:var(--amber)}
+@media (max-width:420px){.bnav .nt{font-size:11px}.bnav .ns{font-size:9.5px}}
 @media (min-width:760px){.bnav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,100%);border-radius:18px 18px 0 0;border:1px solid var(--line);border-bottom:0}}
 @media (max-width:420px){.grid{grid-template-columns:1fr}.thumb{width:104px}.doc h2{font-size:20px}}
 @media (orientation:landscape) and (max-height:480px){.cover-content{padding-bottom:18px}.player-box{width:min(720px,100%)}#video{max-height:70vh}}

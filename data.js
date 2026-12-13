@@ -20,6 +20,10 @@ window.MCH_DATA={
   {
    "id": "video_gallery",
    "label": "Video Gallery"
+  },
+  {
+   "id": "other_trainings",
+   "label": "Other Trainings"
   }
  ],
  "sections": [
@@ -251,18 +255,6 @@ window.MCH_DATA={
      "image": "B6.png",
      "pptx": "B6.pptx",
      "pdf": "B6.pdf"
-    },
-    {
-     "title": "IMNCI Chart Booklet for Medical Officers (2023)",
-     "image": "B6_imnci_chart.png",
-     "pdf": "B6_imnci_chart.pdf",
-     "note": "Child Health Division, MoHFW, Govt. of India \u2013 assess, classify and treat charts (50 pages)."
-    },
-    {
-     "title": "IMNCI Participant Module for Medical Officers (2023)",
-     "image": "B6_imnci_module.png",
-     "pdf": "B6_imnci_module.pdf",
-     "note": "Child Health Division, MoHFW, Govt. of India \u2013 full participant training module (140 pages)."
     }
    ]
   },
@@ -944,6 +936,36 @@ window.MCH_DATA={
      "pdf": "skillstation/All_Evaluation_Forms_Skills_Lab.pdf"
     }
    ]
+  },
+  {
+   "id": "57",
+   "num": 57,
+   "label": "IMNCI",
+   "day": "other_trainings",
+   "title": "IMNCI Chart Booklet for Medical Officers (2023)",
+   "items": [
+    {
+     "title": "IMNCI Chart Booklet for Medical Officers (2023)",
+     "image": "B6_imnci_chart.png",
+     "pdf": "B6_imnci_chart.pdf",
+     "note": "Child Health Division, MoHFW, Govt. of India \u2013 assess, classify and treat charts (50 pages)."
+    }
+   ]
+  },
+  {
+   "id": "58",
+   "num": 58,
+   "label": "IMNCI",
+   "day": "other_trainings",
+   "title": "IMNCI Participant Module for Medical Officers (2023)",
+   "items": [
+    {
+     "title": "IMNCI Participant Module for Medical Officers (2023)",
+     "image": "B6_imnci_module.png",
+     "pdf": "B6_imnci_module.pdf",
+     "note": "Child Health Division, MoHFW, Govt. of India \u2013 full participant training module (140 pages)."
+    }
+   ]
   }
  ],
  "videos": [
@@ -1041,6 +1063,56 @@ window.MCH_DATA={
     "10",
     "7",
     "45"
+   ]
+  },
+  {
+   "title": "Organizing the Labour Room",
+   "cover": "videos/Organizing_Labour_Room_cover.jpg",
+   "file": "videos/Organizing_Labour_Room.mp4",
+   "sections": [
+    "42"
+   ]
+  },
+  {
+   "title": "Detecting Urine Sugar & Protein (Dipstix)",
+   "cover": "videos/Urine_Sugar_Protein_Dipstix_cover.jpg",
+   "file": "videos/Urine_Sugar_Protein_Dipstix.mp4",
+   "sections": [
+    "37"
+   ]
+  },
+  {
+   "title": "Haemoglobin Estimation",
+   "cover": "videos/Hb_Estimation_cover.jpg",
+   "file": "videos/Hb_Estimation.mp4",
+   "sections": [
+    "35",
+    "2"
+   ]
+  },
+  {
+   "title": "Measuring BP During Pregnancy",
+   "cover": "videos/Measuring_BP_Pregnancy_cover.jpg",
+   "file": "videos/Measuring_BP_Pregnancy.mp4",
+   "sections": [
+    "33",
+    "1"
+   ]
+  },
+  {
+   "title": "Newborn OG Tube Insertion",
+   "cover": "videos/Newborn_OG_Tube_Insertion_cover.jpg",
+   "file": "videos/Newborn_OG_Tube_Insertion.mp4",
+   "sections": [
+    "15"
+   ]
+  },
+  {
+   "title": "Processing of Equipment",
+   "cover": "videos/Processing_Of_Equipment_cover.jpg",
+   "file": "videos/Processing_Of_Equipment.mp4",
+   "sections": [
+    "28"
    ]
   }
  ],
