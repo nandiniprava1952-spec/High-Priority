@@ -1073,250 +1073,287 @@ window.MCH_DATA={
      "image": "othertrainings/Dakshata/PPT_1_1_Goal_and_Objectives_of_Dakshata_Training.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_1_Goal_and_Objectives_of_Dakshata_Training.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_1_Goal_and_Objectives_of_Dakshata_Training.pptx",
-     "note": "Day 1 · 3 slides"
+     "note": "3 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.3. Importance of ensuring quality of care in labour room",
      "image": "othertrainings/Dakshata/PPt_1_3_Importance_of_ensuring_quality_of_care_in_labour_roo.jpg",
      "pdf": "othertrainings/Dakshata/PPt_1_3_Importance_of_ensuring_quality_of_care_in_labour_roo.pdf",
      "pptx": "othertrainings/Dakshata/PPt_1_3_Importance_of_ensuring_quality_of_care_in_labour_roo.pptx",
-     "note": "Day 1 · 18 slides"
+     "note": "18 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.5 Stages of labour",
      "image": "othertrainings/Dakshata/PPT_1_5_Stages_of_labour.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_5_Stages_of_labour.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_5_Stages_of_labour.pptx",
-     "note": "Day 1 · 7 slides"
+     "note": "7 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.6 Concept & components of SCC",
      "image": "othertrainings/Dakshata/PPT_1_6_Concept_components_of_SCC.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_6_Concept_components_of_SCC.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_6_Concept_components_of_SCC.pptx",
-     "note": "Day 1 · 16 slides"
+     "note": "16 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.7.1 Triaging",
      "image": "othertrainings/Dakshata/PPT_1_7_1_Triaging.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_7_1_Triaging.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_7_1_Triaging.pptx",
-     "note": "Day 1 · 5 slides"
+     "note": "5 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.7.2 Importance of Monitoring Vitals",
      "image": "othertrainings/Dakshata/PPT_1_7_2_Importance_of_Monitoring_Vitals.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_7_2_Importance_of_Monitoring_Vitals.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_7_2_Importance_of_Monitoring_Vitals.pptx",
-     "note": "Day 1 · 5 slides"
+     "note": "5 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.8.1 Antibiotcs & ART for mother",
      "image": "othertrainings/Dakshata/PPT_1_8_1_Antibiotcs_ART_for_mother.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_8_1_Antibiotcs_ART_for_mother.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_8_1_Antibiotcs_ART_for_mother.pptx",
-     "note": "Day 1 · 10 slides"
+     "note": "10 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.8.2 Management of Threatened PTB",
      "image": "othertrainings/Dakshata/PPT_1_8_2_Management_of_Threatened_PTB.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_8_2_Management_of_Threatened_PTB.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_8_2_Management_of_Threatened_PTB.pptx",
-     "note": "Day 1 · 12 slides"
+     "note": "12 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.9 Prevention Identification and Management of PE_Eclampsia",
      "image": "othertrainings/Dakshata/PPT_1_9_Prevention_Identification_and_Management_of_PE_Eclam.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_9_Prevention_Identification_and_Management_of_PE_Eclam.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_9_Prevention_Identification_and_Management_of_PE_Eclam.pptx",
-     "note": "Day 1 · 15 slides"
+     "note": "15 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "1.10 Empowering birth companion",
      "image": "othertrainings/Dakshata/PPT_1_10_Empowering_birth_companion.jpg",
      "pdf": "othertrainings/Dakshata/PPT_1_10_Empowering_birth_companion.pdf",
      "pptx": "othertrainings/Dakshata/PPT_1_10_Empowering_birth_companion.pptx",
-     "note": "Day 1 · 6 slides"
+     "note": "6 slides",
+     "group": "Day 1 · Presentations"
     },
     {
      "title": "Recap from Day 1 – Trainer's Guide",
      "image": "othertrainings/Dakshata/Day2_Recap_from_Day_1.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Recap_from_Day_1.pdf",
      "docx": "othertrainings/Dakshata/Day2_Recap_from_Day_1.docx",
-     "note": "Day 2 · Session 1 · Instructions for the Day 2 opening recap"
+     "note": "Session 1 · Instructions for the Day 2 opening recap",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Simplified Partograph",
      "image": "othertrainings/Dakshata/Day2_Simplified_Partograph.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Simplified_Partograph.pdf",
-     "note": "Day 2 · Session 2 · Blank partograph chart for plotting"
+     "note": "Session 2 · Blank partograph chart for plotting",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Partograph Case Study",
      "image": "othertrainings/Dakshata/Day2_Partograph_Case_Study.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Partograph_Case_Study.pdf",
      "docx": "othertrainings/Dakshata/Day2_Partograph_Case_Study.docx",
-     "note": "Day 2 · Session 2 · Case studies for plotting and interpreting the partograph"
+     "note": "Session 2 · Case studies for plotting and interpreting the partograph",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "AMTSL – Active Management of Third Stage of Labour",
      "image": "othertrainings/Dakshata/Day2_AMTSL_Job_Aid.jpg",
      "pdf": "othertrainings/Dakshata/Day2_AMTSL_Job_Aid.pdf",
-     "note": "Day 2 · Session 5 · Job aid poster: oxytocin, controlled cord traction, uterine massage"
+     "note": "Session 5 · Job aid poster: oxytocin, controlled cord traction, uterine massage",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Materials Required for Preparation of Skills Stations",
      "image": "othertrainings/Dakshata/Day2_Materials_for_Skills_Stations.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Materials_for_Skills_Stations.pdf",
      "docx": "othertrainings/Dakshata/Day2_Materials_for_Skills_Stations.docx",
-     "note": "Day 2 · Trainers · Equipment and supplies for every skills station"
+     "note": "Trainers · Equipment and supplies for every skills station",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Management of Atonic PPH – Flow Chart",
      "image": "othertrainings/Dakshata/Day2_Management_of_Atonic_PPH.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Management_of_Atonic_PPH.pdf",
-     "note": "Day 2 · Session 11 · Maternal Health Division job aid"
+     "note": "Session 11 · Maternal Health Division job aid",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Management of PPH – Flow Chart",
      "image": "othertrainings/Dakshata/Day2_Management_of_PPH.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Management_of_PPH.pdf",
-     "note": "Day 2 · Session 11 · Maternal Health Division job aid"
+     "note": "Session 11 · Maternal Health Division job aid",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Checklist: Management of PPH",
      "image": "othertrainings/Dakshata/Day2_Checklist_Management_of_PPH.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Checklist_Management_of_PPH.pdf",
      "docx": "othertrainings/Dakshata/Day2_Checklist_Management_of_PPH.docx",
-     "note": "Day 2 · Session 11 · Retained placenta and atonic uterus skill checklists"
+     "note": "Session 11 · Retained placenta and atonic uterus skill checklists",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Checklist: Internal Bimanual Compression of the Uterus",
      "image": "othertrainings/Dakshata/Day2_Checklist_Bimanual_Compression.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Checklist_Bimanual_Compression.pdf",
      "docx": "othertrainings/Dakshata/Day2_Checklist_Bimanual_Compression.docx",
-     "note": "Day 2 · Session 11 · Skill checklist for the facilitator"
+     "note": "Session 11 · Skill checklist for the facilitator",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Checklist: Condom Tamponade",
      "image": "othertrainings/Dakshata/Day2_Checklist_Condom_Tamponade.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Checklist_Condom_Tamponade.pdf",
      "docx": "othertrainings/Dakshata/Day2_Checklist_Condom_Tamponade.docx",
-     "note": "Day 2 · Session 11 · Skill checklist for the facilitator"
+     "note": "Session 11 · Skill checklist for the facilitator",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Uterine Balloon (Condom) Tamponade to Treat PPH",
      "image": "othertrainings/Dakshata/Day2_Uterine_Balloon_Tamponade.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Uterine_Balloon_Tamponade.pdf",
-     "note": "Day 2 · Session 11 · Illustrated guide: kit, insertion, inflation, deflation"
+     "note": "Session 11 · Illustrated guide: kit, insertion, inflation, deflation",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Visual Estimation of Blood Loss at Obstetric Haemorrhage",
      "image": "othertrainings/Dakshata/Day2_Visual_Estimation_of_Blood_Loss.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Visual_Estimation_of_Blood_Loss.pdf",
-     "note": "Day 2 · Session 11 · Pictorial reference guide"
+     "note": "Session 11 · Pictorial reference guide",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Checklist: Newborn Resuscitation",
      "image": "othertrainings/Dakshata/Day2_Checklist_Newborn_Resuscitation.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Checklist_Newborn_Resuscitation.pdf",
      "docx": "othertrainings/Dakshata/Day2_Checklist_Newborn_Resuscitation.docx",
-     "note": "Day 2 · Session 8 · Skill checklist for the facilitator (2018 version)"
+     "note": "Session 8 · Skill checklist for the facilitator (2018 version)",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Algorithm for Neonatal Resuscitation (Revised NSSK Flow Chart)",
      "image": "othertrainings/Dakshata/Day2_Revised_NSSK_Flow_Chart.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Revised_NSSK_Flow_Chart.pdf",
-     "note": "Day 2 · Session 8 · Golden minute algorithm (revised version)"
+     "note": "Session 8 · Golden minute algorithm (revised version)",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Flow Diagram for Basic Neonatal Resuscitation",
      "image": "othertrainings/Dakshata/Day2_NSSK_Newborn_Resuscitation_Flow.jpg",
      "pdf": "othertrainings/Dakshata/Day2_NSSK_Newborn_Resuscitation_Flow.pdf",
-     "note": "Day 2 · Session 8 · Earlier NSSK flow diagram (older version)"
+     "note": "Session 8 · Earlier NSSK flow diagram (older version)",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Checklist: Breastfeeding",
      "image": "othertrainings/Dakshata/Day2_Checklist_Breastfeeding.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Checklist_Breastfeeding.pdf",
      "docx": "othertrainings/Dakshata/Day2_Checklist_Breastfeeding.docx",
-     "note": "Day 2 · Session 8 · Skill checklist for the facilitator"
+     "note": "Session 8 · Skill checklist for the facilitator",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Breastfeeding Poster",
      "image": "othertrainings/Dakshata/Day2_Breastfeeding_Poster.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Breastfeeding_Poster.pdf",
-     "note": "Day 2 · Session 8 · Correct and wrong attachment"
+     "note": "Session 8 · Correct and wrong attachment",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Summary and Review of Day 2 Activities",
      "image": "othertrainings/Dakshata/Day2_Summary_and_Review_of_Day_2.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Summary_and_Review_of_Day_2.pdf",
      "docx": "othertrainings/Dakshata/Day2_Summary_and_Review_of_Day_2.docx",
-     "note": "Day 2 · Session 12 · Instructions for the end-of-day review"
+     "note": "Session 12 · Instructions for the end-of-day review",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "Trainer's Checklist for Labour Room Visit",
      "image": "othertrainings/Dakshata/Day2_Trainers_Checklist_LR_Visit.jpg",
      "pdf": "othertrainings/Dakshata/Day2_Trainers_Checklist_LR_Visit.pdf",
      "docx": "othertrainings/Dakshata/Day2_Trainers_Checklist_LR_Visit.docx",
-     "note": "Day 2 · Session 13 · Checklist for the LR visit"
+     "note": "Session 13 · Checklist for the LR visit",
+     "group": "Day 2 · Handouts, Checklists & Job Aids"
     },
     {
      "title": "3.2.1 Managing postpartum complications-Sepsis",
      "image": "othertrainings/Dakshata/PPT_3_2_1_Managing_postpartum_complications_Sepsis.jpg",
      "pdf": "othertrainings/Dakshata/PPT_3_2_1_Managing_postpartum_complications_Sepsis.pdf",
      "pptx": "othertrainings/Dakshata/PPT_3_2_1_Managing_postpartum_complications_Sepsis.pptx",
-     "note": "Day 3 · 9 slides"
+     "note": "9 slides",
+     "group": "Day 3 · Presentations"
     },
     {
      "title": "3.2.2 Managing postpartum complications-PPH",
      "image": "othertrainings/Dakshata/PPT_3_2_2_Managing_postpartum_complications_PPH.jpg",
      "pdf": "othertrainings/Dakshata/PPT_3_2_2_Managing_postpartum_complications_PPH.pdf",
      "pptx": "othertrainings/Dakshata/PPT_3_2_2_Managing_postpartum_complications_PPH.pptx",
-     "note": "Day 3 · 5 slides"
+     "note": "5 slides",
+     "group": "Day 3 · Presentations"
     },
     {
      "title": "3.3 Special care for Newborns with small size at birth",
      "image": "othertrainings/Dakshata/PPT_3_3_Special_care_for_Newborns_with_small_size_at_birth.jpg",
      "pdf": "othertrainings/Dakshata/PPT_3_3_Special_care_for_Newborns_with_small_size_at_birth.pdf",
      "pptx": "othertrainings/Dakshata/PPT_3_3_Special_care_for_Newborns_with_small_size_at_birth.pptx",
-     "note": "Day 3 · 24 slides"
+     "note": "24 slides",
+     "group": "Day 3 · Presentations"
     },
     {
      "title": "3.4 PPFP Counselling",
      "image": "othertrainings/Dakshata/PPT_3_4_PPFP_Counselling.jpg",
      "pdf": "othertrainings/Dakshata/PPT_3_4_PPFP_Counselling.pdf",
      "pptx": "othertrainings/Dakshata/PPT_3_4_PPFP_Counselling.pptx",
-     "note": "Day 3 · 26 slides"
+     "note": "26 slides",
+     "group": "Day 3 · Presentations"
     },
     {
      "title": "3.6 Respectful Maternity care",
      "image": "othertrainings/Dakshata/PPT_3_6_Respectful_Maternity_care.jpg",
      "pdf": "othertrainings/Dakshata/PPT_3_6_Respectful_Maternity_care.pdf",
      "pptx": "othertrainings/Dakshata/PPT_3_6_Respectful_Maternity_care.pptx",
-     "note": "Day 3 · 3 slides"
+     "note": "3 slides",
+     "group": "Day 3 · Presentations"
     },
     {
      "title": "3.8 Infection Prevention",
      "image": "othertrainings/Dakshata/PPT_3_8_Infection_Prevention.jpg",
      "pdf": "othertrainings/Dakshata/PPT_3_8_Infection_Prevention.pdf",
      "pptx": "othertrainings/Dakshata/PPT_3_8_Infection_Prevention.pptx",
-     "note": "Day 3 · 20 slides"
+     "note": "20 slides",
+     "group": "Day 3 · Presentations"
     },
     {
      "title": "3.9 LR organization",
      "image": "othertrainings/Dakshata/PPT_3_9_LR_organization.jpg",
      "pdf": "othertrainings/Dakshata/PPT_3_9_LR_organization.pdf",
      "pptx": "othertrainings/Dakshata/PPT_3_9_LR_organization.pptx",
-     "note": "Day 3 · 11 slides"
+     "note": "11 slides",
+     "group": "Day 3 · Presentations"
     },
     {
      "title": "Labour room organization-stickers",
      "image": "othertrainings/Dakshata/Labour_room_organization_stickers.jpg",
      "pdf": "othertrainings/Dakshata/Labour_room_organization_stickers.pdf",
      "pptx": "othertrainings/Dakshata/Labour_room_organization_stickers.pptx",
-     "note": "Day 3 · 3 slides"
+     "note": "3 slides",
+     "group": "Day 3 · Presentations"
     }
    ],
    "cover": "assets/covers/t60.jpg"

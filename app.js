@@ -448,9 +448,7 @@
         <a class="act fill" data-online target="_blank" rel="noopener" href="${esc(VIEW(f))}">👁 View</a>
         <a class="act" data-online target="_blank" rel="noopener" href="${esc(U(f))}" download aria-label="Download" title="Download">📥</a>`;
     };
-    main.innerHTML = `<div class="detail">
-      ${OFF.ok ? unitBtn('s:' + s.id) : ''}
-      ${s.items.map((it, ix) => `
+    const art = (it, ix) => `
       <article class="doc${it.tag === 'old' ? ' isold' : ''}">
         <img class="hero" src="${esc(U(it.image))}" alt="" onerror="__ph(this,'${s.num}',${ix > 0})">
         <div class="body">
@@ -462,7 +460,17 @@
             ${it.docx ? file(it.docx, '📝 EDITABLE COPY (WORD)') : ''}
           </div>
         </div>
-      </article>`).join('')}
+      </article>`;
+    // Items with a "group" (e.g. Dakshata Day 1 / 2 / 3) become collapsible sub-topics
+    let bodyHtml;
+    if (s.items.some((i) => i.group)) {
+      const groups = [];
+      s.items.forEach((it, ix) => { let g = groups.find((x) => x.name === it.group); if (!g) groups.push((g = { name: it.group, list: [] })); g.list.push([it, ix]); });
+      bodyHtml = groups.map((g) => `<details class="subtopic"><summary><span class="stxt"><h3 class="sn">${esc(g.name)}</h3><span class="sc">${g.list.length} item${g.list.length === 1 ? '' : 's'}</span></span><span class="sch" aria-hidden="true">›</span></summary><div class="subbody">${g.list.map(([it, ix]) => art(it, ix)).join('')}</div></details>`).join('');
+    } else bodyHtml = s.items.map(art).join('');
+    main.innerHTML = `<div class="detail">
+      ${OFF.ok ? unitBtn('s:' + s.id) : ''}
+      ${bodyHtml}
       <div class="pager">
         <button ${prev ? `data-sec="${prev.id}"` : 'disabled'}>← Previous</button>
         <button ${next ? `data-sec="${next.id}"` : 'disabled'}>Next →</button>
