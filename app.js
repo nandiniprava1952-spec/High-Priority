@@ -6,7 +6,7 @@
   const VIEW = (f) => 'https://docs.google.com/viewer?url=' + encodeURIComponent(U(f)) + '&embedded=true';
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const base = (f) => f.split('/').pop();
-  const MIME = { pdf: 'application/pdf', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', mp4: 'video/mp4' };
+  const MIME = { pdf: 'application/pdf', docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', mp4: 'video/mp4' };
   const mime = (f) => MIME[f.split('.').pop().toLowerCase()] || 'application/octet-stream';
   const fmt = (b) => b >= 1e9 ? (b / 1e9).toFixed(1) + ' GB' : b >= 1e6 ? (b / 1e6).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1e3)) + ' KB';
 
@@ -54,7 +54,7 @@
   function unitFiles(u) {
     if (u[0] === 'v') return [D.videos[+u.slice(2)].file];
     const s = D.sections.find((x) => x.id === u.slice(2));
-    return s.items.flatMap((i) => [i.pptx, i.pdf]).filter(Boolean);
+    return s.items.flatMap((i) => [i.pptx, i.pdf, i.docx]).filter(Boolean);
   }
   function unitCovers(u) {
     if (u[0] === 'v') return [D.videos[+u.slice(2)].cover];
@@ -459,6 +459,7 @@
           <div class="actions">
             ${it.pptx ? file(it.pptx, '📑 PRESENTATION (PPTX)') : ''}
             ${it.pdf ? file(it.pdf, '📄 DOCUMENT (PDF)') : ''}
+            ${it.docx ? file(it.docx, '📝 EDITABLE COPY (WORD)') : ''}
           </div>
         </div>
       </article>`).join('')}
