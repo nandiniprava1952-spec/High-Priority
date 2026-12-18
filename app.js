@@ -665,5 +665,47 @@
   }
   discoverVideos();
 
+  // Documents: any .pptx/.pdf/.docx dropped into the presentations/ folder on GitHub is added under its topic automatically.
+  // Name it T17_My_Title.pptx (Topic 17) or T7-13_My_Title.pptx (Topics 7 and 13). A .pdf/.docx/.jpg/.png with the SAME name joins the same card.
+  const DKEY = 'mch-doc-found';
+  function applyFoundDocs(list) {
+    D.sections.forEach((s) => { s.items = s.items.filter((i) => !i.found); });
+    for (const d of list) for (const id of d.sections) {
+      const s = D.sections.find((x) => String(x.id) === id);
+      if (s) s.items.push({ title: d.title, image: d.cover || (s.items[0] && s.items[0].image) || '', pptx: d.pptx, pdf: d.pdf, docx: d.docx, found: true });
+    }
+  }
+  try { applyFoundDocs(JSON.parse(localStorage.getItem(DKEY) || '[]')); } catch {}       // last known list (works offline)
+  async function discoverDocs() {
+    const m = /githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\//.exec(D.base);
+    if (!m) return;
+    try {
+      const r = await fetch(`https://api.github.com/repos/${m[1]}/${m[2]}/contents/presentations?ref=${m[3]}&t=${Date.now()}`, { cache: 'no-store' });
+      if (!r.ok && r.status !== 404) return;
+      const files = r.ok ? (await r.json()).filter((f) => f.type === 'file') : [];
+      const groups = new Map();
+      for (const f of files) {
+        const ext = (f.name.split('.').pop() || '').toLowerCase(), b = f.name.replace(/\.[^.]+$/, '');
+        const g = groups.get(b.toLowerCase()) || { b };
+        const p = 'presentations/' + f.name;
+        if (/^pptx?$/.test(ext)) g.pptx = p; else if (ext === 'pdf') g.pdf = p; else if (/^docx?$/.test(ext)) g.docx = p; else if (/^(png|jpe?g|webp)$/.test(ext)) g.cover = p;
+        groups.set(b.toLowerCase(), g);
+      }
+      const found = [];
+      for (const g of groups.values()) {
+        if (!(g.pptx || g.pdf || g.docx)) continue;
+        const pre = /^T(\d+(?:-\d+)*)_/i.exec(g.b);                                   // no T-prefix -> ignored
+        if (!pre) continue;
+        const sections = pre[1].split('-').map((n) => (D.sections.find((s) => String(s.num) === n) || {}).id).filter(Boolean).map(String);
+        if (sections.length) found.push({ title: g.b.slice(pre[0].length).replace(/_+/g, ' '), cover: g.cover || '', pptx: g.pptx, pdf: g.pdf, docx: g.docx, sections });
+      }
+      const before = localStorage.getItem(DKEY) || '[]', after = JSON.stringify(found);
+      try { localStorage.setItem(DKEY, after); } catch {}
+      applyFoundDocs(found);
+      if (before !== after && !$('#app').hidden && !/^#\/n\//.test(location.hash) && document.activeElement?.id !== 'q') afterChange();
+    } catch {}
+  }
+  discoverDocs();
+
   // Updates (ring -> Update/Later -> installing -> "Updated") are started from index.html via update-kit.js
 })();
