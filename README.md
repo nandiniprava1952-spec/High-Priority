@@ -56,3 +56,9 @@ Topics are defined in `data.js` (day id `day3_skills`). Each topic shows its **I
 ## Other Trainings
 Files live in `othertrainings/<course>/` (PDF + PPTX + cover .jpg per item) and are listed in `data.js` (day id `other_trainings`).
 The header "save everything" button skips this tab because of its size; each topic still has its own save-offline button.
+
+## Creating a NEW topic from the presentations/ folder
+If the number after `T` is not used yet (the app has 1-70), the file becomes a new topic with that number,
+shown under **Other Trainings**. Add a letter after the number to choose another tab:
+`M` Maternal, `N` Newborn, `P` Programs, `S` Skills, `O` Other Trainings (default).
+Example: `T71_Neonatal_Jaundice.pptx` -> new Topic 71 in Other Trainings; `T72P_Data_Quality.pptx` -> new Topic 72 under Programs.

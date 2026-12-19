@@ -108,7 +108,7 @@
         await c.put(OFF.key(f), new Response(blob, { headers: { 'Content-Type': mime(f), 'Content-Length': String(blob.size) } }));
         OFF.sizes.set(f, blob.size);
       }
-      unitCovers(u).forEach((src) => { const im = new Image(); im.src = U(src); });   // warm the image cache
+      unitCovers(u).filter(Boolean).forEach((src) => { const im = new Image(); im.src = U(src); });   // warm the image cache
       if (!quiet) toast('Saved — available offline');
     } catch (e) {
       toast(e && e.name === 'QuotaExceededError' ? 'Not enough storage on this device.' : 'Could not save. Check your connection and try again.');
@@ -404,7 +404,7 @@
     const saved = unitState('s:' + s.id) === 'saved', nv = vidsOf(s.id).length;
     return `<button class="card" data-sec="${s.id}">
       <img class="thumb" loading="lazy" src="${esc(s.cover || U(s.items[0].image))}" alt="" onerror="__ph(this,'${s.num}')">
-      <div class="meta"><div class="num">${esc(s.label || 'TOPIC ' + s.num)}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
+      <div class="meta"><div class="num">${esc('TOPIC ' + s.num + (s.label ? ' · ' + s.label : ''))}${s.items.some((x) => x.tag === 'new') ? ' <span class="vtag new">NEW</span>' : ''}${saved ? ' <span class="chip" title="Saved offline" aria-label="Saved offline">⬇</span>' : ''}</div><div class="ttl">${esc(s.title)}</div>${nv ? `<span class="vbadge" role="link" data-vtopic="${s.id}" aria-label="Watch ${nv} video${nv === 1 ? '' : 's'} for this topic">🎬 ${nv} video${nv === 1 ? '' : 's'}</span>` : ''}</div>
       <span class="tick ${viewed.has(s.id) ? 'on' : ''}">✓</span>
     </button>`;
   }
@@ -437,7 +437,7 @@
     if (!s) return (location.hash = '#/');
     $('#bnav').hidden = true;
     store.add(s.id);
-    setBar(true, s.label || `Topic ${s.num}`, tabs.find((t) => t.id === s.day)?.full || '');
+    setBar(true, `Topic ${s.num}`, (s.label ? s.label + ' · ' : '') + (tabs.find((t) => t.id === s.day)?.full || ''));
     const prev = D.sections[i - 1], next = D.sections[i + 1];
     const file = (f, label, view) => {
       const saved = OFF.has(f), local = 'offline-file/' + f;
@@ -557,7 +557,6 @@
     if (location.hash === '#/' || location.hash === '') route(); else location.hash = '#/';
     scrollTo(0, 0);
   });
-  if (/^#\/(s|t|n|v)\//.test(location.hash)) enter();          // deep link skips the cover
 
   // ---------- Video player ----------
   const player = $('#player'), video = $('#video'), perr = $('#playerErr');
@@ -644,6 +643,9 @@
     return n;
   }
   try { addFoundVideos(JSON.parse(localStorage.getItem(VKEY) || '[]')); } catch {}      // last known list (works offline)
+  function relinkVideos() {                                           // match T<number>_ videos to topics (also topics made from presentations/)
+    for (const v of D.videos) if (v.nums && v.nums.length) v.sections = v.nums.map((n) => (D.sections.find((s) => s.num === n) || {}).id).filter(Boolean).map(String);
+  }
   async function discoverVideos() {
     const m = /githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\//.exec(D.base);
     if (!m) return;
@@ -656,10 +658,11 @@
         const b = f.name.replace(/\.[^.]+$/, '');
         const pre = /^T(\d+(?:-\d+)*)_/i.exec(b);                       // T7_Name.mp4 or T7-13_Name.mp4 -> shown under topic(s) 7 (and 13)
         const secs = pre ? pre[1].split('-').map((n) => (D.sections.find((s) => String(s.num) === n) || {}).id).filter(Boolean).map(String) : [];
-        return { title: (pre ? b.slice(pre[0].length) : b).replace(/_+/g, ' '), cover: covers.get(b.toLowerCase()) || '', file: 'videos/' + f.name, sections: secs };
+        return { title: (pre ? b.slice(pre[0].length) : b).replace(/_+/g, ' '), cover: covers.get(b.toLowerCase()) || '', file: 'videos/' + f.name, sections: secs, nums: pre ? pre[1].split('-').map(Number) : [] };
       });
       try { localStorage.setItem(VKEY, JSON.stringify(found)); } catch {}
       const added = addFoundVideos(found);
+      relinkVideos();
       if (added && !$('#app').hidden && !/^#\/(s|n)\//.test(location.hash) && document.activeElement?.id !== 'q') afterChange();
     } catch {}
   }
@@ -668,14 +671,27 @@
   // Documents: any .pptx/.pdf/.docx dropped into the presentations/ folder on GitHub is added under its topic automatically.
   // Name it T17_My_Title.pptx (Topic 17) or T7-13_My_Title.pptx (Topics 7 and 13). A .pdf/.docx/.jpg/.png with the SAME name joins the same card.
   const DKEY = 'mch-doc-found';
+  const GROUPS = { M: 'day1_maternal', N: 'day1_newborn', P: 'day2_programs', S: 'day3_skills', O: 'other_trainings' };   // optional letter after the number
   function applyFoundDocs(list) {
+    D.sections = D.sections.filter((s) => !s.foundTopic);                         // drop topics created from the folder last time
     D.sections.forEach((s) => { s.items = s.items.filter((i) => !i.found); });
-    for (const d of list) for (const id of d.sections) {
-      const s = D.sections.find((x) => String(x.id) === id);
-      if (s) s.items.push({ title: d.title, image: d.cover || (s.items[0] && s.items[0].image) || '', pptx: d.pptx, pdf: d.pdf, docx: d.docx, found: true });
+    for (const d of list) {
+      const nums = d.nums || (d.sections || []).map((id) => (D.sections.find((x) => String(x.id) === id) || {}).num).filter(Boolean);
+      for (const n of nums) {
+        let s = D.sections.find((x) => x.num === n);
+        const it = { title: d.title, image: d.cover || (s && s.items[0] && s.items[0].image) || '', pptx: d.pptx, pdf: d.pdf, docx: d.docx, found: true };
+        if (!s) {                                                                     // number not used yet -> brand-new topic
+          s = { id: 'n' + n, num: n, day: GROUPS[d.group] || 'other_trainings', title: d.title, items: [], foundTopic: true, cover: d.cover ? U(d.cover) : '' };
+          D.sections.push(s);
+        }
+        s.items.push(it);
+      }
     }
+    D.sections.sort((x, y) => x.num - y.num);
+    if (typeof relinkVideos === 'function') relinkVideos();
   }
   try { applyFoundDocs(JSON.parse(localStorage.getItem(DKEY) || '[]')); } catch {}       // last known list (works offline)
+  if (/^#\/(s|t|n|v)\//.test(location.hash)) enter();          // deep link skips the cover (after cached topics are rebuilt)
   async function discoverDocs() {
     const m = /githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\//.exec(D.base);
     if (!m) return;
@@ -694,10 +710,10 @@
       const found = [];
       for (const g of groups.values()) {
         if (!(g.pptx || g.pdf || g.docx)) continue;
-        const pre = /^T(\d+(?:-\d+)*)_/i.exec(g.b);                                   // no T-prefix -> ignored
+        const pre = /^T(\d+(?:-\d+)*)([MNPSO])?_/i.exec(g.b);                         // no T-prefix -> ignored
         if (!pre) continue;
-        const sections = pre[1].split('-').map((n) => (D.sections.find((s) => String(s.num) === n) || {}).id).filter(Boolean).map(String);
-        if (sections.length) found.push({ title: g.b.slice(pre[0].length).replace(/_+/g, ' '), cover: g.cover || '', pptx: g.pptx, pdf: g.pdf, docx: g.docx, sections });
+        const nums = pre[1].split('-').map(Number).filter((n) => n > 0);
+        if (nums.length) found.push({ title: g.b.slice(pre[0].length).replace(/_+/g, ' '), cover: g.cover || '', pptx: g.pptx, pdf: g.pdf, docx: g.docx, nums, group: (pre[2] || 'O').toUpperCase() });
       }
       const before = localStorage.getItem(DKEY) || '[]', after = JSON.stringify(found);
       try { localStorage.setItem(DKEY, after); } catch {}
