@@ -1822,6 +1822,85 @@ window.MCH_DATA={
     }
    ],
    "cover": "assets/covers/t70.jpg"
+  },
+  {
+   "id": "kayakalp",
+   "num": 71,
+   "label": "KAYAKALP",
+   "day": "other_trainings",
+   "title": "Kayakalp – Incentive Scheme for Public Healthcare Facilities",
+   "items": [
+    {
+     "title": "Kayakalp – Overview & Assessment Protocol",
+     "image": "presentations/Kayakalp_Overview_Assessment_Protocol.jpg",
+     "pdf": "presentations/Kayakalp_Overview_Assessment_Protocol.pdf",
+     "pptx": "presentations/Kayakalp_Overview_Assessment_Protocol.pptx",
+     "note": "Kayakalp journey, institutional arrangement, assessment criteria and tools, scoring methodology, eco-friendly facility and WASH (27 pages)."
+    },
+    {
+     "title": "Theme A – Hospital / Facility Upkeep",
+     "image": "presentations/Kayakalp_Theme_A_Hospital_Upkeep.jpg",
+     "pdf": "presentations/Kayakalp_Theme_A_Hospital_Upkeep.pdf",
+     "pptx": "presentations/Kayakalp_Theme_A_Hospital_Upkeep.pptx",
+     "note": "A1–A10: pest control, landscaping, open areas, appearance, infrastructure, illumination, furniture, junk removal, water conservation, 5S (15 pages)."
+    },
+    {
+     "title": "Theme B – Sanitation & Hygiene",
+     "image": "presentations/Kayakalp_Theme_B_Sanitation_Hygiene.jpg",
+     "pdf": "presentations/Kayakalp_Theme_B_Sanitation_Hygiene.pdf",
+     "pptx": "presentations/Kayakalp_Theme_B_Sanitation_Hygiene.pptx",
+     "note": "B1–B10: cleanliness of areas and toilets, cleaning materials and methods, three-bucket mopping, monitoring, drainage and sewage (18 pages)."
+    },
+    {
+     "title": "Theme C – Waste Management",
+     "image": "presentations/Kayakalp_Theme_C_Waste_Management.jpg",
+     "pdf": "presentations/Kayakalp_Theme_C_Waste_Management.pdf",
+     "pptx": "presentations/Kayakalp_Theme_C_Waste_Management.pptx",
+     "note": "C1–C10: BMW Rules 2016, colour-coded segregation, sharps, storage, disposal, hazardous, solid and liquid waste, statutory compliance (16 pages)."
+    },
+    {
+     "title": "Theme D – Infection Prevention & Control",
+     "image": "presentations/Kayakalp_Theme_D_Infection_Prevention_Control.jpg",
+     "pdf": "presentations/Kayakalp_Theme_D_Infection_Prevention_Control.pdf",
+     "pptx": "presentations/Kayakalp_Theme_D_Infection_Prevention_Control.pptx",
+     "note": "D1–D10: hand hygiene, PPE, decontamination and sterilisation, spill management, isolation, HAI surveillance, environment control (24 pages)."
+    },
+    {
+     "title": "Theme E – Support Services",
+     "image": "presentations/Kayakalp_Theme_E_Support_Services.jpg",
+     "pdf": "presentations/Kayakalp_Theme_E_Support_Services.pdf",
+     "pptx": "presentations/Kayakalp_Theme_E_Support_Services.pptx",
+     "note": "E1–E6: laundry and linen, water sanitation, kitchen, security, outsourced services, patient conveniences (8 pages)."
+    },
+    {
+     "title": "Theme F – Hygiene Promotion",
+     "image": "presentations/Kayakalp_Theme_F_Hygiene_Promotion.jpg",
+     "pdf": "presentations/Kayakalp_Theme_F_Hygiene_Promotion.pdf",
+     "pptx": "presentations/Kayakalp_Theme_F_Hygiene_Promotion.pptx",
+     "note": "F1–F5: community monitoring, IEC, leadership and teamwork, training and capacity building, staff hygiene and dress code (8 pages)."
+    },
+    {
+     "title": "Theme G – Beyond Hospital Boundary",
+     "image": "presentations/Kayakalp_Theme_G_Beyond_Hospital_Boundary.jpg",
+     "pdf": "presentations/Kayakalp_Theme_G_Beyond_Hospital_Boundary.pdf",
+     "pptx": "presentations/Kayakalp_Theme_G_Beyond_Hospital_Boundary.pptx",
+     "note": "G1–G5: promotion of Swachhata, alternative financing, cleanliness and waste management of surroundings; includes Odisha Kayakalp award status (9 pages)."
+    },
+    {
+     "title": "Theme H – Eco-friendly Facility",
+     "image": "presentations/Kayakalp_Theme_H_Eco_Friendly_Facility.jpg",
+     "pdf": "presentations/Kayakalp_Theme_H_Eco_Friendly_Facility.pdf",
+     "pptx": "presentations/Kayakalp_Theme_H_Eco_Friendly_Facility.pptx",
+     "note": "H1–H5: energy efficiency, air and noise pollution, reduce-reuse-recycle, save earth and environment, health and wellbeing; eco-friendly award scheme (24 pages)."
+    },
+    {
+     "title": "Kayakalp – Incentives & Updates",
+     "image": "presentations/Kayakalp_Incentives_and_Updates.jpg",
+     "pdf": "presentations/Kayakalp_Incentives_and_Updates.pdf",
+     "pptx": "presentations/Kayakalp_Incentives_and_Updates.pptx",
+     "note": "Incentive for DH (Mera Aspatal score), incentives for States/UTs, UPHC categories under NUHM and updates in Kayakalp (5 pages)."
+    }
+   ]
   }
  ],
  "videos": [
