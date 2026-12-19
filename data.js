@@ -1822,6 +1822,43 @@ window.MCH_DATA={
     }
    ],
    "cover": "assets/covers/t70.jpg"
+  },
+  {
+   "id": "kayakalp",
+   "num": 71,
+   "label": "KAYAKALP",
+   "day": "other_trainings",
+   "title": "Kayakalp – Incentive Scheme for Public Healthcare Facilities",
+   "items": [
+    {
+     "title": "Kayakalp – Overview & Assessment Protocol",
+     "image": "presentations/Kayakalp_Overview_Assessment_Protocol.jpg",
+     "pdf": "presentations/Kayakalp_Overview_Assessment_Protocol.pdf",
+     "pptx": "presentations/Kayakalp_Overview_Assessment_Protocol.pptx",
+     "note": "Kayakalp Incentive Scheme for public healthcare facilities and the assessment protocol (32 pages)."
+    },
+    {
+     "title": "Kayakalp – Themes A, E & F (Assessment Checklist)",
+     "image": "presentations/Kayakalp_Themes_A_E_F.jpg",
+     "pdf": "presentations/Kayakalp_Themes_A_E_F.pdf",
+     "pptx": "presentations/Kayakalp_Themes_A_E_F.pptx",
+     "note": "Hospital upkeep, support services and hygiene promotion – Kayakalp assessment checklist for DH, SDH and CHCs (31 pages)."
+    },
+    {
+     "title": "Kayakalp – Themes B, C & D Training",
+     "image": "presentations/Kayakalp_B_C_D_Training.jpg",
+     "pdf": "presentations/Kayakalp_B_C_D_Training.pdf",
+     "pptx": "presentations/Kayakalp_B_C_D_Training.pptx",
+     "note": "Sanitation & hygiene, waste management and infection prevention & control – external assessors training (58 pages)."
+    },
+    {
+     "title": "Kayakalp – Themes G & H",
+     "image": "presentations/Kayakalp_H_G.jpg",
+     "pdf": "presentations/Kayakalp_H_G.pdf",
+     "pptx": "presentations/Kayakalp_H_G.pptx",
+     "note": "Kayakalp thematic areas G & H – National Health Mission, Odisha (43 pages)."
+    }
+   ]
   }
  ],
  "videos": [
