@@ -1901,6 +1901,37 @@ window.MCH_DATA={
      "note": "Incentive for DH (Mera Aspatal score), incentives for States/UTs, UPHC categories under NUHM and updates in Kayakalp (5 pages)."
     }
    ]
+  },
+  {
+   "id": "73",
+   "num": 72,
+   "label": "TB",
+   "day": "other_trainings",
+   "title": "Tuberculosis (TB) – NTEP Trainings",
+   "items": [
+    {
+     "title": "2-Day Training of Medical Officers on TOG & RPMDT",
+     "image": "othertrainings/TB/TB_MO_Training_TOG_RPMDT.jpg",
+     "pdf": "othertrainings/TB/TB_MO_Training_TOG_RPMDT.pdf",
+     "pptx": "othertrainings/TB/TB_MO_Training_TOG_RPMDT.pptx",
+     "note": "91 slides"
+    },
+    {
+     "title": "TB Preventive Treatment (TPT) Guideline",
+     "image": "othertrainings/TB/TB_Preventive_Treatment_Guideline.jpg",
+     "pdf": "othertrainings/TB/TB_Preventive_Treatment_Guideline.pdf",
+     "pptx": "othertrainings/TB/TB_Preventive_Treatment_Guideline.pptx",
+     "note": "236 slides"
+    },
+    {
+     "title": "Gram Panchayat Members – TB Mukt Panchayat Abhiyaan",
+     "image": "othertrainings/TB/TB_Mukt_Panchayat_GP_Members.jpg",
+     "pdf": "othertrainings/TB/TB_Mukt_Panchayat_GP_Members.pdf",
+     "pptx": "othertrainings/TB/TB_Mukt_Panchayat_GP_Members.pptx",
+     "note": "42 slides"
+    }
+   ],
+   "cover": "assets/covers/t72.jpg"
   }
  ],
  "videos": [

@@ -1,9 +1,9 @@
 // Bump VERSION whenever you change app files so installed copies update.
-const VERSION = 'mch-v51';
+const VERSION = 'mch-v52';
 const OFFLINE = 'mch-offline-v1';   // files the user saved for offline use (never auto-deleted)
 const SHELL = ['./', 'index.html', 'share-qr.js', 'theme.js', 'lib/qrcode.js', 'styles.css', 'app.js', 'data.js', 'manifest.webmanifest',
   'assets/cover.jpg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'update-kit.js', 'notifications/index.json',
-  ...[58,59,60,61,62,63,64,65,66,67,68,69,70].map((n) => 'assets/covers/t' + n + '.jpg')];
+  ...[58,59,60,61,62,63,64,65,66,67,68,69,70,72].map((n) => 'assets/covers/t' + n + '.jpg')];
 const IMG = 'mch-images-v1';
 
 // Install: download every app file and report the real progress to the page (drives the update ring).
